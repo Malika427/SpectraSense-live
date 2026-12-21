@@ -1,0 +1,243 @@
+{
+  "created_at": "2026-12-02T22:22:12.667486+00:00",
+  "random_state": 42,
+  "test_size": 0.2,
+  "source_files": {
+    "rf_signal_extracted.csv": {
+      "rows": 3600,
+      "sha256": "6269733d16ceda7702f4b222856998b06185bde6266cb951e03e3182ca3e38dd"
+    }
+  },
+  "models": [
+    {
+      "name": "modulation_random_forest",
+      "version": "v20261202T222213Z-3218e0",
+      "metrics": {
+        "accuracy": 0.14166666666666666,
+        "classification_report": {
+          "8PSK": {
+            "precision": 0.09090909090909091,
+            "recall": 0.07142857142857142,
+            "f1-score": 0.08,
+            "support": 42.0
+          },
+          "AM": {
+            "precision": 0.13636363636363635,
+            "recall": 0.08571428571428572,
+            "f1-score": 0.10526315789473684,
+            "support": 35.0
+          },
+          "BPSK": {
+            "precision": 0.09615384615384616,
+            "recall": 0.12195121951219512,
+            "f1-score": 0.10752688172043011,
+            "support": 41.0
+          },
+          "FM": {
+            "precision": 0.14634146341463414,
+            "recall": 0.14285714285714285,
+            "f1-score": 0.14457831325301204,
+            "support": 42.0
+          },
+          "QAM": {
+            "precision": 0.21428571428571427,
+            "recall": 0.2857142857142857,
+            "f1-score": 0.24489795918367346,
+            "support": 42.0
+          },
+          "QPSK": {
+            "precision": 0.1388888888888889,
+            "recall": 0.13157894736842105,
+            "f1-score": 0.13513513513513514,
+            "support": 38.0
+          },
+          "accuracy": 0.14166666666666666,
+          "macro avg": {
+            "precision": 0.1371571066693018,
+            "recall": 0.13987407543248365,
+            "f1-score": 0.13623357453116458,
+            "support": 240.0
+          },
+          "weighted avg": {
+            "precision": 0.1373222334350383,
+            "recall": 0.14166666666666666,
+            "f1-score": 0.13727479689303895,
+            "support": 240.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            3,
+            3,
+            12,
+            7,
+            10,
+            7
+          ],
+          [
+            8,
+            3,
+            9,
+            8,
+            2,
+            5
+          ],
+          [
+            7,
+            4,
+            5,
+            8,
+            12,
+            5
+          ],
+          [
+            7,
+            5,
+            8,
+            6,
+            9,
+            7
+          ],
+          [
+            3,
+            5,
+            9,
+            6,
+            12,
+            7
+          ],
+          [
+            5,
+            2,
+            9,
+            6,
+            11,
+            5
+          ]
+        ],
+        "labels": [
+          "8PSK",
+          "AM",
+          "BPSK",
+          "FM",
+          "QAM",
+          "QPSK"
+        ],
+        "model": "RandomForestClassifier",
+        "n_train": 960,
+        "n_test": 240,
+        "features": [
+          "frequency_mhz",
+          "signal_strength_dbm",
+          "bandwidth",
+          "device_type_enc",
+          "antenna_type_enc",
+          "weather_enc",
+          "interference_type_enc"
+        ],
+        "label_source": "rf_signal_extracted.csv source modulation column",
+        "warning": "Metadata-derived classification only; not RF waveform modulation recognition."
+      }
+    },
+    {
+      "name": "isolation_forest",
+      "version": "v20261202T222214Z-0e1d2c",
+      "metrics": {
+        "algorithm": "IsolationForest",
+        "contamination": 0.1,
+        "fit_rows": 1200,
+        "flagged_rows": 120,
+        "flagged_fraction": 0.1,
+        "warning": "Unsupervised outlier flags on metadata; not a validated malicious-transmission detector."
+      }
+    },
+    {
+      "name": "jamming_random_forest",
+      "version": "v20261202T222214Z-40c5b5",
+      "metrics": {
+        "accuracy": 0.9895833333333334,
+        "classification_report": {
+          "benign baseline": {
+            "precision": 0.9795918367346939,
+            "recall": 1.0,
+            "f1-score": 0.9896907216494846,
+            "support": 96.0
+          },
+          "harmful interference candidate": {
+            "precision": 1.0,
+            "recall": 0.9791666666666666,
+            "f1-score": 0.9894736842105263,
+            "support": 96.0
+          },
+          "accuracy": 0.9895833333333334,
+          "macro avg": {
+            "precision": 0.9897959183673469,
+            "recall": 0.9895833333333333,
+            "f1-score": 0.9895822029300054,
+            "support": 192.0
+          },
+          "weighted avg": {
+            "precision": 0.9897959183673469,
+            "recall": 0.9895833333333334,
+            "f1-score": 0.9895822029300053,
+            "support": 192.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            96,
+            0
+          ],
+          [
+            2,
+            94
+          ]
+        ],
+        "labels": [
+          "benign baseline",
+          "harmful interference candidate"
+        ],
+        "model": "RandomForestClassifier",
+        "n_train": 768,
+        "n_test": 192,
+        "features": [
+          "capture_frequency_mhz",
+          "derived_mean_rssi",
+          "derived_mean_relpwr_db",
+          "derived_mean_avgpwr_db",
+          "derived_mean_magnitude"
+        ],
+        "label_source": "jamming_extracted.csv class_hint",
+        "warning": "Random held-out split of supplied dataset; independent field validation is not available."
+      }
+    }
+  ],
+  "limitations": [
+    "The RF extracted CSV contains metadata and source labels, not complex I/Q waveform arrays.",
+    "The SFT train/validation CSV files contain instruction/input/output text records, not a modulation benchmark tensor dataset.",
+    "No CNN benchmark was trained because the required public raw-I/Q modulation dataset is not present among the supplied files.",
+    "Metrics describe the supplied dataset split only; no external or live receiver validation is claimed."
+  ],
+  "extra_training_rows": {
+    "modulation": 0,
+    "jamming": 0
+  },
+  "model_selection": {
+    "method": "12 classifiers benchmarked on the supplied datasets with the same features (5-fold stratified CV; leave-one-device-out for modulation). Full results: docs/model_benchmark_results.json; rationale: docs/MODEL_SELECTION.md.",
+    "jamming": {
+      "chosen": "RandomForestClassifier",
+      "cv_accuracy": 0.9812,
+      "note": "Best of 12 models benchmarked on jamming_extracted.csv."
+    },
+    "modulation": {
+      "chosen": "RandomForestClassifier (EXPERIMENTAL)",
+      "cv_accuracy": 0.1608,
+      "chance_baseline": 0.175,
+      "note": "All 12 benchmarked models scored 14-18% (chance 17.5%), including XGBoost/LightGBM/CatBoost/MLP; leave-one-device-out also ~17.7%. Metadata does not determine modulation; genuine AMC requires raw I/Q (CLDNN/CNN path, see docs/MODEL_SELECTION.md)."
+    },
+    "anomaly": {
+      "chosen": "IsolationForest",
+      "note": "Research-consensus default for small tabular metadata; unsupervised flags only."
+    }
+  }
+}

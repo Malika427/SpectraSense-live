@@ -1,0 +1,24 @@
+{
+  "device_type": [
+    "HackRF",
+    "Halow-U",
+    "SteamDeck"
+  ],
+  "antenna_type": [
+    "Dipole",
+    "Directional",
+    "Omnidirectional",
+    "Yagi"
+  ],
+  "weather": [
+    "Cloudy",
+    "Rainy",
+    "Sunny"
+  ],
+  "interference_type": [
+    "Adjacent-channel",
+    "Co-channel",
+    "Intermodulation",
+    "nan"
+  ]
+}

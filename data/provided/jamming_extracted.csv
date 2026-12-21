@@ -1,0 +1,961 @@
+capture_file,capture_frequency_mhz,derived_mean_rssi,derived_mean_relpwr_db,derived_mean_avgpwr_db,derived_mean_magnitude,class_hint,emitter_hint,capture_index
+2412mhz_jamming_12dbm_gaussiannoise_754.csv,2412,19.5,13.0,54.5,54.0,harmful interference candidate,gaussian_noise,56
+2457mhz_jamming_9dbm_gaussiannoise_505.csv,2412,16.4,14.0,55.1,50.4,harmful interference candidate,gaussian_noise,43
+2412mhz_jamming_12dbm_gaussiannoise_966.csv,2412,21.3,13.1,54.7,49.6,harmful interference candidate,gaussian_noise,171
+5805mhz_jamming_neg40dbm_singletone_28.csv,5805,11.2,9.0,58.5,76.0,harmful interference candidate,singletone,25
+2.4ghz_passivescan_floor_665.csv,2412,6.5,11.3,52.4,61.9,benign baseline,background,164
+5ghz_passivescan_background_loc2_9782.csv,5180,8.7,10.7,57.7,45.9,benign baseline,background,21
+2412mhz_jamming_9dbm_gaussiannoise_1093.csv,2412,20.6,17.3,55.0,55.9,harmful interference candidate,gaussian_noise,156
+5ghz_passivescan_background_loc1_10568.csv,5180,5.3,8.9,57.9,51.1,benign baseline,background,204
+2.4ghz_passivescan_floor_3787.csv,2412,6.7,11.1,54.8,66.8,benign baseline,background,239
+2412mhz_jamming_3dbm_gaussiannoise_933.csv,2412,15.0,16.3,54.5,49.0,harmful interference candidate,gaussian_noise,115
+5805mhz_jamming_neg40dbm_singletone_16.csv,5805,11.1,9.0,58.6,76.3,harmful interference candidate,singletone,20
+5ghz_passivescan_background_loc2_5298.csv,5180,9.4,12.6,57.6,46.9,benign baseline,background,24
+2.4ghz_passivescan_floor_4875.csv,2412,6.0,11.9,53.1,41.7,benign baseline,background,27
+2457mhz_jamming_12dbm_gaussiannoise_716.csv,2412,22.1,12.8,55.5,51.0,harmful interference candidate,gaussian_noise,117
+5180mhz_jamming_12dbm_gaussiannoise_159.csv,5180,5.2,9.3,57.3,51.4,harmful interference candidate,gaussian_noise,99
+2457mhz_jamming_6dbm_gaussiannoise_317.csv,2412,17.3,18.5,55.1,48.8,harmful interference candidate,gaussian_noise,198
+5745mhz_jamming_9dbm_gaussiannoise_90.csv,5825,5.6,9.3,56.6,55.4,harmful interference candidate,gaussian_noise,69
+5ghz_passivescan_background_loc3_3282.csv,5180,9.0,13.2,55.9,43.1,benign baseline,background,187
+2.4ghz_passivescan_background_loc1_2819.csv,2412,7.5,12.1,54.1,52.2,benign baseline,background,214
+5180mhz_jamming_6dbm_gaussiannoise_380.csv,5180,4.7,9.0,58.2,50.2,harmful interference candidate,gaussian_noise,149
+5ghz_passivescan_floor_6653.csv,5180,4.8,9.1,58.3,54.3,benign baseline,background,213
+5ghz_activescan_background_loc2_1280.csv,5805,8.1,9.4,55.3,45.4,benign baseline,background,86
+5745mhz_jamming_6dbm_gaussiannoise_115.csv,5180,5.5,9.3,57.5,55.0,harmful interference candidate,gaussian_noise,124
+5ghz_passivescan_background_loc3_4169.csv,5180,9.3,13.9,55.7,45.0,benign baseline,background,42
+2.4ghz_passivescan_background_loc1_3986.csv,2412,7.0,12.1,54.4,58.0,benign baseline,background,88
+5805mhz_jamming_neg10dbm_singletone_162.csv,5805,12.1,9.7,55.8,166.8,harmful interference candidate,singletone,154
+2.4ghz_passivescan_floor_3806.csv,2412,6.9,11.4,53.4,72.3,benign baseline,background,93
+5ghz_passivescan_background_loc3_6070.csv,5180,9.3,13.5,56.4,45.8,benign baseline,background,146
+5805mhz_jamming_neg10dbm_singletone_78.csv,5805,12.3,9.7,55.6,164.6,harmful interference candidate,singletone,14
+5ghz_passivescan_background_loc2_5078.csv,5180,8.8,10.0,58.0,44.6,benign baseline,background,115
+5805mhz_jamming_neg40dbm_gaussiannoise_46.csv,5805,9.5,9.2,58.2,37.5,harmful interference candidate,gaussian_noise,49
+2.4ghz_passivescan_background_loc2_2011.csv,2412,15.0,12.5,55.1,80.0,benign baseline,background,10
+5ghz_passivescan_background_loc1_12411.csv,5180,5.1,9.0,57.5,51.6,benign baseline,background,110
+5745mhz_jamming_9dbm_gaussiannoise_813.csv,5180,5.5,9.0,58.3,54.3,harmful interference candidate,gaussian_noise,214
+2457mhz_jamming_12dbm_gaussiannoise_687.csv,2412,22.0,13.2,55.4,49.0,harmful interference candidate,gaussian_noise,158
+5ghz_passivescan_background_loc1_13113.csv,5180,5.2,8.9,57.7,49.6,benign baseline,background,150
+5745mhz_jamming_6dbm_gaussiannoise_56.csv,5180,5.9,9.5,52.9,56.9,harmful interference candidate,gaussian_noise,189
+5745mhz_jamming_3dbm_gaussiannoise_123.csv,5180,4.8,9.1,58.3,51.1,harmful interference candidate,gaussian_noise,36
+2412mhz_jamming_9dbm_gaussiannoise_991.csv,2412,20.0,18.1,55.2,55.0,harmful interference candidate,gaussian_noise,133
+5745mhz_jamming_9dbm_gaussiannoise_1667.csv,5180,5.0,9.1,58.2,52.8,harmful interference candidate,gaussian_noise,16
+2412mhz_jamming_3dbm_gaussiannoise_982.csv,2412,15.4,16.9,54.0,46.8,harmful interference candidate,gaussian_noise,139
+2.4ghz_passivescan_background_loc3_3845.csv,2412,22.6,17.5,55.3,57.2,benign baseline,background,169
+5ghz_passivescan_background_loc1_316.csv,5180,5.3,9.0,57.6,55.7,benign baseline,background,190
+2412mhz_jamming_6dbm_gaussiannoise_697.csv,2412,16.4,17.9,54.8,49.3,harmful interference candidate,gaussian_noise,228
+5ghz_passivescan_background_loc2_5551.csv,5180,9.1,10.6,57.7,46.2,benign baseline,background,211
+5745mhz_jamming_6dbm_gaussiannoise_636.csv,5180,5.2,9.4,55.2,55.4,harmful interference candidate,gaussian_noise,83
+2412mhz_jamming_6dbm_gaussiannoise_611.csv,2412,18.6,18.1,53.6,48.8,harmful interference candidate,gaussian_noise,47
+5ghz_passivescan_background_loc3_9226.csv,5180,7.8,12.9,55.4,44.3,benign baseline,background,209
+5180mhz_jamming_3dbm_gaussiannoise_807.csv,5180,5.0,9.3,56.5,53.3,harmful interference candidate,gaussian_noise,160
+5745mhz_jamming_6dbm_gaussiannoise_71.csv,5180,5.2,9.3,57.6,52.9,harmful interference candidate,gaussian_noise,237
+2457mhz_jamming_12dbm_gaussiannoise_946.csv,2412,21.9,12.9,55.2,50.2,harmful interference candidate,gaussian_noise,50
+5745mhz_jamming_3dbm_gaussiannoise_949.csv,5180,5.0,9.1,58.2,51.1,harmful interference candidate,gaussian_noise,74
+5ghz_passivescan_background_loc3_669.csv,5180,9.2,13.3,56.6,44.0,benign baseline,background,203
+5180mhz_jamming_9dbm_gaussiannoise_451.csv,5180,4.8,9.1,58.2,53.1,harmful interference candidate,gaussian_noise,206
+5745mhz_jamming_3dbm_gaussiannoise_949.csv,5180,5.0,9.1,58.2,51.1,harmful interference candidate,gaussian_noise,74
+5745mhz_jamming_6dbm_gaussiannoise_1033.csv,5180,5.1,9.1,58.2,51.0,harmful interference candidate,gaussian_noise,209
+2.4ghz_passivescan_background_loc2_3949.csv,2412,14.2,12.7,55.2,79.9,benign baseline,background,40
+5ghz_passivescan_background_loc3_4934.csv,5180,9.3,14.2,56.4,47.1,benign baseline,background,3
+5ghz_passivescan_floor_4239.csv,5180,4.9,9.0,57.9,54.3,benign baseline,background,22
+5745mhz_jamming_9dbm_gaussiannoise_872.csv,5180,5.5,9.1,57.7,51.5,harmful interference candidate,gaussian_noise,63
+2412mhz_jamming_6dbm_gaussiannoise_857.csv,2412,17.1,18.6,52.0,47.5,harmful interference candidate,gaussian_noise,132
+2412mhz_jamming_6dbm_gaussiannoise_372.csv,2412,19.2,18.2,53.9,53.8,harmful interference candidate,gaussian_noise,155
+5ghz_passivescan_background_loc2_8413.csv,5180,8.9,12.0,57.7,45.3,benign baseline,background,12
+5ghz_passivescan_floor_2386.csv,5180,4.9,9.1,58.3,50.0,benign baseline,background,13
+2457mhz_jamming_12dbm_gaussiannoise_193.csv,2412,22.2,12.5,55.8,55.6,harmful interference candidate,gaussian_noise,4
+2457mhz_jamming_6dbm_gaussiannoise_126.csv,2412,17.4,18.5,55.2,51.3,harmful interference candidate,gaussian_noise,201
+5ghz_passivescan_background_loc2_30.csv,5180,9.9,10.6,56.3,46.7,benign baseline,background,32
+2.4ghz_passivescan_background_loc1_1386.csv,2412,6.7,12.6,53.7,53.1,benign baseline,background,233
+2412mhz_jamming_3dbm_gaussiannoise_387.csv,2412,13.1,15.2,52.8,44.5,harmful interference candidate,gaussian_noise,172
+2.4ghz_passivescan_floor_2729.csv,2412,6.9,11.1,55.3,63.8,benign baseline,background,163
+5180mhz_jamming_9dbm_gaussiannoise_886.csv,5180,5.3,9.3,57.4,54.3,harmful interference candidate,gaussian_noise,8
+2.4ghz_passivescan_background_loc2_414.csv,2412,13.9,12.8,55.6,79.2,benign baseline,background,79
+5805mhz_jamming_10dbm_gaussiannoise_88.csv,5805,42.0,14.0,57.9,41.5,harmful interference candidate,gaussian_noise,219
+5745mhz_jamming_9dbm_gaussiannoise_686.csv,5180,5.5,9.3,57.2,54.1,harmful interference candidate,gaussian_noise,159
+2457mhz_jamming_12dbm_gaussiannoise_763.csv,2412,21.8,12.3,55.1,53.5,harmful interference candidate,gaussian_noise,138
+2.4ghz_passivescan_background_loc1_1871.csv,2412,6.7,12.2,54.1,45.5,benign baseline,background,165
+5745mhz_jamming_3dbm_gaussiannoise_582.csv,5180,5.3,9.3,57.4,60.3,harmful interference candidate,gaussian_noise,122
+2457mhz_jamming_12dbm_gaussiannoise_500.csv,2412,22.6,11.8,56.0,53.4,harmful interference candidate,gaussian_noise,95
+2412mhz_jamming_12dbm_gaussiannoise_683.csv,2412,21.2,13.1,54.5,53.2,harmful interference candidate,gaussian_noise,98
+2.4ghz_passivescan_floor_3595.csv,2412,6.8,11.3,52.9,72.4,benign baseline,background,124
+2412mhz_jamming_3dbm_gaussiannoise_745.csv,2412,13.8,15.4,53.4,49.0,harmful interference candidate,gaussian_noise,78
+5180mhz_jamming_12dbm_gaussiannoise_637.csv,5180,5.1,9.2,57.3,54.5,harmful interference candidate,gaussian_noise,213
+5745mhz_jamming_6dbm_gaussiannoise_71.csv,5180,5.2,9.3,57.6,52.9,harmful interference candidate,gaussian_noise,237
+5180mhz_jamming_6dbm_gaussiannoise_557.csv,5180,5.3,9.1,58.2,53.1,harmful interference candidate,gaussian_noise,134
+5ghz_passivescan_background_loc2_12168.csv,5180,8.7,10.3,58.0,45.1,benign baseline,background,52
+5745mhz_jamming_3dbm_gaussiannoise_675.csv,5180,4.9,9.4,57.8,56.9,harmful interference candidate,gaussian_noise,71
+2.4ghz_passivescan_background_loc1_1909.csv,2412,6.6,13.1,53.3,53.9,benign baseline,background,82
+2457mhz_jamming_9dbm_gaussiannoise_583.csv,2412,18.3,14.0,54.8,50.0,harmful interference candidate,gaussian_noise,220
+5ghz_passivescan_floor_9906.csv,5180,4.6,9.1,57.9,53.3,benign baseline,background,49
+5745mhz_jamming_9dbm_gaussiannoise_1083.csv,5180,4.9,9.4,54.7,55.7,harmful interference candidate,gaussian_noise,144
+5ghz_passivescan_background_loc1_9925.csv,5180,5.6,8.9,57.8,52.0,benign baseline,background,107
+2.4ghz_passivescan_background_loc2_2218.csv,2412,14.0,12.5,55.6,78.7,benign baseline,background,215
+2457mhz_jamming_3dbm_gaussiannoise_785.csv,2412,16.0,14.8,55.2,45.3,harmful interference candidate,gaussian_noise,68
+2.4ghz_passivescan_background_loc3_1910.csv,2412,19.5,13.0,55.2,50.4,benign baseline,background,71
+2.4ghz_passivescan_floor_4143.csv,2412,6.9,11.0,55.2,67.0,benign baseline,background,160
+5745mhz_jamming_9dbm_gaussiannoise_1547.csv,5180,5.2,9.1,57.6,48.9,harmful interference candidate,gaussian_noise,65
+2412mhz_jamming_9dbm_gaussiannoise_573.csv,2412,18.8,17.7,52.6,54.7,harmful interference candidate,gaussian_noise,27
+2457mhz_jamming_6dbm_gaussiannoise_58.csv,2412,16.8,17.9,54.9,50.9,harmful interference candidate,gaussian_noise,192
+5ghz_passivescan_background_loc2_8844.csv,5180,9.1,10.3,57.7,45.8,benign baseline,background,19
+5ghz_passivescan_background_loc3_4169.csv,5180,9.3,13.9,55.7,45.0,benign baseline,background,42
+5ghz_passivescan_background_loc2_12307.csv,5180,9.0,10.0,58.1,45.5,benign baseline,background,56
+2457mhz_jamming_6dbm_gaussiannoise_428.csv,2412,15.6,18.5,54.7,46.2,harmful interference candidate,gaussian_noise,152
+5745mhz_jamming_9dbm_gaussiannoise_1497.csv,5180,5.4,9.2,57.6,53.2,harmful interference candidate,gaussian_noise,35
+2.4ghz_passivescan_background_loc3_2981.csv,2412,18.4,20.6,53.3,69.2,benign baseline,background,45
+2412mhz_jamming_6dbm_gaussiannoise_22.csv,2412,15.5,18.0,53.0,46.9,harmful interference candidate,gaussian_noise,24
+2.4ghz_passivescan_floor_947.csv,2412,6.7,11.4,52.3,62.9,benign baseline,background,57
+5ghz_passivescan_background_loc3_9226.csv,5180,7.8,12.9,55.4,44.3,benign baseline,background,209
+2457mhz_jamming_6dbm_gaussiannoise_126.csv,2412,17.4,18.5,55.2,51.3,harmful interference candidate,gaussian_noise,201
+5ghz_passivescan_background_loc3_3516.csv,5180,9.8,14.8,55.9,45.2,benign baseline,background,158
+5ghz_passivescan_background_loc2_6324.csv,5180,8.9,10.1,58.0,45.2,benign baseline,background,73
+5745mhz_jamming_9dbm_gaussiannoise_453.csv,5180,5.0,9.3,57.3,59.7,harmful interference candidate,gaussian_noise,17
+5745mhz_jamming_9dbm_gaussiannoise_1339.csv,5180,5.5,9.3,57.4,59.1,harmful interference candidate,gaussian_noise,161
+5ghz_passivescan_background_loc2_4524.csv,5180,9.1,10.3,57.4,46.1,benign baseline,background,48
+5ghz_passivescan_background_loc3_1185.csv,5180,9.0,13.5,56.0,44.2,benign baseline,background,4
+5ghz_passivescan_background_loc2_11769.csv,5180,8.9,10.4,57.9,44.7,benign baseline,background,156
+2457mhz_jamming_12dbm_gaussiannoise_193.csv,2412,22.2,12.5,55.8,55.6,harmful interference candidate,gaussian_noise,4
+5745mhz_jamming_9dbm_gaussiannoise_1339.csv,5180,5.5,9.3,57.4,59.1,harmful interference candidate,gaussian_noise,161
+5ghz_passivescan_background_loc3_6255.csv,5180,9.2,13.8,56.0,44.3,benign baseline,background,167
+5745mhz_jamming_6dbm_gaussiannoise_366.csv,5180,5.5,9.1,58.3,53.0,harmful interference candidate,gaussian_noise,90
+5745mhz_jamming_9dbm_gaussiannoise_847.csv,5180,5.5,9.3,57.5,57.4,harmful interference candidate,gaussian_noise,44
+2457mhz_jamming_9dbm_gaussiannoise_205.csv,2412,19.9,13.8,55.7,54.8,harmful interference candidate,gaussian_noise,141
+5ghz_passivescan_background_loc1_6171.csv,5180,5.1,9.0,58.0,51.6,benign baseline,background,47
+5745mhz_jamming_9dbm_gaussiannoise_276.csv,5180,5.5,9.6,48.4,53.1,harmful interference candidate,gaussian_noise,216
+2.4ghz_passivescan_floor_1807.csv,2412,6.8,11.0,56.4,63.9,benign baseline,background,46
+5180mhz_jamming_3dbm_gaussiannoise_423.csv,5180,4.7,9.1,58.2,51.6,harmful interference candidate,gaussian_noise,67
+5ghz_passivescan_background_loc1_13335.csv,5180,5.2,9.0,57.8,48.2,benign baseline,background,94
+2.4ghz_passivescan_background_loc3_2677.csv,2412,16.8,15.2,54.8,65.0,benign baseline,background,196
+5ghz_passivescan_floor_12381.csv,5180,4.7,9.1,58.2,52.4,benign baseline,background,90
+5180mhz_jamming_9dbm_gaussiannoise_886.csv,5180,5.3,9.3,57.4,54.3,harmful interference candidate,gaussian_noise,8
+5805mhz_jamming_10dbm_singletone_204.csv,5805,33.3,15.1,49.2,180.3,harmful interference candidate,singletone,188
+5180mhz_jamming_9dbm_gaussiannoise_1101.csv,5180,5.0,9.3,57.4,57.5,harmful interference candidate,gaussian_noise,236
+2457mhz_jamming_12dbm_gaussiannoise_228.csv,2412,22.1,12.3,56.0,52.7,harmful interference candidate,gaussian_noise,224
+2.4ghz_passivescan_background_loc3_1179.csv,2412,17.0,13.9,55.6,49.4,benign baseline,background,25
+2412mhz_jamming_9dbm_gaussiannoise_574.csv,2412,14.7,17.3,55.0,52.1,harmful interference candidate,gaussian_noise,195
+5745mhz_jamming_9dbm_gaussiannoise_816.csv,5180,5.3,9.3,57.4,57.3,harmful interference candidate,gaussian_noise,87
+2457mhz_jamming_3dbm_gaussiannoise_316.csv,2412,14.6,14.8,52.2,40.4,harmful interference candidate,gaussian_noise,183
+5745mhz_jamming_6dbm_gaussiannoise_864.csv,5180,5.2,9.1,58.2,49.4,harmful interference candidate,gaussian_noise,42
+5745mhz_jamming_3dbm_gaussiannoise_61.csv,5180,4.9,9.3,57.6,56.2,harmful interference candidate,gaussian_noise,166
+2412mhz_jamming_12dbm_gaussiannoise_354.csv,2412,23.1,12.9,54.5,49.5,harmful interference candidate,gaussian_noise,66
+5745mhz_jamming_3dbm_gaussiannoise_635.csv,5180,4.5,9.1,58.2,50.3,harmful interference candidate,gaussian_noise,135
+2412mhz_jamming_6dbm_gaussiannoise_357.csv,2412,18.0,18.1,53.6,50.4,harmful interference candidate,gaussian_noise,223
+5ghz_passivescan_background_loc3_6673.csv,5180,9.1,13.6,56.6,46.2,benign baseline,background,143
+5180mhz_jamming_3dbm_gaussiannoise_100.csv,5180,4.8,9.3,57.5,54.1,harmful interference candidate,gaussian_noise,7
+5ghz_passivescan_background_loc1_3974.csv,5180,5.2,8.9,58.0,52.3,benign baseline,background,161
+2.4ghz_passivescan_background_loc1_3522.csv,2412,7.8,11.7,54.3,50.1,benign baseline,background,5
+5ghz_passivescan_background_loc1_10540.csv,5825,5.1,9.0,57.8,54.0,benign baseline,background,114
+2.4ghz_passivescan_floor_4627.csv,2412,6.7,11.2,55.1,71.5,benign baseline,background,20
+5745mhz_jamming_6dbm_gaussiannoise_1033.csv,5180,5.1,9.1,58.2,51.0,harmful interference candidate,gaussian_noise,209
+2412mhz_jamming_6dbm_gaussiannoise_591.csv,2412,18.3,17.9,54.5,49.0,harmful interference candidate,gaussian_noise,85
+5ghz_passivescan_background_loc1_3067.csv,5180,5.0,9.1,57.0,55.4,benign baseline,background,207
+2457mhz_jamming_12dbm_gaussiannoise_716.csv,2412,22.1,12.8,55.5,51.0,harmful interference candidate,gaussian_noise,117
+5ghz_passivescan_background_loc1_7501.csv,5180,5.2,9.0,57.9,53.2,benign baseline,background,70
+5ghz_passivescan_floor_4239.csv,5180,4.9,9.0,57.9,54.3,benign baseline,background,22
+2.4ghz_passivescan_background_loc3_885.csv,2412,20.0,15.0,56.2,54.6,benign baseline,background,16
+2457mhz_jamming_12dbm_gaussiannoise_566.csv,2412,22.7,12.4,56.2,56.3,harmful interference candidate,gaussian_noise,48
+5745mhz_jamming_3dbm_gaussiannoise_818.csv,5180,4.8,9.1,58.2,52.7,harmful interference candidate,gaussian_noise,174
+2457mhz_jamming_6dbm_gaussiannoise_471.csv,2412,16.7,18.4,55.0,48.9,harmful interference candidate,gaussian_noise,208
+5805mhz_jamming_neg10dbm_singletone_78.csv,5805,12.3,9.7,55.6,164.6,harmful interference candidate,singletone,14
+5180mhz_jamming_6dbm_gaussiannoise_946.csv,5825,5.0,9.1,58.2,53.4,harmful interference candidate,gaussian_noise,41
+5180mhz_jamming_12dbm_gaussiannoise_324.csv,5180,5.5,9.3,55.3,54.7,harmful interference candidate,gaussian_noise,146
+5745mhz_jamming_9dbm_gaussiannoise_610.csv,5180,5.5,9.3,57.1,58.2,harmful interference candidate,gaussian_noise,142
+2412mhz_jamming_9dbm_gaussiannoise_1093.csv,2412,20.6,17.3,55.0,55.9,harmful interference candidate,gaussian_noise,156
+2.4ghz_passivescan_background_loc1_3905.csv,2412,7.1,11.7,52.8,54.4,benign baseline,background,14
+5ghz_passivescan_background_loc3_9645.csv,5825,7.6,14.5,56.0,45.3,benign baseline,background,166
+2412mhz_jamming_9dbm_gaussiannoise_293.csv,2412,20.6,15.9,53.0,51.1,harmful interference candidate,gaussian_noise,175
+5ghz_passivescan_background_loc3_2137.csv,5180,9.1,13.1,55.8,43.5,benign baseline,background,236
+2412mhz_jamming_12dbm_gaussiannoise_882.csv,2412,22.3,12.7,55.0,54.2,harmful interference candidate,gaussian_noise,11
+5ghz_passivescan_background_loc3_7546.csv,5180,9.6,14.3,52.0,44.2,benign baseline,background,218
+2412mhz_jamming_6dbm_gaussiannoise_857.csv,2412,17.1,18.6,52.0,47.5,harmful interference candidate,gaussian_noise,132
+5ghz_passivescan_background_loc3_3708.csv,5825,9.2,13.7,55.7,42.9,benign baseline,background,63
+5745mhz_jamming_12dbm_gaussiannoise_907.csv,5825,5.5,9.0,57.7,49.6,harmful interference candidate,gaussian_noise,123
+2457mhz_jamming_9dbm_gaussiannoise_212.csv,2412,20.6,14.0,54.7,48.9,harmful interference candidate,gaussian_noise,235
+5745mhz_jamming_6dbm_gaussiannoise_1067.csv,5180,4.9,9.2,56.8,55.0,harmful interference candidate,gaussian_noise,53
+2457mhz_jamming_9dbm_gaussiannoise_205.csv,2412,19.9,13.8,55.7,54.8,harmful interference candidate,gaussian_noise,141
+2457mhz_jamming_3dbm_gaussiannoise_316.csv,2412,14.6,14.8,52.2,40.4,harmful interference candidate,gaussian_noise,183
+2457mhz_jamming_12dbm_gaussiannoise_37.csv,2412,23.9,11.2,56.1,54.8,harmful interference candidate,gaussian_noise,234
+2412mhz_jamming_12dbm_gaussiannoise_882.csv,2412,22.3,12.7,55.0,54.2,harmful interference candidate,gaussian_noise,11
+5ghz_passivescan_background_loc3_4803.csv,5180,9.7,14.1,55.8,45.5,benign baseline,background,231
+5ghz_passivescan_background_loc1_12856.csv,5180,5.4,8.9,57.7,49.0,benign baseline,background,87
+5ghz_passivescan_background_loc2_3745.csv,5180,9.0,10.6,58.0,46.1,benign baseline,background,96
+2.4ghz_passivescan_background_loc3_860.csv,2412,17.0,13.6,56.5,48.7,benign baseline,background,224
+5ghz_passivescan_floor_5574.csv,5180,4.7,9.5,52.6,57.9,benign baseline,background,112
+5745mhz_jamming_12dbm_gaussiannoise_266.csv,5180,5.4,9.3,56.8,59.8,harmful interference candidate,gaussian_noise,137
+2.4ghz_passivescan_floor_6832.csv,2412,5.9,11.9,52.9,45.3,benign baseline,background,238
+5745mhz_jamming_6dbm_gaussiannoise_1014.csv,5180,5.1,9.4,57.8,59.6,harmful interference candidate,gaussian_noise,113
+2.4ghz_passivescan_floor_6000.csv,2412,6.2,11.9,51.5,43.3,benign baseline,background,89
+5ghz_passivescan_background_loc1_6428.csv,5180,5.0,9.0,57.9,50.1,benign baseline,background,104
+5745mhz_jamming_6dbm_gaussiannoise_1014.csv,5180,5.1,9.4,57.8,59.6,harmful interference candidate,gaussian_noise,113
+5180mhz_jamming_3dbm_gaussiannoise_807.csv,5180,5.0,9.3,56.5,53.3,harmful interference candidate,gaussian_noise,160
+5745mhz_jamming_6dbm_gaussiannoise_209.csv,5180,5.1,9.1,58.2,48.8,harmful interference candidate,gaussian_noise,93
+2.4ghz_passivescan_background_loc1_4661.csv,2412,8.9,11.0,54.6,53.1,benign baseline,background,174
+2.4ghz_passivescan_background_loc2_1081.csv,2412,16.8,11.5,56.1,71.2,benign baseline,background,197
+5745mhz_jamming_6dbm_gaussiannoise_842.csv,5180,5.2,9.2,57.8,55.5,harmful interference candidate,gaussian_noise,51
+5ghz_passivescan_background_loc3_4934.csv,5180,9.3,14.2,56.4,47.1,benign baseline,background,3
+5ghz_passivescan_background_loc2_3080.csv,5825,9.2,10.3,57.8,44.5,benign baseline,background,180
+5ghz_passivescan_floor_8641.csv,5180,4.7,9.3,57.3,59.0,benign baseline,background,229
+5745mhz_jamming_6dbm_gaussiannoise_478.csv,5180,5.1,9.1,57.9,53.8,harmful interference candidate,gaussian_noise,211
+5180mhz_jamming_6dbm_gaussiannoise_142.csv,5180,4.9,9.1,58.2,49.7,harmful interference candidate,gaussian_noise,97
+5ghz_passivescan_background_loc2_30.csv,5180,9.9,10.6,56.3,46.7,benign baseline,background,32
+5745mhz_jamming_9dbm_gaussiannoise_1771.csv,5180,5.3,9.3,55.3,53.9,harmful interference candidate,gaussian_noise,23
+2.4ghz_passivescan_floor_5171.csv,2412,5.8,11.9,53.5,52.9,benign baseline,background,43
+5ghz_passivescan_floor_11387.csv,5180,4.9,9.0,58.1,47.7,benign baseline,background,157
+5745mhz_jamming_9dbm_gaussiannoise_898.csv,5180,5.6,9.1,57.8,55.0,harmful interference candidate,gaussian_noise,89
+5180mhz_jamming_9dbm_gaussiannoise_513.csv,5180,5.5,9.3,57.4,53.4,harmful interference candidate,gaussian_noise,169
+5ghz_passivescan_floor_6653.csv,5180,4.8,9.1,58.3,54.3,benign baseline,background,213
+5745mhz_jamming_9dbm_gaussiannoise_803.csv,5180,5.4,9.3,57.6,61.8,harmful interference candidate,gaussian_noise,76
+5ghz_passivescan_background_loc2_4974.csv,5180,8.7,9.5,58.1,44.7,benign baseline,background,144
+5745mhz_jamming_12dbm_gaussiannoise_904.csv,5180,5.9,9.0,57.9,51.5,harmful interference candidate,gaussian_noise,231
+5ghz_passivescan_background_loc3_9645.csv,5825,7.6,14.5,56.0,45.3,benign baseline,background,166
+2.4ghz_passivescan_background_loc3_2265.csv,2412,21.1,17.0,54.6,53.1,benign baseline,background,194
+5ghz_passivescan_background_loc1_3974.csv,5180,5.2,8.9,58.0,52.3,benign baseline,background,161
+5ghz_passivescan_background_loc1_8689.csv,5180,6.2,9.0,57.8,48.4,benign baseline,background,189
+5ghz_passivescan_floor_465.csv,5180,4.9,9.3,57.6,62.0,benign baseline,background,50
+5805mhz_jamming_neg10dbm_singletone_76.csv,5805,12.1,9.7,55.7,165.1,harmful interference candidate,singletone,80
+5745mhz_jamming_9dbm_gaussiannoise_407.csv,5180,5.3,9.3,56.7,58.0,harmful interference candidate,gaussian_noise,218
+5ghz_passivescan_background_loc2_8074.csv,5180,8.7,9.9,58.1,44.9,benign baseline,background,97
+2.4ghz_passivescan_background_loc2_1244.csv,2412,13.2,11.7,56.0,73.5,benign baseline,background,183
+5180mhz_jamming_9dbm_gaussiannoise_1096.csv,5180,5.4,9.3,57.4,56.5,harmful interference candidate,gaussian_noise,200
+5745mhz_jamming_9dbm_gaussiannoise_90.csv,5825,5.6,9.3,56.6,55.4,harmful interference candidate,gaussian_noise,69
+5180mhz_jamming_6dbm_gaussiannoise_557.csv,5180,5.3,9.1,58.2,53.1,harmful interference candidate,gaussian_noise,134
+5ghz_passivescan_background_loc1_12892.csv,5180,5.3,9.0,57.7,52.3,benign baseline,background,137
+5ghz_passivescan_background_loc3_8291.csv,5180,7.9,13.1,56.2,43.0,benign baseline,background,106
+2.4ghz_passivescan_floor_3457.csv,2412,7.0,11.2,53.5,69.7,benign baseline,background,202
+2457mhz_jamming_6dbm_gaussiannoise_732.csv,2412,18.8,19.4,55.1,48.5,harmful interference candidate,gaussian_noise,194
+5ghz_passivescan_background_loc2_11725.csv,5180,8.7,10.5,58.0,45.6,benign baseline,background,199
+2457mhz_jamming_12dbm_gaussiannoise_831.csv,2412,22.4,12.7,55.8,51.8,harmful interference candidate,gaussian_noise,148
+5745mhz_jamming_12dbm_gaussiannoise_413.csv,5180,5.4,9.0,57.7,51.8,harmful interference candidate,gaussian_noise,2
+2457mhz_jamming_12dbm_gaussiannoise_687.csv,2412,22.0,13.2,55.4,49.0,harmful interference candidate,gaussian_noise,158
+5745mhz_jamming_6dbm_gaussiannoise_56.csv,5180,5.9,9.5,52.9,56.9,harmful interference candidate,gaussian_noise,189
+5ghz_passivescan_background_loc3_8291.csv,5180,7.9,13.1,56.2,43.0,benign baseline,background,106
+5805mhz_jamming_10dbm_singletone_77.csv,5805,33.3,15.2,49.0,181.3,harmful interference candidate,singletone,57
+5180mhz_jamming_9dbm_gaussiannoise_513.csv,5180,5.5,9.3,57.4,53.4,harmful interference candidate,gaussian_noise,169
+5ghz_passivescan_floor_5889.csv,5180,4.8,9.3,57.3,58.6,benign baseline,background,205
+5ghz_passivescan_background_loc1_10065.csv,5180,5.1,9.0,57.9,56.2,benign baseline,background,168
+5180mhz_jamming_9dbm_gaussiannoise_911.csv,5180,5.3,9.1,58.0,51.2,harmful interference candidate,gaussian_noise,239
+5ghz_passivescan_background_loc2_1290.csv,5180,9.1,9.8,57.9,44.1,benign baseline,background,185
+2457mhz_jamming_12dbm_gaussiannoise_381.csv,2412,23.3,13.0,55.6,49.9,harmful interference candidate,gaussian_noise,73
+5ghz_passivescan_background_loc2_1290.csv,5180,9.1,9.8,57.9,44.1,benign baseline,background,185
+2412mhz_jamming_6dbm_gaussiannoise_750.csv,2412,19.0,18.2,53.0,53.3,harmful interference candidate,gaussian_noise,187
+5ghz_passivescan_background_loc1_1501.csv,5825,5.2,9.0,56.6,54.5,benign baseline,background,77
+5745mhz_jamming_12dbm_gaussiannoise_909.csv,5180,5.7,9.3,57.1,53.9,harmful interference candidate,gaussian_noise,125
+5745mhz_jamming_9dbm_gaussiannoise_453.csv,5180,5.0,9.3,57.3,59.7,harmful interference candidate,gaussian_noise,17
+2.4ghz_passivescan_background_loc3_885.csv,2412,20.0,15.0,56.2,54.6,benign baseline,background,16
+5745mhz_jamming_9dbm_gaussiannoise_1584.csv,5180,5.3,9.3,57.1,56.9,harmful interference candidate,gaussian_noise,21
+2.4ghz_passivescan_background_loc2_433.csv,2412,13.9,12.8,56.0,75.7,benign baseline,background,60
+5ghz_passivescan_background_loc1_11048.csv,5180,5.3,9.0,58.0,54.3,benign baseline,background,138
+5180mhz_jamming_3dbm_gaussiannoise_755.csv,5180,5.0,9.1,57.8,51.7,harmful interference candidate,gaussian_noise,33
+2.4ghz_passivescan_background_loc3_1837.csv,2412,18.7,14.8,55.6,49.4,benign baseline,background,29
+2.4ghz_passivescan_background_loc3_3151.csv,2412,18.2,17.9,54.0,61.5,benign baseline,background,136
+2412mhz_jamming_3dbm_gaussiannoise_694.csv,2412,15.3,15.4,54.1,45.0,harmful interference candidate,gaussian_noise,202
+5805mhz_jamming_neg10dbm_gaussiannoise_76.csv,5805,15.1,11.6,58.4,39.4,harmful interference candidate,gaussian_noise,106
+5745mhz_jamming_12dbm_gaussiannoise_662.csv,5180,5.6,9.0,57.9,52.8,harmful interference candidate,gaussian_noise,170
+5745mhz_jamming_12dbm_gaussiannoise_373.csv,5180,5.7,9.0,57.6,53.9,harmful interference candidate,gaussian_noise,196
+5ghz_passivescan_background_loc3_5901.csv,5180,9.2,13.7,56.9,45.0,benign baseline,background,122
+2.4ghz_passivescan_floor_5586.csv,2412,6.0,12.0,51.2,60.1,benign baseline,background,41
+5ghz_passivescan_background_loc2_6273.csv,5180,9.2,10.3,57.2,46.1,benign baseline,background,39
+5745mhz_jamming_3dbm_gaussiannoise_563.csv,5180,5.0,9.1,58.2,50.6,harmful interference candidate,gaussian_noise,38
+5180mhz_jamming_3dbm_gaussiannoise_798.csv,5180,4.9,9.1,58.2,48.4,harmful interference candidate,gaussian_noise,207
+5ghz_passivescan_floor_11206.csv,5180,4.6,9.1,58.2,48.8,benign baseline,background,17
+2.4ghz_passivescan_floor_2053.csv,2412,6.7,11.2,53.8,68.5,benign baseline,background,237
+5180mhz_jamming_12dbm_gaussiannoise_293.csv,5180,5.5,9.3,57.4,54.4,harmful interference candidate,gaussian_noise,136
+2.4ghz_passivescan_floor_6000.csv,2412,6.2,11.9,51.5,43.3,benign baseline,background,89
+5ghz_passivescan_background_loc3_10686.csv,5180,7.3,13.6,57.1,46.7,benign baseline,background,123
+5ghz_activescan_background_loc2_1348.csv,5805,8.1,9.5,55.0,45.7,benign baseline,background,206
+5ghz_passivescan_background_loc2_5425.csv,5825,8.9,11.4,57.8,45.9,benign baseline,background,145
+2457mhz_jamming_6dbm_gaussiannoise_272.csv,2412,16.6,18.7,53.2,48.4,harmful interference candidate,gaussian_noise,204
+2.4ghz_passivescan_background_loc2_2584.csv,2412,12.7,12.6,56.1,93.4,benign baseline,background,171
+2412mhz_jamming_9dbm_gaussiannoise_694.csv,2412,16.9,18.5,55.0,55.2,harmful interference candidate,gaussian_noise,173
+5745mhz_jamming_9dbm_gaussiannoise_1913.csv,5180,5.6,9.3,57.5,55.3,harmful interference candidate,gaussian_noise,91
+2.4ghz_passivescan_floor_3806.csv,2412,6.9,11.4,53.4,72.3,benign baseline,background,93
+2412mhz_jamming_12dbm_gaussiannoise_354.csv,2412,23.1,12.9,54.5,49.5,harmful interference candidate,gaussian_noise,66
+2.4ghz_passivescan_background_loc3_2265.csv,2412,21.1,17.0,54.6,53.1,benign baseline,background,194
+5ghz_passivescan_background_loc1_10065.csv,5180,5.1,9.0,57.9,56.2,benign baseline,background,168
+5ghz_passivescan_background_loc1_11558.csv,5180,5.2,9.0,57.8,53.6,benign baseline,background,76
+2457mhz_jamming_12dbm_gaussiannoise_519.csv,2412,22.0,12.9,56.0,54.6,harmful interference candidate,gaussian_noise,40
+5ghz_passivescan_background_loc3_4283.csv,5180,9.5,13.6,55.7,45.9,benign baseline,background,234
+5180mhz_jamming_9dbm_gaussiannoise_593.csv,5180,5.1,9.1,58.1,49.4,harmful interference candidate,gaussian_noise,182
+5ghz_passivescan_floor_2512.csv,5180,4.5,9.1,58.1,53.4,benign baseline,background,176
+5805mhz_jamming_10dbm_singletone_204.csv,5805,33.3,15.1,49.2,180.3,harmful interference candidate,singletone,188
+5745mhz_jamming_3dbm_gaussiannoise_596.csv,5180,4.7,9.1,58.2,49.8,harmful interference candidate,gaussian_noise,168
+2412mhz_jamming_3dbm_gaussiannoise_742.csv,2412,11.5,16.1,54.7,46.1,harmful interference candidate,gaussian_noise,28
+2412mhz_jamming_6dbm_gaussiannoise_476.csv,2412,18.9,18.1,54.3,52.6,harmful interference candidate,gaussian_noise,118
+5745mhz_jamming_12dbm_gaussiannoise_486.csv,5825,5.7,9.3,56.2,57.1,harmful interference candidate,gaussian_noise,94
+5745mhz_jamming_12dbm_gaussiannoise_909.csv,5180,5.7,9.3,57.1,53.9,harmful interference candidate,gaussian_noise,125
+5745mhz_jamming_12dbm_gaussiannoise_904.csv,5180,5.9,9.0,57.9,51.5,harmful interference candidate,gaussian_noise,231
+5ghz_passivescan_background_loc1_8689.csv,5180,6.2,9.0,57.8,48.4,benign baseline,background,189
+5180mhz_jamming_12dbm_gaussiannoise_324.csv,5180,5.5,9.3,55.3,54.7,harmful interference candidate,gaussian_noise,146
+2457mhz_jamming_12dbm_gaussiannoise_356.csv,2412,22.3,12.4,55.6,55.9,harmful interference candidate,gaussian_noise,120
+5ghz_passivescan_floor_4362.csv,5180,4.8,9.1,57.8,50.6,benign baseline,background,59
+5ghz_passivescan_floor_9728.csv,5180,4.7,9.1,58.2,50.1,benign baseline,background,62
+5745mhz_jamming_6dbm_gaussiannoise_1171.csv,5180,5.2,9.1,58.2,51.2,harmful interference candidate,gaussian_noise,163
+5180mhz_jamming_9dbm_gaussiannoise_44.csv,5825,5.0,9.3,57.5,54.0,harmful interference candidate,gaussian_noise,109
+5ghz_passivescan_background_loc2_4974.csv,5180,8.7,9.5,58.1,44.7,benign baseline,background,144
+2412mhz_jamming_12dbm_gaussiannoise_472.csv,2412,17.6,12.9,54.7,50.4,harmful interference candidate,gaussian_noise,72
+5180mhz_jamming_9dbm_gaussiannoise_74.csv,5180,5.1,9.3,57.6,59.3,harmful interference candidate,gaussian_noise,96
+2.4ghz_passivescan_floor_4861.csv,2412,5.9,12.0,52.2,51.5,benign baseline,background,142
+2457mhz_jamming_6dbm_gaussiannoise_58.csv,2412,16.8,17.9,54.9,50.9,harmful interference candidate,gaussian_noise,192
+2.4ghz_passivescan_background_loc2_54.csv,2412,15.2,11.9,55.4,81.2,benign baseline,background,228
+5180mhz_jamming_3dbm_gaussiannoise_920.csv,5180,5.0,9.4,57.6,58.0,harmful interference candidate,gaussian_noise,181
+5180mhz_jamming_6dbm_gaussiannoise_396.csv,5180,5.3,9.3,57.6,55.0,harmful interference candidate,gaussian_noise,37
+5745mhz_jamming_3dbm_gaussiannoise_946.csv,5180,4.9,9.4,57.4,55.0,harmful interference candidate,gaussian_noise,210
+5805mhz_jamming_10dbm_gaussiannoise_69.csv,5805,42.1,14.0,57.7,41.0,harmful interference candidate,gaussian_noise,147
+5180mhz_jamming_3dbm_gaussiannoise_494.csv,5180,5.0,9.3,57.4,57.0,harmful interference candidate,gaussian_noise,101
+5ghz_passivescan_background_loc2_6688.csv,5180,8.9,10.5,57.9,44.9,benign baseline,background,121
+2.4ghz_passivescan_background_loc2_1081.csv,2412,16.8,11.5,56.1,71.2,benign baseline,background,197
+5180mhz_jamming_6dbm_gaussiannoise_580.csv,5180,5.4,9.2,58.0,51.9,harmful interference candidate,gaussian_noise,128
+5ghz_activescan_background_loc2_631.csv,5805,8.6,9.5,52.8,43.9,benign baseline,background,31
+5ghz_passivescan_floor_5574.csv,5180,4.7,9.5,52.6,57.9,benign baseline,background,112
+5ghz_passivescan_background_loc2_5120.csv,5180,9.1,13.4,57.2,47.3,benign baseline,background,201
+5ghz_passivescan_background_loc2_8844.csv,5180,9.1,10.3,57.7,45.8,benign baseline,background,19
+5ghz_passivescan_background_loc2_5880.csv,5180,8.9,10.9,58.0,44.6,benign baseline,background,51
+2457mhz_jamming_12dbm_gaussiannoise_458.csv,2412,21.6,12.6,55.7,50.1,harmful interference candidate,gaussian_noise,84
+2.4ghz_passivescan_background_loc1_380.csv,2412,6.1,12.1,53.3,43.2,benign baseline,background,179
+5ghz_passivescan_floor_12381.csv,5180,4.7,9.1,58.2,52.4,benign baseline,background,90
+2412mhz_jamming_9dbm_gaussiannoise_353.csv,2412,21.6,17.5,53.2,52.0,harmful interference candidate,gaussian_noise,232
+5745mhz_jamming_12dbm_gaussiannoise_453.csv,5180,5.2,9.3,55.1,54.8,harmful interference candidate,gaussian_noise,165
+5ghz_passivescan_floor_1986.csv,5180,4.9,9.0,58.2,50.3,benign baseline,background,83
+5ghz_activescan_background_loc2_1243.csv,5805,8.2,9.5,54.7,46.1,benign baseline,background,173
+2.4ghz_passivescan_background_loc1_2090.csv,2412,6.1,12.5,52.8,47.7,benign baseline,background,175
+2.4ghz_passivescan_floor_5254.csv,2412,5.9,11.9,52.1,42.5,benign baseline,background,118
+2457mhz_jamming_6dbm_gaussiannoise_317.csv,2412,17.3,18.5,55.1,48.8,harmful interference candidate,gaussian_noise,198
+2.4ghz_passivescan_floor_5586.csv,2412,6.0,12.0,51.2,60.1,benign baseline,background,41
+5180mhz_jamming_3dbm_gaussiannoise_820.csv,5180,5.0,9.1,58.2,53.8,harmful interference candidate,gaussian_noise,45
+5ghz_passivescan_background_loc3_2851.csv,5180,9.2,13.2,55.9,43.1,benign baseline,background,147
+5745mhz_jamming_9dbm_gaussiannoise_1730.csv,5180,5.3,9.3,57.1,55.8,harmful interference candidate,gaussian_noise,238
+5745mhz_jamming_6dbm_gaussiannoise_209.csv,5180,5.1,9.1,58.2,48.8,harmful interference candidate,gaussian_noise,93
+5745mhz_jamming_6dbm_gaussiannoise_1061.csv,5180,5.2,9.3,57.8,59.5,harmful interference candidate,gaussian_noise,233
+2.4ghz_passivescan_background_loc1_4316.csv,2412,6.6,12.1,53.0,47.4,benign baseline,background,170
+2.4ghz_passivescan_background_loc1_3522.csv,2412,7.8,11.7,54.3,50.1,benign baseline,background,5
+5ghz_passivescan_background_loc3_669.csv,5180,9.2,13.3,56.6,44.0,benign baseline,background,203
+2412mhz_jamming_3dbm_gaussiannoise_982.csv,2412,15.4,16.9,54.0,46.8,harmful interference candidate,gaussian_noise,139
+2457mhz_jamming_6dbm_gaussiannoise_471.csv,2412,16.7,18.4,55.0,48.9,harmful interference candidate,gaussian_noise,208
+2.4ghz_passivescan_floor_5349.csv,2412,5.9,11.8,53.2,51.7,benign baseline,background,2
+2.4ghz_passivescan_background_loc3_1179.csv,2412,17.0,13.9,55.6,49.4,benign baseline,background,25
+2.4ghz_passivescan_floor_1864.csv,2412,7.0,11.2,52.5,59.4,benign baseline,background,84
+5745mhz_jamming_12dbm_gaussiannoise_812.csv,5180,5.2,9.3,56.7,59.4,harmful interference candidate,gaussian_noise,5
+5ghz_passivescan_background_loc2_4452.csv,5180,9.1,11.0,57.5,45.5,benign baseline,background,130
+5ghz_passivescan_background_loc2_9203.csv,5180,9.1,9.7,56.8,45.8,benign baseline,background,54
+5ghz_passivescan_background_loc3_3282.csv,5180,9.0,13.2,55.9,43.1,benign baseline,background,187
+5ghz_passivescan_floor_11387.csv,5180,4.9,9.0,58.1,47.7,benign baseline,background,157
+5ghz_passivescan_background_loc3_5287.csv,5180,9.2,13.6,55.8,42.6,benign baseline,background,221
+5180mhz_jamming_9dbm_gaussiannoise_911.csv,5180,5.3,9.1,58.0,51.2,harmful interference candidate,gaussian_noise,239
+2412mhz_jamming_9dbm_gaussiannoise_574.csv,2412,14.7,17.3,55.0,52.1,harmful interference candidate,gaussian_noise,195
+2412mhz_jamming_3dbm_gaussiannoise_745.csv,2412,13.8,15.4,53.4,49.0,harmful interference candidate,gaussian_noise,78
+5180mhz_jamming_9dbm_gaussiannoise_451.csv,5180,4.8,9.1,58.2,53.1,harmful interference candidate,gaussian_noise,206
+2.4ghz_passivescan_floor_2053.csv,2412,6.7,11.2,53.8,68.5,benign baseline,background,237
+2.4ghz_passivescan_background_loc2_3126.csv,2412,13.1,12.1,55.9,75.5,benign baseline,background,222
+5ghz_passivescan_background_loc2_5078.csv,5180,8.8,10.0,58.0,44.6,benign baseline,background,115
+2.4ghz_passivescan_background_loc2_2584.csv,2412,12.7,12.6,56.1,93.4,benign baseline,background,171
+5ghz_passivescan_floor_6974.csv,5180,4.8,9.1,58.2,52.2,benign baseline,background,80
+5ghz_passivescan_background_loc2_11769.csv,5180,8.9,10.4,57.9,44.7,benign baseline,background,156
+5ghz_passivescan_background_loc3_6673.csv,5180,9.1,13.6,56.6,46.2,benign baseline,background,143
+2412mhz_jamming_3dbm_gaussiannoise_387.csv,2412,13.1,15.2,52.8,44.5,harmful interference candidate,gaussian_noise,172
+5ghz_passivescan_background_loc3_6249.csv,5180,9.2,13.7,56.9,46.3,benign baseline,background,28
+2457mhz_jamming_6dbm_gaussiannoise_644.csv,2412,17.7,18.5,55.1,51.7,harmful interference candidate,gaussian_noise,92
+5ghz_passivescan_background_loc3_6883.csv,5180,9.2,14.1,56.6,46.2,benign baseline,background,0
+2412mhz_jamming_9dbm_gaussiannoise_102.csv,2412,18.5,17.5,52.5,51.7,harmful interference candidate,gaussian_noise,18
+2457mhz_jamming_9dbm_gaussiannoise_256.csv,2412,19.2,13.9,54.7,52.8,harmful interference candidate,gaussian_noise,108
+5ghz_passivescan_background_loc1_1160.csv,5180,4.9,9.0,57.8,56.8,benign baseline,background,216
+5ghz_passivescan_background_loc1_12856.csv,5180,5.4,8.9,57.7,49.0,benign baseline,background,87
+5805mhz_jamming_10dbm_singletone_68.csv,5805,33.4,15.1,49.0,181.2,harmful interference candidate,singletone,6
+2412mhz_jamming_9dbm_gaussiannoise_1051.csv,2412,17.3,17.8,55.1,52.8,harmful interference candidate,gaussian_noise,1
+5ghz_passivescan_background_loc1_9219.csv,5180,5.5,9.0,57.7,46.6,benign baseline,background,200
+5745mhz_jamming_9dbm_gaussiannoise_544.csv,5180,5.7,9.3,55.0,55.9,harmful interference candidate,gaussian_noise,143
+2.4ghz_passivescan_floor_4722.csv,2412,6.0,12.0,51.4,53.1,benign baseline,background,101
+5ghz_passivescan_background_loc3_11661.csv,5180,7.3,13.1,55.9,42.5,benign baseline,background,103
+2412mhz_jamming_6dbm_gaussiannoise_605.csv,2412,16.2,18.1,52.9,48.9,harmful interference candidate,gaussian_noise,176
+5745mhz_jamming_6dbm_gaussiannoise_634.csv,5180,5.0,9.4,57.5,57.0,harmful interference candidate,gaussian_noise,203
+5ghz_passivescan_background_loc2_6688.csv,5180,8.9,10.5,57.9,44.9,benign baseline,background,121
+2.4ghz_passivescan_floor_3282.csv,2412,6.6,11.3,53.6,67.7,benign baseline,background,95
+2457mhz_jamming_12dbm_gaussiannoise_37.csv,2412,23.9,11.2,56.1,54.8,harmful interference candidate,gaussian_noise,234
+2412mhz_jamming_9dbm_gaussiannoise_61.csv,2412,19.3,17.4,53.3,53.3,harmful interference candidate,gaussian_noise,114
+2457mhz_jamming_9dbm_gaussiannoise_256.csv,2412,19.2,13.9,54.7,52.8,harmful interference candidate,gaussian_noise,108
+2457mhz_jamming_12dbm_gaussiannoise_608.csv,2412,23.0,12.2,56.0,52.8,harmful interference candidate,gaussian_noise,121
+2412mhz_jamming_9dbm_gaussiannoise_353.csv,2412,21.6,17.5,53.2,52.0,harmful interference candidate,gaussian_noise,232
+5745mhz_jamming_6dbm_gaussiannoise_326.csv,5180,5.2,9.3,57.5,57.9,harmful interference candidate,gaussian_noise,157
+2412mhz_jamming_9dbm_gaussiannoise_671.csv,2412,20.4,17.4,55.1,56.4,harmful interference candidate,gaussian_noise,61
+5ghz_passivescan_background_loc2_9203.csv,5180,9.1,9.7,56.8,45.8,benign baseline,background,54
+5ghz_passivescan_floor_465.csv,5180,4.9,9.3,57.6,62.0,benign baseline,background,50
+5805mhz_jamming_10dbm_gaussiannoise_69.csv,5805,42.1,14.0,57.7,41.0,harmful interference candidate,gaussian_noise,147
+5805mhz_jamming_neg40dbm_gaussiannoise_82.csv,5805,9.3,9.2,58.2,37.6,harmful interference candidate,gaussian_noise,77
+2457mhz_jamming_9dbm_gaussiannoise_417.csv,2412,19.5,14.0,54.9,51.1,harmful interference candidate,gaussian_noise,9
+5180mhz_jamming_9dbm_gaussiannoise_712.csv,5180,4.8,9.1,58.1,50.1,harmful interference candidate,gaussian_noise,60
+5180mhz_jamming_3dbm_gaussiannoise_920.csv,5180,5.0,9.4,57.6,58.0,harmful interference candidate,gaussian_noise,181
+5745mhz_jamming_9dbm_gaussiannoise_813.csv,5180,5.5,9.0,58.3,54.3,harmful interference candidate,gaussian_noise,214
+5ghz_passivescan_background_loc1_13453.csv,5180,5.4,9.0,57.9,48.2,benign baseline,background,219
+5ghz_passivescan_background_loc2_5748.csv,5180,9.1,10.8,57.8,45.1,benign baseline,background,85
+5745mhz_jamming_9dbm_gaussiannoise_803.csv,5180,5.4,9.3,57.6,61.8,harmful interference candidate,gaussian_noise,76
+5ghz_passivescan_background_loc1_8070.csv,5180,5.3,9.1,57.9,56.8,benign baseline,background,172
+2.4ghz_passivescan_floor_4861.csv,2412,5.9,12.0,52.2,51.5,benign baseline,background,142
+5ghz_passivescan_floor_3697.csv,5180,4.9,9.1,58.2,50.9,benign baseline,background,66
+2412mhz_jamming_3dbm_gaussiannoise_761.csv,2412,11.7,15.9,54.5,50.3,harmful interference candidate,gaussian_noise,217
+2457mhz_jamming_6dbm_gaussiannoise_630.csv,2412,17.0,18.6,54.8,46.0,harmful interference candidate,gaussian_noise,62
+2457mhz_jamming_12dbm_gaussiannoise_933.csv,2412,22.4,12.7,55.8,50.6,harmful interference candidate,gaussian_noise,151
+2457mhz_jamming_12dbm_gaussiannoise_228.csv,2412,22.1,12.3,56.0,52.7,harmful interference candidate,gaussian_noise,224
+5180mhz_jamming_9dbm_gaussiannoise_74.csv,5180,5.1,9.3,57.6,59.3,harmful interference candidate,gaussian_noise,96
+2412mhz_jamming_3dbm_gaussiannoise_509.csv,2412,15.2,15.0,53.2,47.2,harmful interference candidate,gaussian_noise,58
+5ghz_passivescan_floor_1986.csv,5180,4.9,9.0,58.2,50.3,benign baseline,background,83
+2.4ghz_passivescan_background_loc1_1386.csv,2412,6.7,12.6,53.7,53.1,benign baseline,background,233
+2412mhz_jamming_3dbm_gaussiannoise_456.csv,2412,15.8,14.7,53.0,45.4,harmful interference candidate,gaussian_noise,162
+2.4ghz_passivescan_background_loc2_1132.csv,2412,13.9,12.9,55.9,74.1,benign baseline,background,109
+5ghz_passivescan_background_loc1_3067.csv,5180,5.0,9.1,57.0,55.4,benign baseline,background,207
+2.4ghz_passivescan_background_loc2_2218.csv,2412,14.0,12.5,55.6,78.7,benign baseline,background,215
+5ghz_passivescan_background_loc1_8659.csv,5180,6.4,9.0,57.0,46.9,benign baseline,background,30
+5ghz_passivescan_background_loc3_10881.csv,5180,7.4,13.4,56.7,45.9,benign baseline,background,193
+2412mhz_jamming_6dbm_gaussiannoise_360.csv,2462,17.1,18.1,53.7,54.3,harmful interference candidate,gaussian_noise,205
+2.4ghz_passivescan_background_loc3_379.csv,2412,19.8,13.8,55.3,56.9,benign baseline,background,177
+5ghz_passivescan_background_loc3_3638.csv,5180,9.7,13.5,55.9,43.8,benign baseline,background,7
+5180mhz_jamming_12dbm_gaussiannoise_119.csv,5180,5.2,9.1,58.1,52.4,harmful interference candidate,gaussian_noise,30
+5ghz_passivescan_background_loc1_13335.csv,5180,5.2,9.0,57.8,48.2,benign baseline,background,94
+2412mhz_jamming_6dbm_gaussiannoise_357.csv,2412,18.0,18.1,53.6,50.4,harmful interference candidate,gaussian_noise,223
+5ghz_passivescan_floor_5184.csv,5180,4.7,9.3,57.4,60.3,benign baseline,background,230
+2.4ghz_passivescan_background_loc3_379.csv,2412,19.8,13.8,55.3,56.9,benign baseline,background,177
+5ghz_passivescan_background_loc3_12713.csv,5825,7.3,13.1,55.6,43.9,benign baseline,background,192
+5745mhz_jamming_6dbm_gaussiannoise_595.csv,5180,5.2,9.1,58.2,52.7,harmful interference candidate,gaussian_noise,39
+2457mhz_jamming_6dbm_gaussiannoise_486.csv,2412,18.9,19.3,53.2,49.6,harmful interference candidate,gaussian_noise,105
+2.4ghz_passivescan_background_loc1_3905.csv,2412,7.1,11.7,52.8,54.4,benign baseline,background,14
+2.4ghz_passivescan_background_loc3_1630.csv,2412,17.7,14.1,55.1,54.0,benign baseline,background,78
+2.4ghz_passivescan_floor_4143.csv,2412,6.9,11.0,55.2,67.0,benign baseline,background,160
+2.4ghz_passivescan_background_loc3_1910.csv,2412,19.5,13.0,55.2,50.4,benign baseline,background,71
+5ghz_passivescan_floor_5702.csv,5180,4.7,9.0,58.2,52.7,benign baseline,background,140
+5ghz_passivescan_floor_9334.csv,5180,4.8,9.0,58.2,52.8,benign baseline,background,120
+5745mhz_jamming_9dbm_gaussiannoise_494.csv,5825,4.8,9.3,57.6,55.0,harmful interference candidate,gaussian_noise,112
+5745mhz_jamming_12dbm_gaussiannoise_413.csv,5180,5.4,9.0,57.7,51.8,harmful interference candidate,gaussian_noise,2
+2457mhz_jamming_12dbm_gaussiannoise_458.csv,2412,21.6,12.6,55.7,50.1,harmful interference candidate,gaussian_noise,84
+2.4ghz_passivescan_background_loc3_824.csv,2412,17.7,14.8,55.7,50.6,benign baseline,background,232
+5745mhz_jamming_12dbm_gaussiannoise_750.csv,5180,5.8,9.3,57.1,57.8,harmful interference candidate,gaussian_noise,32
+5ghz_passivescan_floor_8641.csv,5180,4.7,9.3,57.3,59.0,benign baseline,background,229
+5ghz_passivescan_background_loc1_9219.csv,5180,5.5,9.0,57.7,46.6,benign baseline,background,200
+2.4ghz_passivescan_background_loc1_1366.csv,2412,6.3,12.6,54.4,48.3,benign baseline,background,134
+5805mhz_jamming_10dbm_gaussiannoise_88.csv,5805,42.0,14.0,57.9,41.5,harmful interference candidate,gaussian_noise,219
+5745mhz_jamming_9dbm_gaussiannoise_529.csv,5180,5.7,9.3,55.5,58.7,harmful interference candidate,gaussian_noise,150
+5ghz_passivescan_background_loc3_865.csv,5180,9.0,13.4,57.1,43.8,benign baseline,background,210
+5ghz_passivescan_background_loc3_182.csv,5180,9.5,13.1,57.0,43.9,benign baseline,background,113
+5745mhz_jamming_9dbm_gaussiannoise_1667.csv,5180,5.0,9.1,58.2,52.8,harmful interference candidate,gaussian_noise,16
+5ghz_activescan_background_loc2_745.csv,5805,8.9,9.6,50.4,44.8,benign baseline,background,69
+5ghz_passivescan_background_loc2_3080.csv,5825,9.2,10.3,57.8,44.5,benign baseline,background,180
+5ghz_passivescan_floor_6277.csv,5180,4.6,9.3,57.4,59.2,benign baseline,background,131
+5ghz_passivescan_floor_4492.csv,5180,4.7,9.1,58.2,50.9,benign baseline,background,148
+2457mhz_jamming_12dbm_gaussiannoise_43.csv,2412,21.3,10.3,56.3,50.8,harmful interference candidate,gaussian_noise,102
+5ghz_passivescan_floor_2386.csv,5180,4.9,9.1,58.3,50.0,benign baseline,background,13
+2412mhz_jamming_9dbm_gaussiannoise_671.csv,2412,20.4,17.4,55.1,56.4,harmful interference candidate,gaussian_noise,61
+5745mhz_jamming_3dbm_gaussiannoise_635.csv,5180,4.5,9.1,58.2,50.3,harmful interference candidate,gaussian_noise,135
+2.4ghz_passivescan_background_loc2_433.csv,2412,13.9,12.8,56.0,75.7,benign baseline,background,60
+5180mhz_jamming_12dbm_gaussiannoise_433.csv,5180,5.0,9.1,58.1,47.7,harmful interference candidate,gaussian_noise,185
+5180mhz_jamming_3dbm_gaussiannoise_786.csv,5825,4.9,9.3,57.4,55.6,harmful interference candidate,gaussian_noise,229
+5745mhz_jamming_3dbm_gaussiannoise_818.csv,5180,4.8,9.1,58.2,52.7,harmful interference candidate,gaussian_noise,174
+5745mhz_jamming_6dbm_gaussiannoise_250.csv,5180,5.2,9.1,58.3,54.5,harmful interference candidate,gaussian_noise,153
+5745mhz_jamming_9dbm_gaussiannoise_484.csv,5180,5.5,9.3,55.5,56.4,harmful interference candidate,gaussian_noise,54
+5ghz_passivescan_background_loc1_11558.csv,5180,5.2,9.0,57.8,53.6,benign baseline,background,76
+5ghz_passivescan_background_loc3_865.csv,5180,9.0,13.4,57.1,43.8,benign baseline,background,210
+2.4ghz_passivescan_background_loc1_1871.csv,2412,6.7,12.2,54.1,45.5,benign baseline,background,165
+5745mhz_jamming_6dbm_gaussiannoise_59.csv,5180,5.4,9.3,57.5,56.4,harmful interference candidate,gaussian_noise,104
+2457mhz_jamming_6dbm_gaussiannoise_428.csv,2412,15.6,18.5,54.7,46.2,harmful interference candidate,gaussian_noise,152
+5745mhz_jamming_6dbm_gaussiannoise_634.csv,5180,5.0,9.4,57.5,57.0,harmful interference candidate,gaussian_noise,203
+5745mhz_jamming_12dbm_gaussiannoise_907.csv,5825,5.5,9.0,57.7,49.6,harmful interference candidate,gaussian_noise,123
+5180mhz_jamming_9dbm_gaussiannoise_220.csv,5825,5.5,9.3,57.5,59.4,harmful interference candidate,gaussian_noise,12
+5745mhz_jamming_6dbm_gaussiannoise_1128.csv,5180,5.4,9.3,57.5,51.5,harmful interference candidate,gaussian_noise,52
+2.4ghz_passivescan_background_loc1_3637.csv,2412,7.0,12.3,53.7,57.8,benign baseline,background,198
+5ghz_passivescan_background_loc3_8551.csv,5180,8.0,12.8,55.7,44.4,benign baseline,background,36
+5ghz_passivescan_background_loc2_1042.csv,5180,9.2,10.6,57.7,44.1,benign baseline,background,191
+5ghz_passivescan_background_loc1_10095.csv,5180,5.5,9.0,57.8,50.8,benign baseline,background,100
+5ghz_passivescan_background_loc1_2321.csv,5180,4.9,8.9,57.6,53.1,benign baseline,background,33
+2.4ghz_passivescan_background_loc3_1654.csv,2412,18.1,13.2,55.9,53.3,benign baseline,background,226
+5ghz_passivescan_background_loc1_1501.csv,5825,5.2,9.0,56.6,54.5,benign baseline,background,77
+5180mhz_jamming_9dbm_gaussiannoise_697.csv,5180,4.6,9.1,58.1,47.3,harmful interference candidate,gaussian_noise,226
+5ghz_passivescan_background_loc3_10092.csv,5180,7.4,13.1,56.2,44.6,benign baseline,background,225
+5180mhz_jamming_12dbm_gaussiannoise_433.csv,5180,5.0,9.1,58.1,47.7,harmful interference candidate,gaussian_noise,185
+5ghz_passivescan_background_loc3_2199.csv,5180,9.1,13.2,56.2,42.9,benign baseline,background,127
+5ghz_passivescan_background_loc1_6171.csv,5180,5.1,9.0,58.0,51.6,benign baseline,background,47
+5ghz_passivescan_background_loc3_3788.csv,5180,9.2,13.8,56.7,44.8,benign baseline,background,135
+5ghz_passivescan_background_loc3_7890.csv,5825,8.4,13.4,55.8,43.9,benign baseline,background,6
+2.4ghz_passivescan_background_loc1_4661.csv,2412,8.9,11.0,54.6,53.1,benign baseline,background,174
+5745mhz_jamming_9dbm_gaussiannoise_407.csv,5180,5.3,9.3,56.7,58.0,harmful interference candidate,gaussian_noise,218
+2.4ghz_passivescan_background_loc1_3661.csv,2412,7.4,11.0,53.8,49.5,benign baseline,background,152
+2.4ghz_passivescan_background_loc3_1913.csv,2412,21.5,15.6,55.0,49.6,benign baseline,background,141
+5805mhz_jamming_neg40dbm_gaussiannoise_46.csv,5805,9.5,9.2,58.2,37.5,harmful interference candidate,gaussian_noise,49
+5180mhz_jamming_6dbm_gaussiannoise_580.csv,5180,5.4,9.2,58.0,51.9,harmful interference candidate,gaussian_noise,128
+5180mhz_jamming_12dbm_gaussiannoise_420.csv,5180,5.1,9.0,58.1,49.2,harmful interference candidate,gaussian_noise,129
+5745mhz_jamming_9dbm_gaussiannoise_494.csv,5825,4.8,9.3,57.6,55.0,harmful interference candidate,gaussian_noise,112
+5ghz_passivescan_background_loc3_4002.csv,5180,9.6,14.1,55.9,44.4,benign baseline,background,99
+5ghz_passivescan_background_loc3_11119.csv,5180,7.2,13.8,57.5,46.4,benign baseline,background,220
+5745mhz_jamming_3dbm_gaussiannoise_782.csv,5180,5.0,9.4,55.3,57.2,harmful interference candidate,gaussian_noise,22
+2.4ghz_passivescan_background_loc2_2011.csv,2412,15.0,12.5,55.1,80.0,benign baseline,background,10
+5ghz_passivescan_background_loc1_4763.csv,5180,5.2,8.9,58.1,56.0,benign baseline,background,117
+2.4ghz_passivescan_background_loc2_3935.csv,2412,14.5,11.9,56.0,75.3,benign baseline,background,125
+2412mhz_jamming_9dbm_gaussiannoise_765.csv,2412,16.7,17.1,55.2,51.8,harmful interference candidate,gaussian_noise,100
+5ghz_passivescan_background_loc2_9351.csv,5180,8.7,10.5,57.8,45.8,benign baseline,background,155
+2.4ghz_passivescan_background_loc1_2090.csv,2412,6.1,12.5,52.8,47.7,benign baseline,background,175
+5ghz_passivescan_background_loc3_5901.csv,5180,9.2,13.7,56.9,45.0,benign baseline,background,122
+2.4ghz_passivescan_background_loc2_1244.csv,2412,13.2,11.7,56.0,73.5,benign baseline,background,183
+5ghz_passivescan_background_loc3_4556.csv,5180,9.7,14.7,55.3,45.7,benign baseline,background,72
+5805mhz_jamming_10dbm_singletone_20.csv,5805,33.3,15.1,49.2,181.7,harmful interference candidate,singletone,15
+5ghz_passivescan_background_loc2_8074.csv,5180,8.7,9.9,58.1,44.9,benign baseline,background,97
+5ghz_passivescan_background_loc2_3745.csv,5180,9.0,10.6,58.0,46.1,benign baseline,background,96
+2.4ghz_passivescan_floor_668.csv,2412,6.8,11.0,55.4,62.3,benign baseline,background,37
+5ghz_passivescan_background_loc1_13453.csv,5180,5.4,9.0,57.9,48.2,benign baseline,background,219
+2.4ghz_passivescan_floor_668.csv,2412,6.8,11.0,55.4,62.3,benign baseline,background,37
+2457mhz_jamming_12dbm_gaussiannoise_43.csv,2412,21.3,10.3,56.3,50.8,harmful interference candidate,gaussian_noise,102
+5ghz_passivescan_background_loc3_2851.csv,5180,9.2,13.2,55.9,43.1,benign baseline,background,147
+2457mhz_jamming_6dbm_gaussiannoise_905.csv,2412,18.5,19.6,52.6,48.2,harmful interference candidate,gaussian_noise,103
+5ghz_passivescan_background_loc3_5457.csv,5180,9.3,14.0,56.3,45.0,benign baseline,background,182
+5ghz_passivescan_background_loc1_13113.csv,5180,5.2,8.9,57.7,49.6,benign baseline,background,150
+2.4ghz_passivescan_floor_2729.csv,2412,6.9,11.1,55.3,63.8,benign baseline,background,163
+5ghz_passivescan_floor_12110.csv,5180,4.9,9.1,58.3,51.7,benign baseline,background,195
+5ghz_passivescan_floor_2669.csv,5180,4.8,9.0,58.2,50.7,benign baseline,background,61
+2412mhz_jamming_6dbm_gaussiannoise_360.csv,2462,17.1,18.1,53.7,54.3,harmful interference candidate,gaussian_noise,205
+5745mhz_jamming_3dbm_gaussiannoise_740.csv,5180,5.0,9.1,58.2,50.4,harmful interference candidate,gaussian_noise,107
+2457mhz_jamming_3dbm_gaussiannoise_732.csv,2412,16.0,15.3,54.8,44.1,harmful interference candidate,gaussian_noise,221
+5805mhz_jamming_neg40dbm_singletone_16.csv,5805,11.1,9.0,58.6,76.3,harmful interference candidate,singletone,20
+2457mhz_jamming_12dbm_gaussiannoise_946.csv,2412,21.9,12.9,55.2,50.2,harmful interference candidate,gaussian_noise,50
+2412mhz_jamming_9dbm_gaussiannoise_1051.csv,2412,17.3,17.8,55.1,52.8,harmful interference candidate,gaussian_noise,1
+2.4ghz_passivescan_floor_6205.csv,2412,6.2,11.9,52.2,52.9,benign baseline,background,44
+5ghz_passivescan_background_loc2_5298.csv,5180,9.4,12.6,57.6,46.9,benign baseline,background,24
+5ghz_passivescan_background_loc3_6070.csv,5180,9.3,13.5,56.4,45.8,benign baseline,background,146
+5745mhz_jamming_6dbm_gaussiannoise_956.csv,5180,5.4,9.1,58.2,47.9,harmful interference candidate,gaussian_noise,225
+2.4ghz_passivescan_floor_3406.csv,2412,6.6,11.0,55.0,66.1,benign baseline,background,38
+2.4ghz_passivescan_background_loc1_1909.csv,2412,6.6,13.1,53.3,53.9,benign baseline,background,82
+5ghz_passivescan_floor_9334.csv,5180,4.8,9.0,58.2,52.8,benign baseline,background,120
+5ghz_passivescan_background_loc2_1042.csv,5180,9.2,10.6,57.7,44.1,benign baseline,background,191
+5ghz_passivescan_background_loc2_6273.csv,5180,9.2,10.3,57.2,46.1,benign baseline,background,39
+5ghz_passivescan_background_loc1_4763.csv,5180,5.2,8.9,58.1,56.0,benign baseline,background,117
+5ghz_passivescan_background_loc3_6249.csv,5180,9.2,13.7,56.9,46.3,benign baseline,background,28
+5745mhz_jamming_6dbm_gaussiannoise_380.csv,5825,5.0,9.3,57.8,59.5,harmful interference candidate,gaussian_noise,126
+2.4ghz_passivescan_floor_4875.csv,2412,6.0,11.9,53.1,41.7,benign baseline,background,27
+5805mhz_jamming_10dbm_singletone_159.csv,5805,33.3,14.8,49.1,179.5,harmful interference candidate,singletone,131
+5745mhz_jamming_9dbm_gaussiannoise_610.csv,5180,5.5,9.3,57.1,58.2,harmful interference candidate,gaussian_noise,142
+2457mhz_jamming_6dbm_gaussiannoise_2.csv,2412,17.5,18.4,55.0,48.8,harmful interference candidate,gaussian_noise,127
+5180mhz_jamming_6dbm_gaussiannoise_436.csv,5180,5.4,9.3,57.4,52.6,harmful interference candidate,gaussian_noise,111
+5ghz_passivescan_background_loc3_5457.csv,5180,9.3,14.0,56.3,45.0,benign baseline,background,182
+5180mhz_jamming_6dbm_gaussiannoise_707.csv,5180,5.3,9.3,57.5,53.2,harmful interference candidate,gaussian_noise,212
+2412mhz_jamming_9dbm_gaussiannoise_858.csv,2412,19.5,17.4,52.7,49.6,harmful interference candidate,gaussian_noise,193
+5ghz_passivescan_background_loc2_5551.csv,5180,9.1,10.6,57.7,46.2,benign baseline,background,211
+2.4ghz_passivescan_floor_665.csv,2412,6.5,11.3,52.4,61.9,benign baseline,background,164
+5ghz_passivescan_background_loc3_2715.csv,5180,9.2,13.0,56.4,41.8,benign baseline,background,65
+5ghz_passivescan_background_loc3_5287.csv,5180,9.2,13.6,55.8,42.6,benign baseline,background,221
+5180mhz_jamming_6dbm_gaussiannoise_396.csv,5180,5.3,9.3,57.6,55.0,harmful interference candidate,gaussian_noise,37
+5ghz_passivescan_background_loc1_12892.csv,5180,5.3,9.0,57.7,52.3,benign baseline,background,137
+2412mhz_jamming_6dbm_gaussiannoise_625.csv,2412,18.8,18.2,53.5,50.0,harmful interference candidate,gaussian_noise,197
+5ghz_passivescan_background_loc2_2110.csv,5180,9.0,9.7,58.0,44.0,benign baseline,background,149
+2.4ghz_passivescan_background_loc1_380.csv,2412,6.1,12.1,53.3,43.2,benign baseline,background,179
+5ghz_passivescan_background_loc1_12411.csv,5180,5.1,9.0,57.5,51.6,benign baseline,background,110
+5180mhz_jamming_6dbm_gaussiannoise_946.csv,5825,5.0,9.1,58.2,53.4,harmful interference candidate,gaussian_noise,41
+5ghz_passivescan_background_loc1_10095.csv,5180,5.5,9.0,57.8,50.8,benign baseline,background,100
+2457mhz_jamming_6dbm_gaussiannoise_135.csv,2412,16.9,18.7,54.7,43.8,harmful interference candidate,gaussian_noise,79
+5180mhz_jamming_9dbm_gaussiannoise_697.csv,5180,4.6,9.1,58.1,47.3,harmful interference candidate,gaussian_noise,226
+5ghz_passivescan_floor_12110.csv,5180,4.9,9.1,58.3,51.7,benign baseline,background,195
+2.4ghz_passivescan_background_loc1_2144.csv,2412,6.6,11.8,54.1,49.7,benign baseline,background,159
+5180mhz_jamming_3dbm_gaussiannoise_100.csv,5180,4.8,9.3,57.5,54.1,harmful interference candidate,gaussian_noise,7
+5ghz_passivescan_background_loc3_395.csv,5180,9.0,12.9,57.3,45.6,benign baseline,background,58
+5ghz_passivescan_background_loc3_2199.csv,5180,9.1,13.2,56.2,42.9,benign baseline,background,127
+5745mhz_jamming_6dbm_gaussiannoise_1147.csv,5180,5.2,9.3,57.8,56.8,harmful interference candidate,gaussian_noise,191
+2457mhz_jamming_9dbm_gaussiannoise_417.csv,2412,19.5,14.0,54.9,51.1,harmful interference candidate,gaussian_noise,9
+2412mhz_jamming_6dbm_gaussiannoise_605.csv,2412,16.2,18.1,52.9,48.9,harmful interference candidate,gaussian_noise,176
+5ghz_passivescan_background_loc3_182.csv,5180,9.5,13.1,57.0,43.9,benign baseline,background,113
+5ghz_passivescan_background_loc1_4821.csv,5180,5.1,9.1,57.8,56.0,benign baseline,background,81
+5ghz_passivescan_floor_11206.csv,5180,4.6,9.1,58.2,48.8,benign baseline,background,17
+5ghz_passivescan_background_loc1_12109.csv,5180,5.5,9.0,57.9,48.4,benign baseline,background,98
+5ghz_passivescan_background_loc1_8070.csv,5180,5.3,9.1,57.9,56.8,benign baseline,background,172
+2412mhz_jamming_9dbm_gaussiannoise_858.csv,2412,19.5,17.4,52.7,49.6,harmful interference candidate,gaussian_noise,193
+5745mhz_jamming_6dbm_gaussiannoise_595.csv,5180,5.2,9.1,58.2,52.7,harmful interference candidate,gaussian_noise,39
+5805mhz_jamming_10dbm_singletone_77.csv,5805,33.3,15.2,49.0,181.3,harmful interference candidate,singletone,57
+5180mhz_jamming_9dbm_gaussiannoise_359.csv,5180,5.5,9.3,57.5,61.7,harmful interference candidate,gaussian_noise,13
+5ghz_passivescan_background_loc3_8452.csv,5180,8.1,13.2,55.5,44.9,benign baseline,background,108
+5ghz_passivescan_background_loc2_8957.csv,5180,9.3,10.2,57.7,45.3,benign baseline,background,92
+5745mhz_jamming_9dbm_gaussiannoise_816.csv,5180,5.3,9.3,57.4,57.3,harmful interference candidate,gaussian_noise,87
+5180mhz_jamming_9dbm_gaussiannoise_1006.csv,5180,5.1,9.3,57.4,55.3,harmful interference candidate,gaussian_noise,55
+5805mhz_jamming_10dbm_singletone_68.csv,5805,33.4,15.1,49.0,181.2,harmful interference candidate,singletone,6
+5745mhz_jamming_12dbm_gaussiannoise_463.csv,5180,5.9,9.2,57.1,54.0,harmful interference candidate,gaussian_noise,227
+2.4ghz_passivescan_background_loc1_3986.csv,2412,7.0,12.1,54.4,58.0,benign baseline,background,88
+5180mhz_jamming_6dbm_gaussiannoise_593.csv,5825,5.2,9.3,57.8,53.5,harmful interference candidate,gaussian_noise,179
+5ghz_passivescan_background_loc3_12425.csv,5180,7.6,13.0,54.6,44.5,benign baseline,background,18
+2457mhz_jamming_6dbm_gaussiannoise_135.csv,2412,16.9,18.7,54.7,43.8,harmful interference candidate,gaussian_noise,79
+5ghz_passivescan_background_loc3_9121.csv,5180,8.0,12.8,56.5,45.3,benign baseline,background,15
+5ghz_passivescan_background_loc1_4821.csv,5180,5.1,9.1,57.8,56.0,benign baseline,background,81
+5ghz_passivescan_background_loc2_12802.csv,5180,9.1,10.4,56.4,48.9,benign baseline,background,217
+2.4ghz_passivescan_floor_4722.csv,2412,6.0,12.0,51.4,53.1,benign baseline,background,101
+5180mhz_jamming_9dbm_gaussiannoise_44.csv,5825,5.0,9.3,57.5,54.0,harmful interference candidate,gaussian_noise,109
+5745mhz_jamming_12dbm_gaussiannoise_486.csv,5825,5.7,9.3,56.2,57.1,harmful interference candidate,gaussian_noise,94
+5180mhz_jamming_3dbm_gaussiannoise_820.csv,5180,5.0,9.1,58.2,53.8,harmful interference candidate,gaussian_noise,45
+5ghz_passivescan_floor_5702.csv,5180,4.7,9.0,58.2,52.7,benign baseline,background,140
+2412mhz_jamming_12dbm_gaussiannoise_754.csv,2412,19.5,13.0,54.5,54.0,harmful interference candidate,gaussian_noise,56
+5ghz_activescan_floor_91.csv,5805,9.1,9.6,50.8,48.4,benign baseline,background,34
+2.4ghz_passivescan_floor_6205.csv,2412,6.2,11.9,52.2,52.9,benign baseline,background,44
+5745mhz_jamming_6dbm_gaussiannoise_1067.csv,5180,4.9,9.2,56.8,55.0,harmful interference candidate,gaussian_noise,53
+5ghz_passivescan_floor_4362.csv,5180,4.8,9.1,57.8,50.6,benign baseline,background,59
+2.4ghz_passivescan_floor_807.csv,2412,6.6,11.3,53.6,68.2,benign baseline,background,154
+2.4ghz_passivescan_background_loc1_3661.csv,2412,7.4,11.0,53.8,49.5,benign baseline,background,152
+5745mhz_jamming_6dbm_gaussiannoise_115.csv,5180,5.5,9.3,57.5,55.0,harmful interference candidate,gaussian_noise,124
+2412mhz_jamming_9dbm_gaussiannoise_805.csv,2412,13.9,17.0,52.6,44.8,harmful interference candidate,gaussian_noise,222
+2.4ghz_passivescan_background_loc3_1630.csv,2412,17.7,14.1,55.1,54.0,benign baseline,background,78
+5ghz_passivescan_background_loc3_10092.csv,5180,7.4,13.1,56.2,44.6,benign baseline,background,225
+5ghz_passivescan_background_loc1_7501.csv,5180,5.2,9.0,57.9,53.2,benign baseline,background,70
+5745mhz_jamming_6dbm_gaussiannoise_1128.csv,5180,5.4,9.3,57.5,51.5,harmful interference candidate,gaussian_noise,52
+2.4ghz_passivescan_floor_4993.csv,2412,5.9,11.8,51.3,50.4,benign baseline,background,235
+5745mhz_jamming_9dbm_gaussiannoise_898.csv,5180,5.6,9.1,57.8,55.0,harmful interference candidate,gaussian_noise,89
+2.4ghz_passivescan_background_loc2_54.csv,2412,15.2,11.9,55.4,81.2,benign baseline,background,228
+5180mhz_jamming_6dbm_gaussiannoise_593.csv,5825,5.2,9.3,57.8,53.5,harmful interference candidate,gaussian_noise,179
+5ghz_passivescan_background_loc2_9351.csv,5180,8.7,10.5,57.8,45.8,benign baseline,background,155
+2457mhz_jamming_6dbm_gaussiannoise_486.csv,2412,18.9,19.3,53.2,49.6,harmful interference candidate,gaussian_noise,105
+5ghz_passivescan_floor_5184.csv,5180,4.7,9.3,57.4,60.3,benign baseline,background,230
+5ghz_passivescan_background_loc2_12307.csv,5180,9.0,10.0,58.1,45.5,benign baseline,background,56
+5745mhz_jamming_6dbm_gaussiannoise_956.csv,5180,5.4,9.1,58.2,47.9,harmful interference candidate,gaussian_noise,225
+5ghz_passivescan_background_loc1_1160.csv,5180,4.9,9.0,57.8,56.8,benign baseline,background,216
+2.4ghz_passivescan_background_loc1_4316.csv,2412,6.6,12.1,53.0,47.4,benign baseline,background,170
+5ghz_passivescan_background_loc1_10540.csv,5825,5.1,9.0,57.8,54.0,benign baseline,background,114
+5ghz_passivescan_floor_2669.csv,5180,4.8,9.0,58.2,50.7,benign baseline,background,61
+5ghz_passivescan_background_loc2_5403.csv,5180,9.2,10.6,58.0,46.1,benign baseline,background,129
+2457mhz_jamming_12dbm_gaussiannoise_763.csv,2412,21.8,12.3,55.1,53.5,harmful interference candidate,gaussian_noise,138
+5180mhz_jamming_9dbm_gaussiannoise_251.csv,5180,5.3,9.3,57.5,57.4,harmful interference candidate,gaussian_noise,177
+2.4ghz_passivescan_background_loc2_1132.csv,2412,13.9,12.9,55.9,74.1,benign baseline,background,109
+5180mhz_jamming_6dbm_gaussiannoise_950.csv,5180,5.5,9.3,57.5,52.3,harmful interference candidate,gaussian_noise,10
+5ghz_passivescan_background_loc1_9925.csv,5180,5.6,8.9,57.8,52.0,benign baseline,background,107
+5180mhz_jamming_3dbm_gaussiannoise_798.csv,5180,4.9,9.1,58.2,48.4,harmful interference candidate,gaussian_noise,207
+5ghz_passivescan_background_loc3_4803.csv,5180,9.7,14.1,55.8,45.5,benign baseline,background,231
+5180mhz_jamming_6dbm_gaussiannoise_707.csv,5180,5.3,9.3,57.5,53.2,harmful interference candidate,gaussian_noise,212
+2.4ghz_passivescan_floor_947.csv,2412,6.7,11.4,52.3,62.9,benign baseline,background,57
+5745mhz_jamming_9dbm_gaussiannoise_686.csv,5180,5.5,9.3,57.2,54.1,harmful interference candidate,gaussian_noise,159
+5ghz_passivescan_floor_6277.csv,5180,4.6,9.3,57.4,59.2,benign baseline,background,131
+2457mhz_jamming_3dbm_gaussiannoise_473.csv,2412,15.7,14.8,54.1,45.6,harmful interference candidate,gaussian_noise,199
+5ghz_passivescan_background_loc2_8957.csv,5180,9.3,10.2,57.7,45.3,benign baseline,background,92
+5ghz_passivescan_floor_8084.csv,5180,4.8,9.0,58.2,48.2,benign baseline,background,9
+5180mhz_jamming_12dbm_gaussiannoise_637.csv,5180,5.1,9.2,57.3,54.5,harmful interference candidate,gaussian_noise,213
+5ghz_passivescan_background_loc1_1017.csv,5180,5.1,8.9,57.9,56.8,benign baseline,background,35
+5805mhz_jamming_neg10dbm_singletone_76.csv,5805,12.1,9.7,55.7,165.1,harmful interference candidate,singletone,80
+5180mhz_jamming_3dbm_gaussiannoise_916.csv,5180,4.9,9.3,57.3,52.3,harmful interference candidate,gaussian_noise,119
+2.4ghz_passivescan_background_loc3_2294.csv,2412,21.6,14.4,55.0,55.9,benign baseline,background,186
+5745mhz_jamming_3dbm_gaussiannoise_61.csv,5180,4.9,9.3,57.6,56.2,harmful interference candidate,gaussian_noise,166
+5ghz_passivescan_background_loc2_1410.csv,5180,9.0,10.3,57.8,44.0,benign baseline,background,53
+5ghz_passivescan_background_loc3_5601.csv,5180,9.5,14.2,55.8,44.1,benign baseline,background,208
+2.4ghz_passivescan_floor_1864.csv,2412,7.0,11.2,52.5,59.4,benign baseline,background,84
+5ghz_passivescan_background_loc3_7890.csv,5825,8.4,13.4,55.8,43.9,benign baseline,background,6
+5ghz_passivescan_floor_5204.csv,5180,4.8,9.0,58.2,48.5,benign baseline,background,102
+5180mhz_jamming_3dbm_gaussiannoise_376.csv,5180,4.8,9.4,57.4,56.7,harmful interference candidate,gaussian_noise,110
+5ghz_passivescan_background_loc1_12699.csv,5180,5.5,9.0,58.0,53.9,benign baseline,background,181
+5ghz_passivescan_background_loc2_2659.csv,5180,9.4,10.8,57.3,47.0,benign baseline,background,64
+5ghz_passivescan_floor_6974.csv,5180,4.8,9.1,58.2,52.2,benign baseline,background,80
+5ghz_passivescan_floor_8084.csv,5180,4.8,9.0,58.2,48.2,benign baseline,background,9
+2412mhz_jamming_6dbm_gaussiannoise_372.csv,2412,19.2,18.2,53.9,53.8,harmful interference candidate,gaussian_noise,155
+5ghz_passivescan_background_loc1_13083.csv,5180,5.3,9.0,57.8,52.9,benign baseline,background,178
+2412mhz_jamming_6dbm_gaussiannoise_646.csv,2412,18.6,18.0,53.8,50.1,harmful interference candidate,gaussian_noise,167
+2412mhz_jamming_6dbm_gaussiannoise_611.csv,2412,18.6,18.1,53.6,48.8,harmful interference candidate,gaussian_noise,47
+5ghz_passivescan_background_loc3_4002.csv,5180,9.6,14.1,55.9,44.4,benign baseline,background,99
+2457mhz_jamming_12dbm_gaussiannoise_627.csv,2412,21.3,13.1,55.4,51.9,harmful interference candidate,gaussian_noise,59
+2457mhz_jamming_3dbm_gaussiannoise_21.csv,2412,14.8,15.1,54.6,44.5,harmful interference candidate,gaussian_noise,34
+2412mhz_jamming_9dbm_gaussiannoise_694.csv,2412,16.9,18.5,55.0,55.2,harmful interference candidate,gaussian_noise,173
+5ghz_passivescan_background_loc3_3516.csv,5180,9.8,14.8,55.9,45.2,benign baseline,background,158
+5ghz_passivescan_background_loc1_7681.csv,5180,5.2,8.9,58.0,49.2,benign baseline,background,132
+5180mhz_jamming_12dbm_gaussiannoise_434.csv,5180,5.3,9.2,55.7,50.5,harmful interference candidate,gaussian_noise,29
+5180mhz_jamming_12dbm_gaussiannoise_420.csv,5180,5.1,9.0,58.1,49.2,harmful interference candidate,gaussian_noise,129
+5180mhz_jamming_9dbm_gaussiannoise_1101.csv,5180,5.0,9.3,57.4,57.5,harmful interference candidate,gaussian_noise,236
+2.4ghz_passivescan_background_loc1_1366.csv,2412,6.3,12.6,54.4,48.3,benign baseline,background,134
+5ghz_passivescan_background_loc2_12736.csv,5180,8.6,10.0,58.0,45.7,benign baseline,background,75
+5ghz_passivescan_background_loc3_10881.csv,5180,7.4,13.4,56.7,45.9,benign baseline,background,193
+5ghz_passivescan_background_loc2_9782.csv,5180,8.7,10.7,57.7,45.9,benign baseline,background,21
+5180mhz_jamming_6dbm_gaussiannoise_142.csv,5180,4.9,9.1,58.2,49.7,harmful interference candidate,gaussian_noise,97
+5180mhz_jamming_3dbm_gaussiannoise_473.csv,5180,5.2,9.1,58.2,50.2,harmful interference candidate,gaussian_noise,3
+5180mhz_jamming_12dbm_gaussiannoise_100.csv,5180,5.3,9.1,58.1,54.1,harmful interference candidate,gaussian_noise,64
+5180mhz_jamming_3dbm_gaussiannoise_74.csv,5180,5.0,9.1,58.2,51.2,harmful interference candidate,gaussian_noise,88
+2.4ghz_passivescan_floor_4627.csv,2412,6.7,11.2,55.1,71.5,benign baseline,background,20
+2457mhz_jamming_9dbm_gaussiannoise_993.csv,2412,20.1,14.1,54.9,54.7,harmful interference candidate,gaussian_noise,70
+2.4ghz_passivescan_floor_6832.csv,2412,5.9,11.9,52.9,45.3,benign baseline,background,238
+5745mhz_jamming_6dbm_gaussiannoise_250.csv,5180,5.2,9.1,58.3,54.5,harmful interference candidate,gaussian_noise,153
+2457mhz_jamming_12dbm_gaussiannoise_457.csv,2412,23.0,12.5,55.5,54.2,harmful interference candidate,gaussian_noise,178
+5745mhz_jamming_12dbm_gaussiannoise_354.csv,5180,5.4,9.1,57.6,50.8,harmful interference candidate,gaussian_noise,186
+2412mhz_jamming_3dbm_gaussiannoise_694.csv,2412,15.3,15.4,54.1,45.0,harmful interference candidate,gaussian_noise,202
+2457mhz_jamming_12dbm_gaussiannoise_627.csv,2412,21.3,13.1,55.4,51.9,harmful interference candidate,gaussian_noise,59
+5745mhz_jamming_3dbm_gaussiannoise_596.csv,5180,4.7,9.1,58.2,49.8,harmful interference candidate,gaussian_noise,168
+5ghz_passivescan_background_loc2_4452.csv,5180,9.1,11.0,57.5,45.5,benign baseline,background,130
+2.4ghz_passivescan_background_loc2_414.csv,2412,13.9,12.8,55.6,79.2,benign baseline,background,79
+5ghz_passivescan_background_loc3_3638.csv,5180,9.7,13.5,55.9,43.8,benign baseline,background,7
+5ghz_activescan_background_loc2_745.csv,5805,8.9,9.6,50.4,44.8,benign baseline,background,69
+2.4ghz_passivescan_floor_5349.csv,2412,5.9,11.8,53.2,51.7,benign baseline,background,2
+5745mhz_jamming_3dbm_gaussiannoise_130.csv,5180,5.1,9.3,57.5,55.9,harmful interference candidate,gaussian_noise,230
+2412mhz_jamming_3dbm_gaussiannoise_454.csv,2412,11.8,16.0,54.6,44.4,harmful interference candidate,gaussian_noise,164
+2.4ghz_passivescan_floor_2023.csv,2412,7.0,11.1,54.8,62.4,benign baseline,background,91
+5745mhz_jamming_12dbm_gaussiannoise_266.csv,5180,5.4,9.3,56.8,59.8,harmful interference candidate,gaussian_noise,137
+5ghz_passivescan_background_loc2_2659.csv,5180,9.4,10.8,57.3,47.0,benign baseline,background,64
+2457mhz_jamming_12dbm_gaussiannoise_608.csv,2412,23.0,12.2,56.0,52.8,harmful interference candidate,gaussian_noise,121
+5ghz_passivescan_background_loc1_12089.csv,5180,5.7,9.0,57.9,54.7,benign baseline,background,105
+5745mhz_jamming_6dbm_gaussiannoise_1147.csv,5180,5.2,9.3,57.8,56.8,harmful interference candidate,gaussian_noise,191
+2.4ghz_passivescan_background_loc3_860.csv,2412,17.0,13.6,56.5,48.7,benign baseline,background,224
+5ghz_passivescan_background_loc2_6324.csv,5180,8.9,10.1,58.0,45.2,benign baseline,background,73
+2457mhz_jamming_3dbm_gaussiannoise_442.csv,2412,15.0,14.6,52.6,44.0,harmful interference candidate,gaussian_noise,215
+5ghz_passivescan_background_loc1_10735.csv,5180,5.7,8.9,57.7,53.6,benign baseline,background,67
+5ghz_passivescan_background_loc1_7754.csv,5180,5.4,9.0,58.0,51.7,benign baseline,background,116
+2457mhz_jamming_9dbm_gaussiannoise_505.csv,2412,16.4,14.0,55.1,50.4,harmful interference candidate,gaussian_noise,43
+5ghz_passivescan_background_loc1_5697.csv,5180,4.9,9.0,58.0,51.0,benign baseline,background,184
+5180mhz_jamming_3dbm_gaussiannoise_376.csv,5180,4.8,9.4,57.4,56.7,harmful interference candidate,gaussian_noise,110
+2.4ghz_passivescan_floor_4993.csv,2412,5.9,11.8,51.3,50.4,benign baseline,background,235
+5ghz_passivescan_background_loc2_1410.csv,5180,9.0,10.3,57.8,44.0,benign baseline,background,53
+5ghz_passivescan_background_loc3_6883.csv,5180,9.2,14.1,56.6,46.2,benign baseline,background,0
+5ghz_passivescan_background_loc2_10374.csv,5180,9.2,12.3,56.8,46.9,benign baseline,background,188
+5ghz_passivescan_background_loc3_12425.csv,5180,7.6,13.0,54.6,44.5,benign baseline,background,18
+2457mhz_jamming_12dbm_gaussiannoise_500.csv,2412,22.6,11.8,56.0,53.4,harmful interference candidate,gaussian_noise,95
+5745mhz_jamming_6dbm_gaussiannoise_636.csv,5180,5.2,9.4,55.2,55.4,harmful interference candidate,gaussian_noise,83
+5ghz_passivescan_background_loc1_9905.csv,5180,5.4,8.9,57.9,48.1,benign baseline,background,128
+5745mhz_jamming_12dbm_gaussiannoise_354.csv,5180,5.4,9.1,57.6,50.8,harmful interference candidate,gaussian_noise,186
+5ghz_passivescan_background_loc1_8659.csv,5180,6.4,9.0,57.0,46.9,benign baseline,background,30
+5180mhz_jamming_3dbm_gaussiannoise_755.csv,5180,5.0,9.1,57.8,51.7,harmful interference candidate,gaussian_noise,33
+5ghz_passivescan_background_loc2_5403.csv,5180,9.2,10.6,58.0,46.1,benign baseline,background,129
+5805mhz_jamming_neg40dbm_singletone_28.csv,5805,11.2,9.0,58.5,76.0,harmful interference candidate,singletone,25
+2457mhz_jamming_6dbm_gaussiannoise_732.csv,2412,18.8,19.4,55.1,48.5,harmful interference candidate,gaussian_noise,194
+5180mhz_jamming_3dbm_gaussiannoise_494.csv,5180,5.0,9.3,57.4,57.0,harmful interference candidate,gaussian_noise,101
+5180mhz_jamming_3dbm_gaussiannoise_473.csv,5180,5.2,9.1,58.2,50.2,harmful interference candidate,gaussian_noise,3
+2412mhz_jamming_9dbm_gaussiannoise_61.csv,2412,19.3,17.4,53.3,53.3,harmful interference candidate,gaussian_noise,114
+2412mhz_jamming_9dbm_gaussiannoise_585.csv,2412,20.2,17.9,53.1,52.1,harmful interference candidate,gaussian_noise,140
+5ghz_passivescan_floor_852.csv,5180,4.6,9.3,57.5,53.8,benign baseline,background,227
+5ghz_passivescan_background_loc1_2385.csv,5180,4.9,9.0,57.6,56.9,benign baseline,background,151
+5ghz_passivescan_background_loc3_6852.csv,5180,9.0,14.3,56.7,46.4,benign baseline,background,26
+5ghz_passivescan_background_loc1_7902.csv,5180,5.7,9.0,57.7,55.3,benign baseline,background,111
+5745mhz_jamming_9dbm_gaussiannoise_276.csv,5180,5.5,9.6,48.4,53.1,harmful interference candidate,gaussian_noise,216
+5805mhz_jamming_10dbm_singletone_159.csv,5805,33.3,14.8,49.1,179.5,harmful interference candidate,singletone,131
+2.4ghz_passivescan_background_loc2_3949.csv,2412,14.2,12.7,55.2,79.9,benign baseline,background,40
+5745mhz_jamming_9dbm_gaussiannoise_484.csv,5180,5.5,9.3,55.5,56.4,harmful interference candidate,gaussian_noise,54
+2457mhz_jamming_12dbm_gaussiannoise_888.csv,2412,21.1,12.7,56.2,54.5,harmful interference candidate,gaussian_noise,130
+2.4ghz_passivescan_background_loc3_824.csv,2412,17.7,14.8,55.7,50.6,benign baseline,background,232
+2.4ghz_passivescan_background_loc3_2981.csv,2412,18.4,20.6,53.3,69.2,benign baseline,background,45
+2457mhz_jamming_9dbm_gaussiannoise_993.csv,2412,20.1,14.1,54.9,54.7,harmful interference candidate,gaussian_noise,70
+5ghz_passivescan_background_loc1_2660.csv,5180,5.1,8.9,57.4,57.5,benign baseline,background,223
+2412mhz_jamming_3dbm_gaussiannoise_742.csv,2412,11.5,16.1,54.7,46.1,harmful interference candidate,gaussian_noise,28
+5ghz_passivescan_background_loc3_8452.csv,5180,8.1,13.2,55.5,44.9,benign baseline,background,108
+5745mhz_jamming_6dbm_gaussiannoise_1152.csv,5180,5.2,9.1,58.2,50.3,harmful interference candidate,gaussian_noise,116
+5ghz_passivescan_background_loc3_395.csv,5180,9.0,12.9,57.3,45.6,benign baseline,background,58
+5ghz_passivescan_background_loc1_10568.csv,5180,5.3,8.9,57.9,51.1,benign baseline,background,204
+5180mhz_jamming_3dbm_gaussiannoise_74.csv,5180,5.0,9.1,58.2,51.2,harmful interference candidate,gaussian_noise,88
+5ghz_passivescan_background_loc3_3788.csv,5180,9.2,13.8,56.7,44.8,benign baseline,background,135
+5180mhz_jamming_9dbm_gaussiannoise_1006.csv,5180,5.1,9.3,57.4,55.3,harmful interference candidate,gaussian_noise,55
+5ghz_passivescan_floor_5204.csv,5180,4.8,9.0,58.2,48.5,benign baseline,background,102
+5745mhz_jamming_9dbm_gaussiannoise_872.csv,5180,5.5,9.1,57.7,51.5,harmful interference candidate,gaussian_noise,63
+5ghz_passivescan_background_loc3_1712.csv,5180,9.2,13.0,57.0,43.6,benign baseline,background,11
+5ghz_passivescan_background_loc3_308.csv,5180,9.3,13.1,57.0,45.3,benign baseline,background,74
+2457mhz_jamming_12dbm_gaussiannoise_457.csv,2412,23.0,12.5,55.5,54.2,harmful interference candidate,gaussian_noise,178
+5805mhz_jamming_neg10dbm_singletone_162.csv,5805,12.1,9.7,55.8,166.8,harmful interference candidate,singletone,154
+2412mhz_jamming_6dbm_gaussiannoise_22.csv,2412,15.5,18.0,53.0,46.9,harmful interference candidate,gaussian_noise,24
+5745mhz_jamming_12dbm_gaussiannoise_463.csv,5180,5.9,9.2,57.1,54.0,harmful interference candidate,gaussian_noise,227
+5ghz_passivescan_background_loc1_7681.csv,5180,5.2,8.9,58.0,49.2,benign baseline,background,132
+2.4ghz_passivescan_floor_3282.csv,2412,6.6,11.3,53.6,67.7,benign baseline,background,95
+5ghz_passivescan_background_loc2_2110.csv,5180,9.0,9.7,58.0,44.0,benign baseline,background,149
+2.4ghz_passivescan_background_loc3_3151.csv,2412,18.2,17.9,54.0,61.5,benign baseline,background,136
+2457mhz_jamming_9dbm_gaussiannoise_472.csv,2412,19.9,14.0,55.2,48.6,harmful interference candidate,gaussian_noise,184
+5ghz_passivescan_floor_1910.csv,5180,4.8,9.0,58.2,54.5,benign baseline,background,1
+5805mhz_jamming_10dbm_singletone_194.csv,5805,33.2,15.1,49.2,180.6,harmful interference candidate,singletone,0
+5ghz_passivescan_background_loc2_5880.csv,5180,8.9,10.9,58.0,44.6,benign baseline,background,51
+2457mhz_jamming_3dbm_gaussiannoise_732.csv,2412,16.0,15.3,54.8,44.1,harmful interference candidate,gaussian_noise,221
+5ghz_passivescan_background_loc3_12713.csv,5825,7.3,13.1,55.6,43.9,benign baseline,background,192
+5180mhz_jamming_9dbm_gaussiannoise_220.csv,5825,5.5,9.3,57.5,59.4,harmful interference candidate,gaussian_noise,12
+5ghz_passivescan_floor_6351.csv,5180,4.8,9.3,57.3,53.2,benign baseline,background,8
+5ghz_passivescan_background_loc1_13083.csv,5180,5.3,9.0,57.8,52.9,benign baseline,background,178
+2457mhz_jamming_12dbm_gaussiannoise_566.csv,2412,22.7,12.4,56.2,56.3,harmful interference candidate,gaussian_noise,48
+2.4ghz_passivescan_background_loc1_3637.csv,2412,7.0,12.3,53.7,57.8,benign baseline,background,198
+2412mhz_jamming_12dbm_gaussiannoise_472.csv,2412,17.6,12.9,54.7,50.4,harmful interference candidate,gaussian_noise,72
+2.4ghz_passivescan_background_loc2_3126.csv,2412,13.1,12.1,55.9,75.5,benign baseline,background,222
+2412mhz_jamming_6dbm_gaussiannoise_591.csv,2412,18.3,17.9,54.5,49.0,harmful interference candidate,gaussian_noise,85
+2412mhz_jamming_3dbm_gaussiannoise_246.csv,2412,14.4,16.3,54.0,46.5,harmful interference candidate,gaussian_noise,86
+5180mhz_jamming_12dbm_gaussiannoise_293.csv,5180,5.5,9.3,57.4,54.4,harmful interference candidate,gaussian_noise,136
+2412mhz_jamming_3dbm_gaussiannoise_456.csv,2412,15.8,14.7,53.0,45.4,harmful interference candidate,gaussian_noise,162
+5ghz_passivescan_background_loc3_9121.csv,5180,8.0,12.8,56.5,45.3,benign baseline,background,15
+2.4ghz_passivescan_background_loc3_1654.csv,2412,18.1,13.2,55.9,53.3,benign baseline,background,226
+5ghz_passivescan_background_loc1_11048.csv,5180,5.3,9.0,58.0,54.3,benign baseline,background,138
+5745mhz_jamming_12dbm_gaussiannoise_662.csv,5180,5.6,9.0,57.9,52.8,harmful interference candidate,gaussian_noise,170
+5ghz_passivescan_background_loc1_12109.csv,5180,5.5,9.0,57.9,48.4,benign baseline,background,98
+5745mhz_jamming_3dbm_gaussiannoise_1070.csv,5180,5.0,9.1,58.2,49.7,harmful interference candidate,gaussian_noise,180
+5ghz_passivescan_background_loc1_7127.csv,5180,5.8,9.0,57.9,51.9,benign baseline,background,212
+2457mhz_jamming_9dbm_gaussiannoise_472.csv,2412,19.9,14.0,55.2,48.6,harmful interference candidate,gaussian_noise,184
+5ghz_passivescan_background_loc3_4556.csv,5180,9.7,14.7,55.3,45.7,benign baseline,background,72
+5745mhz_jamming_3dbm_gaussiannoise_563.csv,5180,5.0,9.1,58.2,50.6,harmful interference candidate,gaussian_noise,38
+5745mhz_jamming_9dbm_gaussiannoise_529.csv,5180,5.7,9.3,55.5,58.7,harmful interference candidate,gaussian_noise,150
+5ghz_passivescan_background_loc3_1712.csv,5180,9.2,13.0,57.0,43.6,benign baseline,background,11
+5745mhz_jamming_12dbm_gaussiannoise_453.csv,5180,5.2,9.3,55.1,54.8,harmful interference candidate,gaussian_noise,165
+5180mhz_jamming_6dbm_gaussiannoise_950.csv,5180,5.5,9.3,57.5,52.3,harmful interference candidate,gaussian_noise,10
+5745mhz_jamming_9dbm_gaussiannoise_1730.csv,5180,5.3,9.3,57.1,55.8,harmful interference candidate,gaussian_noise,238
+5ghz_passivescan_floor_6351.csv,5180,4.8,9.3,57.3,53.2,benign baseline,background,8
+5ghz_passivescan_background_loc1_7754.csv,5180,5.4,9.0,58.0,51.7,benign baseline,background,116
+5ghz_passivescan_floor_5889.csv,5180,4.8,9.3,57.3,58.6,benign baseline,background,205
+5805mhz_jamming_neg10dbm_singletone_148.csv,5805,12.0,9.6,55.8,166.4,harmful interference candidate,singletone,19
+5ghz_passivescan_background_loc1_2660.csv,5180,5.1,8.9,57.4,57.5,benign baseline,background,223
+2.4ghz_passivescan_background_loc1_2819.csv,2412,7.5,12.1,54.1,52.2,benign baseline,background,214
+2412mhz_jamming_12dbm_gaussiannoise_683.csv,2412,21.2,13.1,54.5,53.2,harmful interference candidate,gaussian_noise,98
+2.4ghz_passivescan_background_loc1_2144.csv,2412,6.6,11.8,54.1,49.7,benign baseline,background,159
+5ghz_passivescan_background_loc3_6852.csv,5180,9.0,14.3,56.7,46.4,benign baseline,background,26
+5ghz_passivescan_background_loc2_12802.csv,5180,9.1,10.4,56.4,48.9,benign baseline,background,217
+5ghz_passivescan_floor_2512.csv,5180,4.5,9.1,58.1,53.4,benign baseline,background,176
+5745mhz_jamming_6dbm_gaussiannoise_366.csv,5180,5.5,9.1,58.3,53.0,harmful interference candidate,gaussian_noise,90
+5ghz_passivescan_background_loc2_12526.csv,5180,8.8,9.9,58.0,44.9,benign baseline,background,55
+2412mhz_jamming_6dbm_gaussiannoise_476.csv,2412,18.9,18.1,54.3,52.6,harmful interference candidate,gaussian_noise,118
+5ghz_passivescan_background_loc2_12958.csv,5180,9.0,10.8,57.8,46.4,benign baseline,background,126
+5745mhz_jamming_9dbm_gaussiannoise_1913.csv,5180,5.6,9.3,57.5,55.3,harmful interference candidate,gaussian_noise,91
+5ghz_passivescan_background_loc3_4283.csv,5180,9.5,13.6,55.7,45.9,benign baseline,background,234
+5ghz_passivescan_background_loc2_12168.csv,5180,8.7,10.3,58.0,45.1,benign baseline,background,52
+5ghz_passivescan_background_loc2_12736.csv,5180,8.6,10.0,58.0,45.7,benign baseline,background,75
+5ghz_activescan_floor_91.csv,5805,9.1,9.6,50.8,48.4,benign baseline,background,34
+5ghz_passivescan_background_loc1_1017.csv,5180,5.1,8.9,57.9,56.8,benign baseline,background,35
+5180mhz_jamming_12dbm_gaussiannoise_434.csv,5180,5.3,9.2,55.7,50.5,harmful interference candidate,gaussian_noise,29
+2412mhz_jamming_9dbm_gaussiannoise_573.csv,2412,18.8,17.7,52.6,54.7,harmful interference candidate,gaussian_noise,27
+5745mhz_jamming_3dbm_gaussiannoise_123.csv,5180,4.8,9.1,58.3,51.1,harmful interference candidate,gaussian_noise,36
+5745mhz_jamming_9dbm_gaussiannoise_1436.csv,5180,5.0,9.1,58.1,49.1,harmful interference candidate,gaussian_noise,31
+2412mhz_jamming_6dbm_gaussiannoise_750.csv,2412,19.0,18.2,53.0,53.3,harmful interference candidate,gaussian_noise,187
+5745mhz_jamming_12dbm_gaussiannoise_812.csv,5180,5.2,9.3,56.7,59.4,harmful interference candidate,gaussian_noise,5
+2412mhz_jamming_3dbm_gaussiannoise_761.csv,2412,11.7,15.9,54.5,50.3,harmful interference candidate,gaussian_noise,217
+5ghz_passivescan_background_loc3_3708.csv,5825,9.2,13.7,55.7,42.9,benign baseline,background,63
+5ghz_passivescan_background_loc1_7127.csv,5180,5.8,9.0,57.9,51.9,benign baseline,background,212
+2412mhz_jamming_3dbm_gaussiannoise_246.csv,2412,14.4,16.3,54.0,46.5,harmful interference candidate,gaussian_noise,86
+2.4ghz_passivescan_floor_5171.csv,2412,5.8,11.9,53.5,52.9,benign baseline,background,43
+5805mhz_jamming_neg10dbm_gaussiannoise_76.csv,5805,15.1,11.6,58.4,39.4,harmful interference candidate,gaussian_noise,106
+5ghz_passivescan_background_loc3_2715.csv,5180,9.2,13.0,56.4,41.8,benign baseline,background,65
+5180mhz_jamming_6dbm_gaussiannoise_436.csv,5180,5.4,9.3,57.4,52.6,harmful interference candidate,gaussian_noise,111
+5745mhz_jamming_3dbm_gaussiannoise_582.csv,5180,5.3,9.3,57.4,60.3,harmful interference candidate,gaussian_noise,122
+2.4ghz_passivescan_background_loc3_1913.csv,2412,21.5,15.6,55.0,49.6,benign baseline,background,141
+5745mhz_jamming_6dbm_gaussiannoise_842.csv,5180,5.2,9.2,57.8,55.5,harmful interference candidate,gaussian_noise,51
+5745mhz_jamming_9dbm_gaussiannoise_847.csv,5180,5.5,9.3,57.5,57.4,harmful interference candidate,gaussian_noise,44
+2457mhz_jamming_6dbm_gaussiannoise_644.csv,2412,17.7,18.5,55.1,51.7,harmful interference candidate,gaussian_noise,92
+5ghz_passivescan_floor_3697.csv,5180,4.9,9.1,58.2,50.9,benign baseline,background,66
+2412mhz_jamming_9dbm_gaussiannoise_765.csv,2412,16.7,17.1,55.2,51.8,harmful interference candidate,gaussian_noise,100
+5180mhz_jamming_12dbm_gaussiannoise_159.csv,5180,5.2,9.3,57.3,51.4,harmful interference candidate,gaussian_noise,99
+2412mhz_jamming_9dbm_gaussiannoise_585.csv,2412,20.2,17.9,53.1,52.1,harmful interference candidate,gaussian_noise,140
+2412mhz_jamming_12dbm_gaussiannoise_966.csv,2412,21.3,13.1,54.7,49.6,harmful interference candidate,gaussian_noise,171
+5ghz_passivescan_background_loc2_12488.csv,5180,8.8,10.5,57.9,44.6,benign baseline,background,162
+5ghz_passivescan_background_loc3_5601.csv,5180,9.5,14.2,55.8,44.1,benign baseline,background,208
+5745mhz_jamming_6dbm_gaussiannoise_59.csv,5180,5.4,9.3,57.5,56.4,harmful interference candidate,gaussian_noise,104
+5745mhz_jamming_6dbm_gaussiannoise_1152.csv,5180,5.2,9.1,58.2,50.3,harmful interference candidate,gaussian_noise,116
+5ghz_activescan_background_loc1_1044.csv,5805,4.4,9.5,56.4,57.1,benign baseline,background,68
+5ghz_passivescan_background_loc3_1185.csv,5180,9.0,13.5,56.0,44.2,benign baseline,background,4
+2457mhz_jamming_9dbm_gaussiannoise_212.csv,2412,20.6,14.0,54.7,48.9,harmful interference candidate,gaussian_noise,235
+5ghz_passivescan_background_loc2_5120.csv,5180,9.1,13.4,57.2,47.3,benign baseline,background,201
+5745mhz_jamming_3dbm_gaussiannoise_1070.csv,5180,5.0,9.1,58.2,49.7,harmful interference candidate,gaussian_noise,180
+2457mhz_jamming_6dbm_gaussiannoise_659.csv,2412,18.9,18.8,55.1,50.4,harmful interference candidate,gaussian_noise,190
+2457mhz_jamming_3dbm_gaussiannoise_21.csv,2412,14.8,15.1,54.6,44.5,harmful interference candidate,gaussian_noise,34
+5ghz_passivescan_background_loc3_11661.csv,5180,7.3,13.1,55.9,42.5,benign baseline,background,103
+5745mhz_jamming_9dbm_gaussiannoise_1436.csv,5180,5.0,9.1,58.1,49.1,harmful interference candidate,gaussian_noise,31
+2457mhz_jamming_3dbm_gaussiannoise_473.csv,2412,15.7,14.8,54.1,45.6,harmful interference candidate,gaussian_noise,199
+5ghz_activescan_background_loc2_631.csv,5805,8.6,9.5,52.8,43.9,benign baseline,background,31
+5745mhz_jamming_9dbm_gaussiannoise_1497.csv,5180,5.4,9.2,57.6,53.2,harmful interference candidate,gaussian_noise,35
+2.4ghz_passivescan_background_loc2_2265.csv,2412,18.5,12.3,55.2,79.7,benign baseline,background,153
+2457mhz_jamming_12dbm_gaussiannoise_519.csv,2412,22.0,12.9,56.0,54.6,harmful interference candidate,gaussian_noise,40
+5745mhz_jamming_9dbm_gaussiannoise_2.csv,5180,5.7,9.0,57.3,51.0,harmful interference candidate,gaussian_noise,75
+5ghz_passivescan_background_loc3_308.csv,5180,9.3,13.1,57.0,45.3,benign baseline,background,74
+5ghz_activescan_background_loc2_1280.csv,5805,8.1,9.4,55.3,45.4,benign baseline,background,86
+5ghz_passivescan_background_loc2_12488.csv,5180,8.8,10.5,57.9,44.6,benign baseline,background,162
+5ghz_passivescan_background_loc3_6003.csv,5180,9.6,14.0,56.7,48.1,benign baseline,background,119
+5745mhz_jamming_3dbm_gaussiannoise_740.csv,5180,5.0,9.1,58.2,50.4,harmful interference candidate,gaussian_noise,107
+5ghz_passivescan_background_loc1_5697.csv,5180,4.9,9.0,58.0,51.0,benign baseline,background,184
+2457mhz_jamming_12dbm_gaussiannoise_888.csv,2412,21.1,12.7,56.2,54.5,harmful interference candidate,gaussian_noise,130
+5180mhz_jamming_6dbm_gaussiannoise_380.csv,5180,4.7,9.0,58.2,50.2,harmful interference candidate,gaussian_noise,149
+5ghz_passivescan_background_loc1_2385.csv,5180,4.9,9.0,57.6,56.9,benign baseline,background,151
+2.4ghz_passivescan_floor_5254.csv,2412,5.9,11.9,52.1,42.5,benign baseline,background,118
+2412mhz_jamming_6dbm_gaussiannoise_625.csv,2412,18.8,18.2,53.5,50.0,harmful interference candidate,gaussian_noise,197
+5ghz_activescan_background_loc1_1044.csv,5805,4.4,9.5,56.4,57.1,benign baseline,background,68
+5ghz_passivescan_background_loc1_316.csv,5180,5.3,9.0,57.6,55.7,benign baseline,background,190
+5805mhz_jamming_10dbm_singletone_194.csv,5805,33.2,15.1,49.2,180.6,harmful interference candidate,singletone,0
+5ghz_passivescan_background_loc2_12403.csv,5180,8.8,11.3,57.6,45.7,benign baseline,background,133
+5ghz_passivescan_background_loc2_12958.csv,5180,9.0,10.8,57.8,46.4,benign baseline,background,126
+5ghz_passivescan_background_loc1_12089.csv,5180,5.7,9.0,57.9,54.7,benign baseline,background,105
+5ghz_passivescan_background_loc3_7546.csv,5180,9.6,14.3,52.0,44.2,benign baseline,background,218
+2.4ghz_passivescan_floor_3457.csv,2412,7.0,11.2,53.5,69.7,benign baseline,background,202
+2457mhz_jamming_6dbm_gaussiannoise_272.csv,2412,16.6,18.7,53.2,48.4,harmful interference candidate,gaussian_noise,204
+5ghz_passivescan_background_loc3_2137.csv,5180,9.1,13.1,55.8,43.5,benign baseline,background,236
+5745mhz_jamming_9dbm_gaussiannoise_1771.csv,5180,5.3,9.3,55.3,53.9,harmful interference candidate,gaussian_noise,23
+5ghz_passivescan_background_loc1_7902.csv,5180,5.7,9.0,57.7,55.3,benign baseline,background,111
+2412mhz_jamming_9dbm_gaussiannoise_102.csv,2412,18.5,17.5,52.5,51.7,harmful interference candidate,gaussian_noise,18
+2412mhz_jamming_9dbm_gaussiannoise_805.csv,2412,13.9,17.0,52.6,44.8,harmful interference candidate,gaussian_noise,222
+5180mhz_jamming_3dbm_gaussiannoise_308.csv,5180,4.8,9.3,58.0,54.1,harmful interference candidate,gaussian_noise,46
+5745mhz_jamming_3dbm_gaussiannoise_675.csv,5180,4.9,9.4,57.8,56.9,harmful interference candidate,gaussian_noise,71
+5ghz_passivescan_background_loc2_10374.csv,5180,9.2,12.3,56.8,46.9,benign baseline,background,188
+5745mhz_jamming_12dbm_gaussiannoise_373.csv,5180,5.7,9.0,57.6,53.9,harmful interference candidate,gaussian_noise,196
+5745mhz_jamming_3dbm_gaussiannoise_946.csv,5180,4.9,9.4,57.4,55.0,harmful interference candidate,gaussian_noise,210
+5745mhz_jamming_9dbm_gaussiannoise_1083.csv,5180,4.9,9.4,54.7,55.7,harmful interference candidate,gaussian_noise,144
+5ghz_activescan_background_loc2_1348.csv,5805,8.1,9.5,55.0,45.7,benign baseline,background,206
+2412mhz_jamming_3dbm_gaussiannoise_509.csv,2412,15.2,15.0,53.2,47.2,harmful interference candidate,gaussian_noise,58
+2.4ghz_passivescan_background_loc3_1837.csv,2412,18.7,14.8,55.6,49.4,benign baseline,background,29
+2412mhz_jamming_9dbm_gaussiannoise_293.csv,2412,20.6,15.9,53.0,51.1,harmful interference candidate,gaussian_noise,175
+5ghz_passivescan_background_loc3_8551.csv,5180,8.0,12.8,55.7,44.4,benign baseline,background,36
+5745mhz_jamming_6dbm_gaussiannoise_923.csv,5180,5.0,9.3,57.9,56.1,harmful interference candidate,gaussian_noise,145
+5180mhz_jamming_9dbm_gaussiannoise_1096.csv,5180,5.4,9.3,57.4,56.5,harmful interference candidate,gaussian_noise,200
+5ghz_passivescan_background_loc1_7782.csv,5180,5.4,9.0,57.7,48.6,benign baseline,background,139
+2457mhz_jamming_12dbm_gaussiannoise_831.csv,2412,22.4,12.7,55.8,51.8,harmful interference candidate,gaussian_noise,148
+5745mhz_jamming_9dbm_gaussiannoise_1547.csv,5180,5.2,9.1,57.6,48.9,harmful interference candidate,gaussian_noise,65
+5745mhz_jamming_6dbm_gaussiannoise_326.csv,5180,5.2,9.3,57.5,57.9,harmful interference candidate,gaussian_noise,157
+2457mhz_jamming_6dbm_gaussiannoise_659.csv,2412,18.9,18.8,55.1,50.4,harmful interference candidate,gaussian_noise,190
+5ghz_passivescan_floor_9906.csv,5180,4.6,9.1,57.9,53.3,benign baseline,background,49
+2457mhz_jamming_6dbm_gaussiannoise_630.csv,2412,17.0,18.6,54.8,46.0,harmful interference candidate,gaussian_noise,62
+2.4ghz_passivescan_floor_3787.csv,2412,6.7,11.1,54.8,66.8,benign baseline,background,239
+2457mhz_jamming_3dbm_gaussiannoise_66.csv,2412,16.2,15.1,53.7,43.6,harmful interference candidate,gaussian_noise,81
+5ghz_passivescan_background_loc3_6003.csv,5180,9.6,14.0,56.7,48.1,benign baseline,background,119
+5ghz_passivescan_background_loc2_12526.csv,5180,8.8,9.9,58.0,44.9,benign baseline,background,55
+2.4ghz_passivescan_background_loc2_2265.csv,2412,18.5,12.3,55.2,79.7,benign baseline,background,153
+5805mhz_jamming_10dbm_singletone_20.csv,5805,33.3,15.1,49.2,181.7,harmful interference candidate,singletone,15
+5180mhz_jamming_3dbm_gaussiannoise_786.csv,5825,4.9,9.3,57.4,55.6,harmful interference candidate,gaussian_noise,229
+5ghz_passivescan_background_loc1_6428.csv,5180,5.0,9.0,57.9,50.1,benign baseline,background,104
+5745mhz_jamming_6dbm_gaussiannoise_864.csv,5180,5.2,9.1,58.2,49.4,harmful interference candidate,gaussian_noise,42
+5ghz_passivescan_background_loc3_12765.csv,5825,7.2,13.2,55.7,43.3,benign baseline,background,23
+5ghz_passivescan_background_loc2_5425.csv,5825,8.9,11.4,57.8,45.9,benign baseline,background,145
+5ghz_passivescan_background_loc2_11725.csv,5180,8.7,10.5,58.0,45.6,benign baseline,background,199
+2457mhz_jamming_6dbm_gaussiannoise_2.csv,2412,17.5,18.4,55.0,48.8,harmful interference candidate,gaussian_noise,127
+5ghz_passivescan_background_loc3_11119.csv,5180,7.2,13.8,57.5,46.4,benign baseline,background,220
+2.4ghz_passivescan_floor_1807.csv,2412,6.8,11.0,56.4,63.9,benign baseline,background,46
+2457mhz_jamming_12dbm_gaussiannoise_381.csv,2412,23.3,13.0,55.6,49.9,harmful interference candidate,gaussian_noise,73
+5180mhz_jamming_3dbm_gaussiannoise_423.csv,5180,4.7,9.1,58.2,51.6,harmful interference candidate,gaussian_noise,67
+5745mhz_jamming_12dbm_gaussiannoise_610.csv,5180,5.8,9.3,56.5,54.0,harmful interference candidate,gaussian_noise,82
+5180mhz_jamming_9dbm_gaussiannoise_782.csv,5180,4.9,9.3,55.9,58.4,harmful interference candidate,gaussian_noise,26
+5745mhz_jamming_12dbm_gaussiannoise_610.csv,5180,5.8,9.3,56.5,54.0,harmful interference candidate,gaussian_noise,82
+5ghz_passivescan_floor_4492.csv,5180,4.7,9.1,58.2,50.9,benign baseline,background,148
+2412mhz_jamming_6dbm_gaussiannoise_646.csv,2412,18.6,18.0,53.8,50.1,harmful interference candidate,gaussian_noise,167
+5ghz_passivescan_background_loc2_12403.csv,5180,8.8,11.3,57.6,45.7,benign baseline,background,133
+5ghz_passivescan_floor_852.csv,5180,4.6,9.3,57.5,53.8,benign baseline,background,227
+2412mhz_jamming_9dbm_gaussiannoise_991.csv,2412,20.0,18.1,55.2,55.0,harmful interference candidate,gaussian_noise,133
+5180mhz_jamming_9dbm_gaussiannoise_782.csv,5180,4.9,9.3,55.9,58.4,harmful interference candidate,gaussian_noise,26
+5ghz_passivescan_background_loc1_7782.csv,5180,5.4,9.0,57.7,48.6,benign baseline,background,139
+5180mhz_jamming_3dbm_gaussiannoise_916.csv,5180,4.9,9.3,57.3,52.3,harmful interference candidate,gaussian_noise,119
+2.4ghz_passivescan_background_loc3_2294.csv,2412,21.6,14.4,55.0,55.9,benign baseline,background,186
+5ghz_passivescan_floor_1910.csv,5180,4.8,9.0,58.2,54.5,benign baseline,background,1
+5745mhz_jamming_9dbm_gaussiannoise_544.csv,5180,5.7,9.3,55.0,55.9,harmful interference candidate,gaussian_noise,143
+2.4ghz_passivescan_floor_3406.csv,2412,6.6,11.0,55.0,66.1,benign baseline,background,38
+5180mhz_jamming_9dbm_gaussiannoise_712.csv,5180,4.8,9.1,58.1,50.1,harmful interference candidate,gaussian_noise,60
+5745mhz_jamming_6dbm_gaussiannoise_923.csv,5180,5.0,9.3,57.9,56.1,harmful interference candidate,gaussian_noise,145
+5ghz_passivescan_background_loc1_2321.csv,5180,4.9,8.9,57.6,53.1,benign baseline,background,33
+5ghz_passivescan_background_loc1_9905.csv,5180,5.4,8.9,57.9,48.1,benign baseline,background,128
+5745mhz_jamming_3dbm_gaussiannoise_130.csv,5180,5.1,9.3,57.5,55.9,harmful interference candidate,gaussian_noise,230
+5745mhz_jamming_12dbm_gaussiannoise_750.csv,5180,5.8,9.3,57.1,57.8,harmful interference candidate,gaussian_noise,32
+2457mhz_jamming_6dbm_gaussiannoise_905.csv,2412,18.5,19.6,52.6,48.2,harmful interference candidate,gaussian_noise,103
+5745mhz_jamming_6dbm_gaussiannoise_478.csv,5180,5.1,9.1,57.9,53.8,harmful interference candidate,gaussian_noise,211
+5180mhz_jamming_12dbm_gaussiannoise_119.csv,5180,5.2,9.1,58.1,52.4,harmful interference candidate,gaussian_noise,30
+2457mhz_jamming_3dbm_gaussiannoise_66.csv,2412,16.2,15.1,53.7,43.6,harmful interference candidate,gaussian_noise,81
+5ghz_passivescan_floor_9728.csv,5180,4.7,9.1,58.2,50.1,benign baseline,background,62
+5ghz_passivescan_background_loc1_12699.csv,5180,5.5,9.0,58.0,53.9,benign baseline,background,181
+5ghz_passivescan_background_loc2_5748.csv,5180,9.1,10.8,57.8,45.1,benign baseline,background,85
+2457mhz_jamming_12dbm_gaussiannoise_356.csv,2412,22.3,12.4,55.6,55.9,harmful interference candidate,gaussian_noise,120
+5ghz_passivescan_background_loc3_6255.csv,5180,9.2,13.8,56.0,44.3,benign baseline,background,167
+5ghz_passivescan_background_loc3_12765.csv,5825,7.2,13.2,55.7,43.3,benign baseline,background,23
+5745mhz_jamming_6dbm_gaussiannoise_1061.csv,5180,5.2,9.3,57.8,59.5,harmful interference candidate,gaussian_noise,233
+5180mhz_jamming_9dbm_gaussiannoise_359.csv,5180,5.5,9.3,57.5,61.7,harmful interference candidate,gaussian_noise,13
+2.4ghz_passivescan_background_loc3_2677.csv,2412,16.8,15.2,54.8,65.0,benign baseline,background,196
+5180mhz_jamming_9dbm_gaussiannoise_593.csv,5180,5.1,9.1,58.1,49.4,harmful interference candidate,gaussian_noise,182
+2412mhz_jamming_3dbm_gaussiannoise_933.csv,2412,15.0,16.3,54.5,49.0,harmful interference candidate,gaussian_noise,115
+2.4ghz_passivescan_floor_3595.csv,2412,6.8,11.3,52.9,72.4,benign baseline,background,124
+5180mhz_jamming_12dbm_gaussiannoise_100.csv,5180,5.3,9.1,58.1,54.1,harmful interference candidate,gaussian_noise,64
+5ghz_passivescan_background_loc2_4524.csv,5180,9.1,10.3,57.4,46.1,benign baseline,background,48
+5745mhz_jamming_3dbm_gaussiannoise_782.csv,5180,5.0,9.4,55.3,57.2,harmful interference candidate,gaussian_noise,22
+5745mhz_jamming_6dbm_gaussiannoise_380.csv,5825,5.0,9.3,57.8,59.5,harmful interference candidate,gaussian_noise,126
+2457mhz_jamming_3dbm_gaussiannoise_442.csv,2412,15.0,14.6,52.6,44.0,harmful interference candidate,gaussian_noise,215
+5180mhz_jamming_9dbm_gaussiannoise_251.csv,5180,5.3,9.3,57.5,57.4,harmful interference candidate,gaussian_noise,177
+5745mhz_jamming_6dbm_gaussiannoise_1171.csv,5180,5.2,9.1,58.2,51.2,harmful interference candidate,gaussian_noise,163
+2457mhz_jamming_3dbm_gaussiannoise_785.csv,2412,16.0,14.8,55.2,45.3,harmful interference candidate,gaussian_noise,68
+5805mhz_jamming_neg10dbm_singletone_148.csv,5805,12.0,9.6,55.8,166.4,harmful interference candidate,singletone,19
+5ghz_activescan_background_loc2_1243.csv,5805,8.2,9.5,54.7,46.1,benign baseline,background,173
+2.4ghz_passivescan_background_loc2_3935.csv,2412,14.5,11.9,56.0,75.3,benign baseline,background,125
+2412mhz_jamming_3dbm_gaussiannoise_454.csv,2412,11.8,16.0,54.6,44.4,harmful interference candidate,gaussian_noise,164
+5ghz_passivescan_background_loc3_10686.csv,5180,7.3,13.6,57.1,46.7,benign baseline,background,123
+2412mhz_jamming_6dbm_gaussiannoise_697.csv,2412,16.4,17.9,54.8,49.3,harmful interference candidate,gaussian_noise,228
+5180mhz_jamming_3dbm_gaussiannoise_308.csv,5180,4.8,9.3,58.0,54.1,harmful interference candidate,gaussian_noise,46
+2457mhz_jamming_12dbm_gaussiannoise_933.csv,2412,22.4,12.7,55.8,50.6,harmful interference candidate,gaussian_noise,151
+2.4ghz_passivescan_background_loc3_3845.csv,2412,22.6,17.5,55.3,57.2,benign baseline,background,169
+5ghz_passivescan_background_loc1_10735.csv,5180,5.7,8.9,57.7,53.6,benign baseline,background,67
+5745mhz_jamming_9dbm_gaussiannoise_1584.csv,5180,5.3,9.3,57.1,56.9,harmful interference candidate,gaussian_noise,21
+5805mhz_jamming_neg40dbm_gaussiannoise_82.csv,5805,9.3,9.2,58.2,37.6,harmful interference candidate,gaussian_noise,77
+2.4ghz_passivescan_floor_2023.csv,2412,7.0,11.1,54.8,62.4,benign baseline,background,91
+5745mhz_jamming_9dbm_gaussiannoise_2.csv,5180,5.7,9.0,57.3,51.0,harmful interference candidate,gaussian_noise,75
+2457mhz_jamming_9dbm_gaussiannoise_583.csv,2412,18.3,14.0,54.8,50.0,harmful interference candidate,gaussian_noise,220
+2.4ghz_passivescan_floor_807.csv,2412,6.6,11.3,53.6,68.2,benign baseline,background,154
+5ghz_passivescan_background_loc2_8413.csv,5180,8.9,12.0,57.7,45.3,benign baseline,background,12

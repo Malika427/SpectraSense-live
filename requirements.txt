@@ -1,0 +1,17 @@
+# [standard] extra provides the FastAPI Cloud CLI (fastapi deploy).
+# Tested with the app on 2026-12-22; original build pinned 0.115.12.
+fastapi[standard]==0.168.4
+uvicorn[standard]==0.34.0
+pandas>=2.2,<3
+numpy>=1.26,<3
+# Pinned exactly: shipped .joblib models were pickled with 1.9.1 and
+# scikit-learn 1.10 cannot unpickle them (Tree.__cinit__ signature change).
+scikit-learn==1.9.1
+joblib>=1.4,<2
+pydantic>=2.10,<3
+python-multipart>=0.0.20
+email-validator>=2.2,<3
+httpx>=0.27,<1
+# Cloud database (Neon Postgres). Only used when DATABASE_URL is set;
+# without it the app keeps using the local SQLite file exactly as before.
+psycopg[binary]>=3.2,<4

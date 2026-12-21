@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="dark light" />
+  <link rel="icon" href="data:," />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <title>SpectraSense Dashboard</title>
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg:#050912; --sidebar:#070c17; --panel:#0b1220; --panel-2:#0e1829; --panel-3:#111d30;
+      --line:#1b2b42; --line-2:#263a54; --text:#edf7ff; --muted:#7790a9; --muted-2:#a2b2c2;
+      --cyan:#20d6ff; --blue:#3485ff; --green:#4ee49b; --amber:#ffc04d; --red:#ff5570; --violet:#9288ff;
+      --shadow:0 18px 45px rgba(0,0,0,.25); --radius:9px;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg:#0a1020; --sidebar:#0d1525; --panel:#111c2f; --panel-2:#16243a; --panel-3:#1a2940;
+        --line:#263851; --line-2:#38506d; --text:#f1f8ff; --muted:#8299b1; --muted-2:#bac9d8;
+        --cyan:#38dcff; --blue:#4b91ff; --green:#55e7a2; --amber:#ffc65c; --red:#ff617a; --violet:#9b91ff;
+        --shadow:0 16px 32px rgba(0,0,0,.22);
+      }
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:"IBM Plex Sans",sans-serif;font-size:14px;min-height:100vh}
+    button,select{font:inherit;color:inherit}
+    button{cursor:pointer}
+    a{color:inherit;text-decoration:none}
+    .mono{font-family:"IBM Plex Mono",monospace;font-variant-numeric:tabular-nums}
+    .app{min-height:100vh}
+    .sidebar{position:fixed;inset:0 auto 0 0;width:264px;background:var(--sidebar);border-right:1px solid var(--line);padding:22px 16px 18px;display:flex;flex-direction:column;z-index:30;overflow:auto}
+    .brand{display:flex;align-items:center;gap:11px;padding:0 8px 19px;border-bottom:1px solid var(--line);margin-bottom:18px}
+    .brand-mark{width:38px;height:38px;display:grid;place-items:center;border:1px solid rgba(32,214,255,.35);background:rgba(32,214,255,.08);border-radius:8px;color:var(--cyan)}
+    .brand-name{font-size:17px;font-weight:700;letter-spacing:-.02em}.brand-sub{color:var(--muted);font-size:10px;margin-top:2px}
+    .nav-group{margin:0 0 16px}.nav-label{font:600 10px/1 "IBM Plex Mono";letter-spacing:.15em;color:var(--muted);padding:0 10px 8px}
+    .nav-item{display:flex;align-items:center;gap:11px;padding:9px 10px;border-radius:6px;color:var(--muted-2);margin:2px 0;border:1px solid transparent;transition:.18s ease}
+    .nav-item:hover{background:var(--panel-2);color:var(--text)}.nav-item.active{color:var(--cyan);background:rgba(32,214,255,.08);border-color:rgba(32,214,255,.16)}
+    .nav-item svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.8}
+    .status-card{margin-top:auto;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:13px}
+    .status-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:11px}.section-mini{font:600 10px/1 "IBM Plex Mono";letter-spacing:.13em;color:var(--muted)}
+    .badge{font:600 10px/1 "IBM Plex Mono";padding:5px 7px;border-radius:3px}.badge.green{color:var(--green);background:rgba(78,228,155,.1)}.badge.red{color:var(--red);background:rgba(255,85,112,.12)}.badge.amber{color:var(--amber);background:rgba(255,192,77,.14);border:1px solid rgba(255,192,77,.35)}.integrity-note{display:flex;gap:8px;align-items:flex-start;margin:10px 14px 0;padding:9px 11px;border:1px solid rgba(255,192,77,.45);background:rgba(255,192,77,.09);color:#ffd98a;border-radius:6px;font-size:11px;line-height:1.55}.integrity-note strong{color:var(--amber)}.model-card{margin:12px 0 0;padding:12px;border:1px solid var(--line-2);border-radius:8px;background:var(--panel-2)}.model-card p{margin:8px 0 0;color:var(--muted-2);font-size:11px;line-height:1.6}.mc-head{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:6px;flex-wrap:wrap}
+    .status-row{display:flex;justify-content:space-between;gap:10px;padding:5px 0;color:var(--muted);font-size:11px}.status-row span:last-child{color:var(--muted-2);text-align:right}
+    .main{margin-left:264px;min-width:0}
+    .topbar{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 26px;background:color-mix(in srgb,var(--bg) 92%,transparent);position:sticky;top:0;z-index:20;backdrop-filter:blur(12px)}
+    .title-block h1{font-size:22px;letter-spacing:-.03em;margin:0 0 3px}.title-block p{margin:0;color:var(--muted);font-size:12px}
+    .top-tools{display:flex;align-items:center;gap:17px}.health{display:flex;align-items:center;gap:8px;color:var(--muted-2);font-size:12px}.health-dot{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 9px var(--green)}
+    .clock{font:500 11px/1.45 "IBM Plex Mono";color:var(--muted-2);text-align:right}.icon-btn,.avatar,.mobile-toggle{border:1px solid var(--line);background:var(--panel);width:34px;height:34px;border-radius:6px;display:grid;place-items:center}.avatar{font:600 11px "IBM Plex Mono";color:var(--cyan);border-color:rgba(32,214,255,.28)}
+    .icon-btn svg,.mobile-toggle svg{width:16px;stroke:currentColor;fill:none;stroke-width:1.8}.mobile-toggle{display:none}
+    .content{padding:22px 26px 0;max-width:1660px;margin:auto}
+    .scan-strip{display:flex;align-items:center;justify-content:space-between;gap:14px;background:linear-gradient(90deg,rgba(32,214,255,.08),transparent 70%);border:1px solid rgba(32,214,255,.16);padding:9px 12px;border-radius:7px;margin-bottom:14px}
+    .scan-left{display:flex;align-items:center;gap:9px}.scan-pulse{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 10px var(--cyan);animation:pulse 1.4s infinite}.scan-text{font:500 11px "IBM Plex Mono";color:var(--muted-2)}.scan-text strong{color:var(--cyan);font-weight:600}.dwell{font:500 10px "IBM Plex Mono";color:var(--muted)}
+    @keyframes pulse{50%{opacity:.35}}
+    .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:12px}.stat-card,.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+    .stat-card{min-height:112px;padding:15px 16px;position:relative;overflow:hidden}.stat-card:after{content:"";position:absolute;right:0;top:0;width:54px;height:2px;background:var(--blue)}.stat-card.danger:after{background:var(--red)}
+    .stat-label{font:500 10px "IBM Plex Mono";letter-spacing:.11em;color:var(--muted);margin-bottom:14px}.stat-main{font:600 24px "IBM Plex Mono";letter-spacing:-.05em}.stat-sub{color:var(--muted);font-size:11px;margin-top:8px}.positive{color:var(--green)}.danger-text{color:var(--red)}
+    .grid{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(280px,.7fr);gap:12px;margin-bottom:12px}.grid.equal{grid-template-columns:1.2fr .8fr}.grid.bottom{grid-template-columns:1.45fr 1fr}
+    .panel{min-width:0;overflow:hidden}.panel-head{min-height:49px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:14px;padding:11px 14px}.panel-title{font-size:12px;font-weight:600;letter-spacing:.03em}.panel-title small{font-weight:400;color:var(--muted);margin-left:7px}.panel-tools{display:flex;align-items:center;gap:8px}.select{background:var(--panel-2);border:1px solid var(--line);border-radius:5px;padding:6px 24px 6px 8px;color:var(--muted-2);font:500 10px "IBM Plex Mono"}.span-label{font:500 10px "IBM Plex Mono";color:var(--cyan)}
+    .canvas-wrap{position:relative;height:320px;padding:9px 9px 3px}.chart-canvas{display:block;width:100%;height:100%}.chart-tooltip{position:absolute;display:none;pointer-events:none;background:var(--panel-3);border:1px solid var(--line-2);padding:7px 9px;border-radius:5px;font:500 10px/1.5 "IBM Plex Mono";color:var(--text);box-shadow:var(--shadow);z-index:5}.chart-tooltip b{color:var(--cyan);font-weight:500}
+    .detection{padding:16px}.det-hero{display:flex;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:10px}.det-icon{width:42px;height:42px;border-radius:8px;background:rgba(32,214,255,.09);border:1px solid rgba(32,214,255,.18);display:grid;place-items:center;color:var(--cyan)}.det-icon svg{width:22px;stroke:currentColor;fill:none;stroke-width:1.5}.det-name{font-weight:600;margin-bottom:4px}.det-note{font:10px "IBM Plex Mono";color:var(--muted)}
+    .confidence{margin-left:auto;font:600 9px "IBM Plex Mono";padding:5px 7px;border-radius:3px;color:var(--green);background:rgba(78,228,155,.1)}
+    .det-row{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:11px}.det-row:last-child{border:0}.det-row span:first-child{color:var(--muted)}.det-row span:last-child{font-family:"IBM Plex Mono";color:var(--muted-2);text-align:right}
+    .waterfall-stage{position:relative;padding-left:42px}.waterfall-wrap{height:286px;padding:9px 9px 0;position:relative}.wf-time-axis{position:absolute;left:8px;top:10px;bottom:2px;display:flex;flex-direction:column;justify-content:space-between;font:9px "IBM Plex Mono";color:var(--muted);text-align:right}.wf-time-axis span:first-child{color:var(--cyan)}.freq-axis{display:flex;justify-content:space-between;padding:7px 12px 0;font:9px "IBM Plex Mono";color:var(--muted)}.waterfall-footer{display:flex;justify-content:space-between;gap:14px;padding:8px 15px 12px;font:9px "IBM Plex Mono";color:var(--muted)}.legend{display:flex;align-items:center;gap:7px}.legend-bar{width:112px;height:6px;background:linear-gradient(90deg,#07172e,#034c8c,#00a7c4,#37d47b,#f4dd45,#ff6a2a,#ed254e);border-radius:2px}
+    .donut-content{padding:18px;display:grid;grid-template-columns:170px 1fr;align-items:center;gap:12px}.donut-wrap{width:160px;height:160px;position:relative}.donut-wrap canvas{width:100%;height:100%}.donut-center{position:absolute;inset:0;display:grid;place-content:center;text-align:center}.donut-center strong{font:600 24px "IBM Plex Mono"}.donut-center span{font-size:10px;color:var(--muted)}.class-list{display:grid;gap:10px}.class-row{display:grid;grid-template-columns:9px 1fr auto;gap:8px;align-items:center;font-size:11px}.class-row i,.signal-dot{width:7px;height:7px;border-radius:50%;display:block}.class-row span{color:var(--muted-2)}.class-row b{font:500 10px "IBM Plex Mono";color:var(--muted)}
+    .alerts{padding:12px;display:grid;gap:8px}.alert{display:grid;grid-template-columns:7px 1fr auto;gap:10px;align-items:center;padding:11px;background:var(--panel-2);border:1px solid var(--line);border-radius:6px}.alert-bar{width:3px;height:31px;border-radius:3px;background:var(--red)}.alert.amber .alert-bar{background:var(--amber)}.alert.blue .alert-bar{background:var(--blue)}.alert-title{font-size:11px;font-weight:600}.alert-meta{font:9px "IBM Plex Mono";color:var(--muted);margin-top:4px}.alert-time{font:9px "IBM Plex Mono";color:var(--muted);white-space:nowrap}
+    .outline-btn{border:1px solid var(--line-2);background:transparent;color:var(--muted-2);border-radius:5px;padding:7px 10px;font-size:10px}.outline-btn:hover{border-color:var(--cyan);color:var(--cyan)}.panel-foot{padding:0 12px 12px}.panel-foot .outline-btn{width:100%}
+    .table-wrap{overflow:hidden}.history-table{width:100%;border-collapse:collapse;font-size:10px}.history-table th{text-align:left;color:var(--muted);font:500 9px "IBM Plex Mono";letter-spacing:.07em;padding:10px 12px;border-bottom:1px solid var(--line);background:var(--panel-2)}.history-table td{padding:10px 12px;border-bottom:1px solid var(--line);color:var(--muted-2);white-space:nowrap}.history-table tr:last-child td{border-bottom:0}.signal-type{display:flex;align-items:center;gap:7px}.conf-pill{font:600 8px "IBM Plex Mono";padding:3px 6px;border-radius:3px;background:rgba(78,228,155,.1);color:var(--green)}
+    .occupancy-wrap{height:272px;padding:10px}.series-legend{display:flex;gap:14px;flex-wrap:wrap;padding:10px 14px 0}.series{font:9px "IBM Plex Mono";color:var(--muted);display:flex;align-items:center;gap:6px}.series i{width:14px;height:2px;display:block}
+    .footer{border-top:1px solid var(--line);margin-top:22px;padding:17px 2px;display:flex;justify-content:space-between;gap:15px;color:var(--muted);font:9px "IBM Plex Mono"}
+    .overlay{display:none}
+    @media(max-width:1180px){.stats{grid-template-columns:repeat(2,1fr)}.grid.bottom{grid-template-columns:1fr}.occupancy-wrap{height:290px}}
+    @media(max-width:900px){.sidebar{display:none;transform:none;box-shadow:var(--shadow)}.sidebar.open{display:flex}.overlay.show{display:block;position:fixed;inset:0;background:rgba(1,6,14,.7);z-index:25}.main{margin-left:0}.mobile-toggle{display:grid}.topbar{padding:0 16px}.content{padding:16px 14px 0}.grid,.grid.equal{grid-template-columns:1fr}.canvas-wrap{height:295px}.top-tools{gap:9px}.health{display:none}}
+    @media(max-width:600px){.title-block p,.icon-btn{display:none}.clock{font-size:9px}.topbar{height:66px}.stats{grid-template-columns:1fr 1fr;gap:8px}.stat-card{min-height:102px;padding:13px}.stat-main{font-size:19px}.stat-sub{font-size:9px}.scan-strip{align-items:flex-start}.dwell{text-align:right}.donut-content{grid-template-columns:1fr}.donut-wrap{margin:auto}.panel-head{align-items:flex-start;flex-wrap:wrap}.panel-tools{width:100%;justify-content:space-between}.history-table,.history-table tbody,.history-table tr,.history-table td{display:block}.history-table thead{display:none}.history-table tr{display:grid;grid-template-columns:1fr 1fr;padding:10px 12px;border-bottom:1px solid var(--line)}.history-table td{padding:4px 0;border:0}.history-table td:before{content:attr(data-label);display:block;font:500 8px "IBM Plex Mono";color:var(--muted);margin-bottom:2px}.footer{flex-direction:column}.waterfall-footer{flex-direction:column}.legend-bar{flex:1}.legend{width:100%}}
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}.scan-pulse{animation:none}}
+  .det-row>span:last-child{max-width:58%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.class-row span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.panel-title{flex-wrap:wrap;row-gap:4px}.scan-strip{flex-wrap:wrap}td,th{overflow-wrap:break-word}
+</style>
+<style>
+.user-chip{font:500 10px "IBM Plex Mono";color:var(--cyan);border:1px solid var(--line-2);border-radius:5px;padding:7px 9px;white-space:nowrap}.alert-action{padding:5px 8px;font-size:10px;white-space:nowrap}.alert{align-items:center}.top-tools{gap:9px}.top-tools .outline-btn{font-size:10px;padding:7px 9px}
+@media(max-width:900px){.top-tools{gap:5px;flex-wrap:wrap;justify-content:flex-end}.user-chip{display:none}.top-tools .outline-btn{font-size:9px;padding:5px 6px}}
+</style><style>
+    .top-tools{position:relative}
+    .account-menu{position:absolute;right:0;top:46px;z-index:60;min-width:190px;padding:12px;background:var(--panel);border:1px solid var(--line-2);border-radius:8px;box-shadow:var(--shadow)}
+    .account-menu[hidden]{display:none}
+    .account-name{font-weight:700;color:var(--text);font-size:12px;margin-bottom:4px}
+    .account-role{font:10px "IBM Plex Mono";color:var(--muted);margin-bottom:12px;text-transform:capitalize}
+    .account-menu .outline-btn{width:100%}
+    .top-tools .avatar{border:1px solid rgba(32,214,255,.28);background:var(--panel);width:36px;height:36px;border-radius:6px;color:var(--cyan)}
+    .panel-tools .select{min-width:115px}
+</style></head>
+<body>
+<div class="app">
+  <div class="overlay" id="overlay"></div>
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3 5 21M12 3l7 18M8 13h8M6.5 17h11M10 8h4M12 3v18M4 21h16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div><div class="brand-name">SpectraSense</div><div class="brand-sub">Intelligent Spectrum Analyzer</div></div>
+    </div>
+    <nav aria-label="Primary navigation">
+      <div class="nav-group"><div class="nav-label">MONITORING</div>
+        <a class="nav-item active" href="#overview"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>Dashboard</a>
+        <a class="nav-item" href="#spectrum"><svg viewBox="0 0 24 24"><path d="M3 13h3l2-7 4 13 3-10 2 6h4"/></svg>Recorded Spectrum</a>
+        <a class="nav-item" href="#waterfall"><svg viewBox="0 0 24 24"><path d="M4 5h16M6 9h12M8 13h8M10 17h4"/></svg>Waterfall</a>
+        <a class="nav-item" href="#detections"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M7 7a7 7 0 0 0 0 10M17 7a7 7 0 0 1 0 10M4 4a11 11 0 0 0 0 16M20 4a11 11 0 0 1 0 16"/></svg>Detections</a>
+        <a class="nav-item" href="#alerts"><svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg>Alerts</a>
+      </div>
+      <div class="nav-group"><div class="nav-label">ANALYTICS</div>
+        <a class="nav-item" href="#occupancy"><svg viewBox="0 0 24 24"><path d="M4 19V9M10 19V5M16 19v-7M22 19V3"/></svg>Statistics</a>
+        <a class="nav-item" href="#dataset-ml"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 15l3-4 3 2 5-7"/></svg>Dataset &amp; ML</a>
+        <a class="nav-item" href="#history"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>History</a>
+        <a class="nav-item" href="#waterfall"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 9h16M9 4v16M15 4v16M4 15h16"/></svg>Heatmap</a>
+      </div>
+      <div class="nav-group"><div class="nav-label">SYSTEM</div>
+        <a class="nav-item" href="#devices-settings"><svg viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="12" rx="2"/><path d="M8 10h8M8 14h4"/></svg>Devices</a>
+        <a class="nav-item" href="#settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 0 0-.1-1l2-1.5-2-3.4-2.4 1A7 7 0 0 0 15 6l-.3-2.6h-4L10.4 6A7 7 0 0 0 9 7L6.5 6.1l-2 3.4L6.6 11a7 7 0 0 0 0 2l-2 1.5 2 3.4 2.4-1A7 7 0 0 0 10.4 18l.3 2.6h4L15 18a7 7 0 0 0 1.5-1l2.4 1 2-3.4-2-1.5a7 7 0 0 0 .1-1z"/></svg>Settings</a>
+        <a class="nav-item" href="#logs"><svg viewBox="0 0 24 24"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg>Logs</a>
+        <a class="nav-item" href="#about"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 10v6M12 7h.01"/></svg>About</a>
+      </div>
+    </nav>
+    <div class="status-card" id="status">
+      <div class="status-head"><div class="section-mini">SOURCE STATUS</div><span class="badge green" id="connectionBadge">DATASET</span></div>
+      <div class="status-row"><span>Device</span><span>Not connected</span></div>
+      <div class="status-row"><span>Sample Rate</span><span>Not applicable</span></div>
+      <div class="status-row"><span>Gain</span><span id="gainValue">28.0 dB</span></div>
+      <div class="status-row"><span>Source</span><span>Recorded CSV</span></div>
+      <div class="status-row"><span>Uptime</span><span class="mono" id="uptime">00:00:00</span></div>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <div style="display:flex;align-items:center;gap:11px"><button class="mobile-toggle" id="menuBtn" aria-label="Open menu"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><div class="title-block"><h1>Dashboard</h1><p>Spectrum monitoring and recorded-data analysis</p></div></div>
+      <div class="top-tools"><div class="health"><i class="health-dot" id="healthDot"></i><span>System Status<br><strong id="systemState" style="color:var(--green);font-weight:500">Connecting</strong></span></div><div class="clock" id="clock">—</div><button class="icon-btn" id="settingsBtn" type="button" aria-label="Open settings" title="Settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 0 0-.1-1l2-1.5-2-3.4-2.4 1A7 7 0 0 0 15 6l-.3-2.6h-4L10.4 6A7 7 0 0 0 9 7L6.5 6.1l-2 3.4L6.6 11a7 7 0 0 0 0 2l-2 1.5 2 3.4 2.4-1A7 7 0 0 0 10.4 18l.3 2.6h4L15 18a7 7 0 0 0 1.5-1l2.4 1 2-3.4-2-1.5a7 7 0 0 0 .1-1z"/></svg></button><button class="avatar" id="avatarBtn" type="button" aria-label="Account menu">SS</button><div class="account-menu" id="accountMenu" hidden><div class="account-name" id="accountName">Signed in</div><div class="account-role" id="accountRole">—</div><button class="outline-btn" id="logoutBtn" type="button">Sign out</button></div></div>
+    </header>
+    <div class="content" id="overview">
+      <div class="scan-strip"><div class="scan-left"><i class="scan-pulse"></i><div class="scan-text"><span id="scanMode">Recorded dataset</span>: <strong id="scanBand">RF metadata</strong> <span class="badge green" id="activeModelBadge">AI MODEL: —</span></div></div><div class="dwell"><span id="dwellText">Dataset playback</span> · source records, not live RF</div></div>
+      <section class="stats" aria-label="Live statistics">
+        <article class="stat-card"><div class="stat-label">CENTER FREQUENCY</div><div class="stat-main" id="centerFreq">433.920 <small style="font-size:.52em">MHz</small></div><div class="stat-sub" id="scanRange">Scanning 430 – 440 MHz</div></article>
+        <article class="stat-card"><div class="stat-label">SIGNAL STRENGTH</div><div class="stat-main" id="signalStrength">−42 <small style="font-size:.52em">dBm</small></div><div class="stat-sub">Peak: <span class="positive" id="peakStrength">−28 dBm</span></div></article>
+        <article class="stat-card"><div class="stat-label">SIGNAL RECORDS</div><div class="stat-main" id="activeSignals">—</div><div class="stat-sub">In supplied RF dataset</div></article>
+        <article class="stat-card danger"><div class="stat-label">ANOMALIES</div><div class="stat-main danger-text" id="anomalyCount">2</div><div class="stat-sub">Require attention</div></article>
+      </section>
+      <section class="panel" id="modelPanel"><div class="panel-head"><div class="panel-title">AI MODEL SELECTION <small>choose which trained model predicts — applied at run time</small></div><span class="section-mini">12 BENCHMARKED MODELS</span></div><div class="detection"><div class="det-row"><span>Modulation model (playback &amp; classify)</span><span><select class="select" id="modModelSelect" aria-label="Modulation model"></select></span></div><div class="det-row"><span>Jamming model (classify &amp; predict)</span><span><select class="select" id="jamModelSelect" aria-label="Jamming model"></select></span></div><div class="det-row"><span>Selected modulation model</span><span id="modModelInfo">Loading models…</span></div><div class="det-row"><span>Selected jamming model</span><span id="jamModelInfo">Loading models…</span></div><div class="det-row"><span>Try the selected models</span><span><button class="outline-btn" id="classifyModBtn" type="button">Classify a dataset record · modulation</button> <button class="outline-btn" id="classifyJamBtn" type="button">Classify a dataset record · jamming</button></span></div><div class="det-row"><span>Result</span><span id="classifyResult">Pick a model above, then classify — every prediction is written to the database together with the model that made it (see Dataset &amp; ML → Prediction Log).</span></div></div><p class="disclaimer">All 12 models were benchmarked on the supplied datasets (5-fold CV) when the best model was selected; the CV score is shown next to each name. RandomForest is the project default. Modulation models stay <strong>EXPERIMENTAL</strong> — every model scored at chance level on metadata features. A model marked “unavailable” needs the optional libraries in <span class="mono">backend/requirements-models.txt</span>; everything else keeps working without them. Changing the model never changes the stored detections — predictions are logged separately in the database.</p></section>
+      <section class="panel" id="approvalsPanel" style="display:none"><div class="panel-head"><div class="panel-title">ACCESS REQUESTS <small>new researcher &amp; administrator accounts</small></div><span class="badge amber" id="approvalCount">0 PENDING</span></div><div id="approvalList" style="padding:6px 14px 12px"><div class="det-row"><span>Loading requests...</span><span></span></div></div><p class="disclaimer" style="padding:0 14px 12px">Notifications for the administrator only. <strong>Approve</strong> activates the account so the person can sign in. <strong>Deny</strong> refuses access - a denied account cannot sign in and is told an administrator denied the request. Every decision is written to the audit log.</p></section> <section class="grid" id="spectrum">
+        <article class="panel">
+          <div class="panel-head"><div class="panel-title">RECORDED POWER SPECTRUM <small id="spectrumBand">Recorded metadata profile</small></div><div class="panel-tools"><span class="span-label">Recorded frequency span</span><select class="select" id="traceMode" aria-label="Trace mode"><option>Max Hold</option><option>Live Trace</option><option>Average</option></select></div></div>
+          <div class="integrity-note" role="note"><span aria-hidden="true">⚠</span><span><strong>Metadata-derived — not FFT, not live.</strong> This profile is built from rf_signal_extracted.csv frequency / RSSI buckets, not a real-time spectrum capture.</span></div><div class="canvas-wrap" id="spectrumWrap"><canvas id="spectrumCanvas" class="chart-canvas"></canvas><div class="chart-tooltip" id="tooltip"></div></div>
+        </article>
+        <article class="panel" id="detections">
+          <div class="panel-head"><div class="panel-title">CURRENT DETECTION</div><span class="badge green" id="feedBadge">SIM</span></div>
+          <div class="detection"><div class="det-hero"><div class="det-icon"><svg viewBox="0 0 24 24"><path d="M3 13h3l2-7 4 13 3-10 2 6h4"/></svg></div><div><div class="det-name" id="detName">OOK Telemetry</div><div class="det-note" id="detNote">Detected 0.3s ago</div></div><span class="confidence" id="detBadge">HIGH</span></div>
+            <div class="det-row"><span>Frequency</span><span id="detFreq">433.920 MHz</span></div><div class="det-row"><span>Protocol</span><span id="detProtocol">Short-range device</span></div><div class="det-row"><span>Modulation</span><span id="detMod">OOK / ASK</span></div><div class="det-row"><span>Bandwidth</span><span id="detBw">38 kHz</span></div><div class="det-row"><span>Signal Strength</span><span id="detStrength">−42 dBm</span></div><div class="det-row"><span>Confidence</span><span id="detConfidence" style="color:var(--green)">94.2%</span></div><div class="det-row"><span>AI prediction</span><span id="detAiPred">—</span></div><div class="det-row"><span>Classified by</span><span id="detAiModel">—</span></div><p class="disclaimer">Confidence above is the source dataset value for this record. The AI prediction is made live by the model selected in AI Model Selection — change the model and the prediction changes. The evaluated modulation model accuracy is only 14.2% — see Model Results in Dataset &amp; Model Workspace below.</p>
+          </div>
+        </article>
+      </section>
+      <section class="grid equal">
+        <article class="panel" id="waterfall"><div class="panel-head"><div class="panel-title">WATERFALL DISPLAY <small>recorded metadata activity · not raw I/Q</small></div><div class="panel-tools"><div class="legend" aria-label="Waterfall intensity scale"><span>Low</span><i class="legend-bar"></i><span>High</span></div><span class="span-label">source record order</span></div></div><div class="integrity-note" role="note"><span aria-hidden="true">⚠</span><span><strong>Not a spectrogram.</strong> Rows are source-record order from recorded metadata, coloured by recorded RSSI — not time-resolved I/Q.</span></div><div class="waterfall-stage"><div class="wf-time-axis" aria-label="Waterfall time axis"><span>Oldest</span><span></span><span></span><span></span><span>Newest</span></div><div class="waterfall-wrap"><canvas id="waterfallCanvas" class="chart-canvas"></canvas></div></div><div class="freq-axis" aria-label="Waterfall frequency axis"><span id="wfTick0">432.720 MHz</span><span id="wfTick1">433.320 MHz</span><span id="wfTick2">433.920 MHz</span><span id="wfTick3">434.520 MHz</span><span id="wfTick4">435.120 MHz</span></div><div class="waterfall-footer"><div class="legend"><span>Low</span><i class="legend-bar"></i><span>High</span></div><div>Rows = source record order · color = recorded RSSI · not a time-resolved IQ waterfall</div></div></article>
+        <article class="panel"><div class="panel-head"><div class="panel-title">SIGNAL CLASSIFICATION <small>source modulation labels · not ML predictions</small></div><span class="section-mini">SOURCE DATASET</span></div><div class="donut-content"><div class="donut-wrap"><canvas id="donutCanvas"></canvas><div class="donut-center"><strong id="totalDetections">248</strong><span>records</span></div></div><div class="class-list" id="classLegend"></div></div></article>
+      </section>
+      <section class="grid bottom">
+        <article class="panel" id="history"><div class="panel-head"><div class="panel-title">DETECTION HISTORY <small>stored dataset records</small></div><button class="outline-btn" id="historyToggleBtn" type="button">View Full History</button></div><div class="table-wrap"><table class="history-table"><thead><tr><th>DATE</th><th>TIME</th><th>FREQUENCY</th><th>SIGNAL TYPE</th><th>MODULATION</th><th>STRENGTH</th><th>CONFIDENCE</th><th>AI PREDICTION · MODEL</th></tr></thead><tbody id="historyBody"></tbody></table></div></article>
+        <article class="panel" id="alerts"><div class="panel-head"><div class="panel-title">ALERTS</div><span class="badge red" id="alertCount">3 ACTIVE</span></div><div class="alerts" id="alertList"></div><div class="panel-foot"><button class="outline-btn" id="alertsToggleBtn" type="button">View All Alerts</button></div></article>
+      </section>
+      <section class="panel" id="occupancy"><div class="panel-head"><div class="panel-title">BAND OCCUPANCY <small>frequency distribution in supplied RF metadata</small></div><span class="section-mini">RECORD SHARE %</span></div><div class="series-legend"><span class="series"><i style="background:var(--cyan)"></i>Records per frequency bucket</span></div><div class="occupancy-wrap"><canvas id="occupancyCanvas" class="chart-canvas"></canvas></div></section>
+
+
+      <section class="panel" id="dataset-ml"><div class="panel-head"><div class="panel-title">DATASET & MODEL WORKSPACE <small>Project A original data and trained model</small></div><span class="section-mini">SOURCE-VERIFIED</span></div><div class="detection"><div class="det-row"><span>RF metadata rows</span><span id="rfRows">—</span></div><div class="det-row"><span>Jamming feature rows</span><span id="jamRows">—</span></div><div class="det-row"><span>SFT training / validation</span><span id="sftRows">—</span></div><div class="det-row"><span>Jamming model</span><span id="jamModelName">Loading…</span></div><div class="det-row"><span>Capture-grouped CV accuracy</span><span id="jamAccuracy">Loading…</span></div><div class="det-row"><span>Jamming predictions</span><span id="jamPredictions">Loading…</span></div><div class="det-row"><span>Modulation model status</span><span id="modModelStatus">Not enabled for operational predictions</span></div><p class="disclaimer" id="datasetCaveat">Model predictions are based on supplied derived metadata features. They are not live RF measurements.</p><div class="model-card" id="modelResultsCard" role="note" aria-label="Model results summary"><div class="mc-head"><span class="section-mini">MODEL RESULTS — EVALUATED 2026-11-17</span><span class="badge amber">EXPERIMENTAL</span></div><div class="det-row"><span>Modulation model</span><span>Random Forest · v20261117T051337Z-f156b9</span></div><div class="det-row"><span>Modulation accuracy</span><span style="color:var(--amber);font-weight:600;font-size:14px">14.2%</span></div><div class="det-row"><span>Trained / tested on</span><span>960 train · 240 test · rf_signal_extracted.csv</span></div><div class="det-row"><span>Best class (F1)</span><span>QAM · 0.245 — all classes 0.08–0.24</span></div><div class="det-row"><span>Jamming model (for contrast)</span><span>Random Forest · 98.96% held-out · 98.1% in 5-fold CV — best of 12 benchmarked models</span></div><p><strong style="color:var(--amber)">Experimental — low accuracy on supplied metadata features.</strong> Modulation results are a pipeline demonstration, not reliable classification, and are metadata-derived only — not RF waveform modulation recognition. A benchmark of 12 models on this dataset (XGBoost, LightGBM, CatBoost, SVM, MLP and others, 5-fold CV) scored 14–18% for every model against a 17.5% chance baseline — metadata does not determine modulation. Full evidence: docs/MODEL_SELECTION.md. Source: backend/models/latest_training_metrics.json</p></div></div></section>
+      <section class="panel" id="predictionsPanel"><div class="panel-head"><div class="panel-title">PREDICTION LOG <small>which model classified which signal — stored in the database</small></div><span class="section-mini" id="predictionsCount">0 RECORDS</span></div><div class="panel-tools" style="padding:0 14px 8px"><button class="outline-btn" id="predictionsRefreshBtn" type="button">Refresh log</button></div><div class="table-wrap"><table class="history-table"><thead><tr><th>DATE</th><th>TIME</th><th>SIGNAL</th><th>TASK</th><th>MODEL</th><th>PREDICTED</th><th>CONFIDENCE</th><th>ACTUAL</th><th>FEEDBACK</th></tr></thead><tbody id="predictionsBody"><tr><td colspan="9">Loading predictions…</td></tr></tbody></table></div><p class="disclaimer" style="padding:10px 14px 12px">Playback predictions are logged automatically with the model selected in AI Model Selection. A researcher or administrator can <strong>Confirm</strong> a prediction or <strong>Correct</strong> its label — reviewed predictions are added to the training data at the next retrain, so the models learn from their own reviewed predictions.</p></section>
+      <section class="panel" id="researcherPanel"><div class="panel-head"><div class="panel-title">RESEARCHER — ADD DATASETS &amp; RETRAIN <small>grow the training data, then retrain the models</small></div><span class="section-mini">RESEARCHER / ADMIN</span></div><div class="detection"><div class="det-row"><span>Upload a CSV dataset</span><span><input type="file" id="dsFile" accept=".csv" aria-label="Dataset CSV file"> <select class="select" id="dsType" aria-label="Dataset type"><option value="modulation">Modulation (RF metadata columns)</option><option value="jamming">Jamming (jamming feature columns)</option></select> <button class="outline-btn" id="dsUploadBtn" type="button">Upload dataset</button></span></div><div class="det-row"><span>Upload status</span><span id="dsMsg">Modulation CSV needs: frequency_mhz, signal_strength_dbm, bandwidth, device_type, antenna_type, weather, interference_type, modulation. Jamming CSV needs the 5 derived feature columns + class_hint.</span></div></div><div class="table-wrap"><table class="history-table"><thead><tr><th>DATASET</th><th>TYPE</th><th>ROWS</th><th>SOURCE</th><th>STATUS</th></tr></thead><tbody id="datasetsBody"><tr><td colspan="5">Loading datasets…</td></tr></tbody></table></div><div class="detection" style="margin-top:10px"><div class="det-row"><span>Retrain models</span><span><button class="outline-btn" id="retrainBtn" type="button">Retrain on all datasets + reviewed predictions</button></span></div><div class="det-row"><span>Training status</span><span id="retrainMsg">Retraining uses the supplied datasets, every uploaded dataset, and every confirmed/corrected prediction. It runs in the background and is recorded in the database (training runs) and the audit log.</span></div><div class="det-row"><span>Real-world I/Q signal check</span><span><select class="select" id="iqSampleSelect" aria-label="I/Q sample"></select> <button class="outline-btn" id="iqAnalyzeBtn" type="button">Define signal (FFT)</button></span></div><div class="det-row"><span>I/Q result</span><span id="iqResult">Uploaded I/Q samples are defined by FFT analysis (peak, active bins, noise floor) and the result is recorded in the prediction log — real-world signals are defined before any model classifies recorded records.</span></div></div><div class="table-wrap"><table class="history-table"><thead><tr><th>TRAINING RUN</th><th>STARTED</th><th>STATUS</th><th>EXTRA ROWS LEARNED FROM</th></tr></thead><tbody id="trainingRunsBody"><tr><td colspan="4">No training runs recorded yet.</td></tr></tbody></table></div></section>
+      <section class="grid equal" id="devices-settings">
+        <article class="panel"><div class="panel-head"><div class="panel-title">DEVICES & DATA SOURCES</div><span class="badge green">DATASET MODE</span></div><div class="detection"><div class="det-row"><span>RF metadata source</span><span>rf_signal_extracted.csv</span></div><div class="det-row"><span>Jamming features</span><span>jamming_extracted.csv</span></div><div class="det-row"><span>RTL-SDR hardware</span><span>Not required / not connected</span></div><div class="det-row"><span>Raw I/Q availability</span><span>Not present in RF metadata CSV</span></div></div></article>
+        <article class="panel" id="settings"><div class="panel-head"><div class="panel-title">SETTINGS</div><span class="section-mini">PLAYBACK CONFIGURATION</span></div><div class="detection"><div class="det-row"><span>Playback interval</span><span><select class="select" id="playSpeed"><option value="0.3">Fast · 0.3 sec</option><option value="0.7" selected>Normal · 0.7 sec</option><option value="1.5">Slow · 1.5 sec</option></select></span></div><div class="det-row"><span>Dashboard user</span><span id="settingsUser">—</span></div><div class="det-row"><span>Role</span><span id="settingsRole">—</span></div><div class="det-row"><span>Data mode</span><span>Recorded dataset / offline</span></div><div class="det-row"><span>Playback</span><span><button class="outline-btn" id="playBtn" type="button">Start playback</button> <button class="outline-btn" id="stopBtn" type="button" disabled>Stop</button></span></div><div class="det-row"><span>Account</span><span><button class="outline-btn" id="logoutBtnSettings" type="button">Sign out</button></span></div></div></article>
+      </section>
+      <section class="panel" id="logs"><div class="panel-head"><div class="panel-title">AUDIT LOGS <small>Recent account and system actions</small></div><span class="section-mini" id="logCount">0 EVENTS</span></div><div class="table-wrap"><table class="history-table"><thead><tr><th>DATE</th><th>TIME</th><th>USER</th><th>ACTION</th><th>TARGET</th><th>DETAILS</th></tr></thead><tbody id="auditBody"><tr><td colspan="6">Loading audit log…</td></tr></tbody></table></div></section>
+      <section class="panel" id="about"><div class="panel-head"><div class="panel-title">ABOUT SPECTRASENSE</div></div><div class="detection"><div class="det-row"><span>Dashboard UI</span><span>Project B original dashboard</span></div><div class="det-row"><span>Authentication & data</span><span>Project A</span></div><div class="det-row"><span>Analysis mode</span><span>Recorded dataset playback</span></div><div class="det-row"><span>Interpretation</span><span>CSV metadata is not raw RF waveform/IQ</span></div></div></section>
+      <footer class="footer" id="footer"><span>SpectraSense v1.0.0 | Recorded Spectrum Analysis System</span><span>© 2025 SpectraSense Team</span></footer>
+    </div>
+  </main>
+</div>
+<script>
+(function(){
+'use strict';
+const $=id=>document.getElementById(id), token=localStorage.getItem('ss_token');
+if(!token){location.replace('/login.html');return;}
+const API=''; const state={start:Date.now(),frame:null,maxHold:new Array(512).fill(-120),avg:new Array(512).fill(-100),waterfall:[],history:[],alerts:[],historyExpanded:false,alertsExpanded:false,anomalies:0,total:0,classes:[],occupancy:[[],[],[]],user:null,playback:false,profile:null};
+const colors=['#20d6ff','#4ee49b','#ffc04d','#ff5570','#9288ff'];
+let classNames=[];
+const authHeaders={'Authorization':'Bearer '+token};
+async function api(path,options={}){const r=await fetch(API+path,{...options,headers:{...authHeaders,...(options.headers||{})}});if(r.status===401){localStorage.removeItem('ss_token');localStorage.removeItem('ss_user');location.replace('/login.html');throw new Error('Session expired');}if(!r.ok){let d={};try{d=await r.json()}catch{}throw new Error(d.detail||('Request failed: '+r.status));}return r.status===204?null:r.json();}
+function setText(id,v){const e=$(id);if(e)e.textContent=v==null?'—':String(v)}
+function css(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim()}
+function fmtHz(hz,dec=3){return (Number(hz)/1e6).toFixed(dec)+' MHz'}
+function timeStr(ts){if(!ts)return '—';const d=new Date(ts);return Number.isNaN(+d)?'—':d.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit',second:'2-digit'});}
+function dateStr(ts){if(!ts)return '—';const d=new Date(ts);return Number.isNaN(+d)?'—':d.toLocaleDateString([], {year:'numeric',month:'short',day:'numeric'});}
+function fit(c){const r=c.getBoundingClientRect(),d=Math.min(2,window.devicePixelRatio||1),w=Math.max(10,Math.floor(r.width*d)),h=Math.max(10,Math.floor(r.height*d));if(c.width!==w||c.height!==h){c.width=w;c.height=h;}return {ctx:c.getContext('2d'),w,h,d};}
+function grid(ctx,w,h,d,labels=true){const l=labels?44*d:0,r=10*d,t=10*d,b=labels?27*d:0;ctx.strokeStyle=css('--line');ctx.lineWidth=1;for(let i=0;i<=5;i++){const y=t+(h-t-b)*i/5;ctx.beginPath();ctx.moveTo(l,y);ctx.lineTo(w-r,y);ctx.stroke();if(labels){ctx.fillStyle=css('--muted');ctx.font=(9*d)+'px IBM Plex Mono';ctx.textAlign='right';ctx.fillText(String(-20-i*20),l-6*d,y+3*d);}}for(let i=0;i<=6;i++){const x=l+(w-l-r)*i/6;ctx.beginPath();ctx.moveTo(x,t);ctx.lineTo(x,h-b);ctx.stroke();}return {l,r,t,b};}
+function drawSpectrum(){if(!state.frame)return;const c=$('spectrumCanvas'),o=fit(c),ctx=o.ctx,w=o.w,h=o.h,d=o.d;ctx.clearRect(0,0,w,h);const p=grid(ctx,w,h,d,true),arr=state.frame.psd_db,n=arr.length,mode=$('traceMode').value,values=mode==='Max Hold'?state.maxHold:mode==='Average'?state.avg:arr;const x0=p.l,x1=w-p.r,y0=p.t,y1=h-p.b;const y=v=>y0+(y1-y0)*((-20-v)/100);const grad=ctx.createLinearGradient(0,y0,0,y1);grad.addColorStop(0,'rgba(32,214,255,.28)');grad.addColorStop(1,'rgba(32,214,255,.015)');ctx.beginPath();values.forEach((v,i)=>{const x=x0+(x1-x0)*i/(n-1);i?ctx.lineTo(x,y(v)):ctx.moveTo(x,y(v));});ctx.lineTo(x1,y1);ctx.lineTo(x0,y1);ctx.closePath();ctx.fillStyle=grad;ctx.fill();ctx.beginPath();values.forEach((v,i)=>{const x=x0+(x1-x0)*i/(n-1);i?ctx.lineTo(x,y(v)):ctx.moveTo(x,y(v));});ctx.strokeStyle=css('--cyan');ctx.lineWidth=1.6*d;ctx.shadowBlur=7*d;ctx.shadowColor=css('--cyan');ctx.stroke();ctx.shadowBlur=0;ctx.fillStyle=css('--muted');ctx.font=(9*d)+'px IBM Plex Mono';ctx.textAlign='center';const lo=Number(state.profile?.min_frequency_mhz??0),hi=Number(state.profile?.max_frequency_mhz??0);for(let i=0;i<=4;i++)ctx.fillText((lo+(hi-lo)*i/4).toFixed(3),x0+(x1-x0)*i/4,h-7*d);} 
+function heatColor(v){const x=Math.max(0,Math.min(1,(v+120)/100)),stops=[[7,18,46],[3,76,140],[0,167,196],[55,212,123],[244,221,69],[255,106,42],[237,37,78]],q=x*(stops.length-1),i=Math.min(stops.length-2,Math.floor(q)),f=q-i,a=stops[i],b=stops[i+1];return `rgb(${Math.round(a[0]+(b[0]-a[0])*f)},${Math.round(a[1]+(b[1]-a[1])*f)},${Math.round(a[2]+(b[2]-a[2])*f)})`;}
+function drawWaterfall(){const c=$('waterfallCanvas'),o=fit(c),ctx=o.ctx,w=o.w,h=o.h,d=o.d;ctx.clearRect(0,0,w,h);const rows=state.waterfall||[];if(!rows.length){ctx.fillStyle=css('--muted');ctx.font=(12*d)+'px IBM Plex Sans';ctx.fillText('No source records available for the activity map.',14*d,30*d);return;}const min=Number(state.profile?.min_frequency_mhz??0),max=Number(state.profile?.max_frequency_mhz??1),span=Math.max(1e-9,max-min),rh=h/rows.length,cw=w/512;rows.forEach((r,y)=>{const x=Math.max(0,Math.min(511,Math.floor((Number(r.frequency_mhz)-min)/span*511)));const width=Math.max(2,Math.min(512,Math.ceil(Number(r.bandwidth||0)/1e6/span*512)));const start=Math.max(0,Math.min(512-width,x-Math.floor(width/2)));ctx.fillStyle=heatColor(Number(r.signal_strength_dbm));ctx.fillRect(start*cw,y*rh,Math.max(2,width*cw),Math.ceil(rh)+1);});}
+function drawDonut(){const c=$('donutCanvas'),o=fit(c),ctx=o.ctx,w=o.w,h=o.h,d=o.d;ctx.clearRect(0,0,w,h);const vals=state.classes.length?state.classes:[],total=vals.reduce((a,b)=>a+b,0);let start=-Math.PI/2;if(total){vals.forEach((v,i)=>{if(!v)return;const a=v/total*Math.PI*2;ctx.beginPath();ctx.arc(w/2,h/2,58*d,start,start+a-.025);ctx.strokeStyle=colors[i%colors.length];ctx.lineWidth=18*d;ctx.stroke();start+=a;});}setText('totalDetections',state.total);$('classLegend').innerHTML=classNames.map((n,i)=>{const pct=total?Math.round(vals[i]/total*100):0;return `<div class="class-row"><i style="background:${colors[i%colors.length]}"></i><span>${escapeHtml(n)}</span><b>${pct}%</b></div>`}).join('')||'<span class="det-note">No source modulation labels available</span>'; }
+function drawOccupancy(){const c=$('occupancyCanvas'),o=fit(c),ctx=o.ctx,w=o.w,h=o.h,d=o.d;ctx.clearRect(0,0,w,h);const l=34*d,r=10*d,t=10*d,b=25*d;ctx.strokeStyle=css('--line');for(let i=0;i<=4;i++){const y=t+(h-t-b)*i/4;ctx.beginPath();ctx.moveTo(l,y);ctx.lineTo(w-r,y);ctx.stroke();ctx.fillStyle=css('--muted');ctx.font=(9*d)+'px IBM Plex Mono';ctx.textAlign='right';ctx.fillText((100-i*25)+'%',l-5*d,y+3*d);}state.occupancy.forEach((arr,s)=>{if(!arr.length)return;ctx.beginPath();arr.forEach((v,i)=>{const x=l+(w-l-r)*i/Math.max(1,arr.length-1),y=t+(h-t-b)*(1-v/100);i?ctx.lineTo(x,y):ctx.moveTo(x,y);});ctx.strokeStyle=[css('--cyan'),css('--green'),css('--amber')][s];ctx.lineWidth=1.6*d;ctx.stroke();});}
+function smoothPSD(a){if(!a||!a.length)return a;const sm=function(x){const o=new Array(x.length);for(let i=0;i<x.length;i++){let sum=0,c=0;for(let k=-4;k<=4;k++){const j=i+k;if(j>=0&&j<x.length){sum+=Number(x[j]);c++;}}o[i]=sum/c;}return o;};return sm(sm(a.map(Number)));}
+function updateFrame(profile,detections,waterfallRows){const frame={band_label:'Provided RF metadata',center_freq_hz:profile.center_freq_hz,span_hz:profile.span_hz,psd_db:smoothPSD(profile.psd_db),detections:[],ts:Date.now()};state.frame=frame;state.waterfall=waterfallRows||[];for(let i=0;i<512;i++){const v=Number(frame.psd_db[i]??-120);state.maxHold[i]=Math.max(state.maxHold[i],v);state.avg[i]=state.avg[i]*.88+v*.12;}const latest=detections[0];if(latest){const d={freq_hz:Number(latest.frequency_mhz)*1e6,bw_hz:Number(latest.bandwidth||0),label:latest.protocol||latest.modulation||'Recorded RF metadata',protocol:latest.protocol||'Not classified',modulation:latest.modulation||'Source label',strength_dbm:Number(latest.signal_strength_dbm),confidence:latest.confidence,time:latest.timestamp,is_anomaly:!!latest.anomaly};frame.detections=[d];state.lastDetection=d;setText('detName',d.label);setText('detNote','Stored '+dateStr(d.time)+', '+timeStr(d.time));setText('detFreq',fmtHz(d.freq_hz));setText('detProtocol',d.protocol);setText('detMod',d.modulation);setText('detBw',d.bw_hz?d.bw_hz+' Hz':'Unavailable');setText('detStrength',d.strength_dbm+' dBm');setText('detBadge',d.is_anomaly?'REVIEW':'SOURCE');setText('detConfidence',d.confidence==null?'Not measured':(Number(d.confidence)*100).toFixed(1)+'%');setText('detAiPred',latest.predicted_modulation?latest.predicted_modulation+(latest.prediction_confidence!=null?' · '+(Number(latest.prediction_confidence)*100).toFixed(1)+'% confidence':''):'Not classified yet');setText('detAiModel',latest.prediction_model||'—');}else{setText('detName','No stored detections');setText('detNote','Start recorded dataset playback');setText('detFreq','—');setText('detProtocol','—');setText('detMod','Source labels only');setText('detBw','—');setText('detStrength','—');setText('detBadge','—');setText('detConfidence','Unavailable');setText('detAiPred','—');setText('detAiModel','—');}const meanRssi=Number(profile.mean_signal_strength_dbm);const peakRssi=Number(profile.peak_signal_strength_dbm);setText('scanBand','Provided RF metadata');setText('spectrumBand','Metadata-derived frequency profile');setText('scanRange',`${(profile.min_frequency_mhz).toFixed(3)}–${profile.max_frequency_mhz.toFixed(3)} MHz in supplied rows`);setText('centerFreq',(profile.center_freq_hz/1e6).toFixed(3)+' MHz');setText('signalStrength',meanRssi.toFixed(1)+' dBm');setText('peakStrength',peakRssi.toFixed(1)+' dBm');setText('activeSignals',String(profile.source_rows));setText('anomalyCount',String(detections.filter(x=>x.anomaly).length));setText('feedBadge','CSV');for(let i=0;i<5;i++)setText('wfTick'+i,(profile.min_frequency_mhz+(profile.max_frequency_mhz-profile.min_frequency_mhz)*i/4).toFixed(3)+' MHz');drawSpectrum();drawWaterfall();}
+function renderHistory(items){state.history=items||[];const body=$('historyBody');const shown=state.historyExpanded?state.history:state.history.slice(0,6);setText('historyToggleBtn',state.historyExpanded?'Show Recent':'View Full History');body.innerHTML=shown.map(d=>{const freq=Number(d.frequency_mhz||0),conf=d.confidence==null?'N/A':(Number(d.confidence)*100).toFixed(0)+'%';return `<tr><td class="mono">${dateStr(d.timestamp)}</td><td class="mono">${timeStr(d.timestamp)}</td><td class="mono">${freq.toFixed(3)} MHz</td><td>${d.protocol||'Recorded metadata'}</td><td class="mono">${d.modulation||'Source label'}</td><td class="mono">${d.signal_strength_dbm??'—'} dBm</td><td><span class="conf-pill">${conf}</span></td><td class="mono">${d.predicted_modulation?d.predicted_modulation+' · '+(d.prediction_model||''):'—'}</td></tr>`;}).join('')||'<tr><td colspan="8">No detection records yet. Start dataset playback.</td></tr>';}
+function renderAlerts(items){state.alerts=items||[];setText('alertCount',state.alerts.filter(a=>!a.acknowledged).length+' OPEN');setText('alertsToggleBtn',state.alertsExpanded?'Show Recent':'View All Alerts');const canReview=state.user&&['operator','administrator'].includes(state.user.role);const shown=state.alertsExpanded?state.alerts:state.alerts.slice(0,3);$('alertList').innerHTML=shown.map(a=>`<div class="alert ${a.acknowledged?'blue':a.severity==='high'?'red':'amber'}"><i class="alert-bar"></i><div style="min-width:0;flex:1"><div class="alert-title">${escapeHtml(a.message)}</div><div class="alert-meta">${escapeHtml(a.severity||'info')} · ${dateStr(a.timestamp)} · ${timeStr(a.timestamp)} · ${a.acknowledged?'Reviewed':'Needs review'}</div></div>${canReview?`<button class="outline-btn alert-action" data-alert-id="${a.id}" data-next="${a.acknowledged?'false':'true'}">${a.acknowledged?'Reopen':'Review'}</button>`:'<span class="badge green">VIEW ONLY</span>'}</div>`).join('')||'<div class="detection">No alerts recorded. Alerts are created only from backend anomaly rules.</div>';}
+function escapeHtml(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+async function refresh(){const [status,summary,dets,alerts,profile,jam,metrics,waterfall]=await Promise.all([api('/api/status'),api('/api/dataset/summary'),api('/api/detections?limit=100'),api('/api/alerts?limit=100'),api('/api/v2/dashboard/recorded-spectrum'),api('/api/v2/dashboard/jamming-results'),api('/api/v2/dashboard/metrics'),api('/api/v2/dashboard/metadata-waterfall?limit=160')]);state.profile=profile;const items=dets.items||[];setText('systemState',status.service==='online'?'Online · recorded data':'Offline');$('healthDot').style.background=status.service==='online'?css('--green'):css('--red');setText('connectionBadge','DATASET');setText('sourceStatus',status.playback_running?'CSV playback running':'Provided CSV');setText('gainValue','N/A');setText('scanMode',status.playback_running?'Playing recorded CSV':'Recorded data');setText('activeSignals',summary.rf.rows);setText('anomalyCount',items.filter(x=>x.anomaly).length);setText('totalDetections',dets.total);setText('scanBand','Provided RF metadata');setText('scanRange',`${summary.rf.rows.toLocaleString()} RF metadata records`);renderHistory(items);renderAlerts(alerts);const mods=Object.entries(summary.rf.modulation_counts||{});const topMods=mods.sort((a,b)=>Number(b[1])-Number(a[1])).slice(0,5);classNames=topMods.map(x=>String(x[0]));state.classes=topMods.map(x=>Number(x[1]));state.total=summary.rf.rows;drawDonut();const hist=(await api('/api/v2/dashboard/frequency-distribution')).share_percent;state.occupancy=[hist.map(Number)];drawOccupancy();setText('rfRows',summary.rf.rows);setText('jamRows',summary.jamming.rows);setText('sftRows',summary.sft.train_rows+' / '+summary.sft.validation_rows);setText('jamModelName',jam.model);const jm=(metrics.models||[]).find(x=>x.name==='jamming_groupcv_best');setText('jamAccuracy',jm&&jm.metrics&&jm.metrics.accuracy!=null?(Number(jm.metrics.accuracy)*100).toFixed(2)+'% · 5-fold GroupKFold':'Not available');setText('jamPredictions',Object.entries(jam.prediction_counts||{}).map(([k,v])=>k+': '+v).join(' · ')||'—');setText('modModelStatus','14.17% measured accuracy · not enabled');updateFrame(profile,items,waterfall.items||[]);setText('feedBadge','CSV');setText('playBtn',status.playback_running?'Playback running':'Start dataset playback');$('playBtn').disabled=!!status.playback_running;$('stopBtn').disabled=!status.playback_running;state.playback=!!status.playback_running;}
+async function loadUser(){const u=await api('/api/v2/auth/me');state.user=u;setText('settingsUser',u.email);setText('settingsRole',u.role);const initials=(u.name||'SS').split(/\s+/).slice(0,2).map(x=>x[0]).join('').toUpperCase();setText('avatarBtn',initials||'SS');setText('accountName',u.name||u.email);setText('accountRole',u.role);$('avatarBtn').title=u.email;}
+async function loadAudit(){try{const rows=await api('/api/v2/dashboard/audit?limit=100');setText('logCount',rows.length+' EVENTS');$('auditBody').innerHTML=rows.map(r=>`<tr><td>${dateStr(r.occurred_at)}</td><td>${timeStr(r.occurred_at)}</td><td>${escapeHtml(r.user_name||'System')}</td><td>${escapeHtml(r.action_type)}</td><td>${escapeHtml((r.target_type||'')+' '+(r.target_id||''))}</td><td>${escapeHtml(r.details||'')}</td></tr>`).join('')||'<tr><td colspan="6">No audit events recorded.</td></tr>';}catch(e){setText('logCount','ADMIN ONLY');$('auditBody').innerHTML='<tr><td colspan="6">Audit logs require administrator role.</td></tr>';}}
+async function playbackStart(){try{await api('/api/playback/start',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({interval_seconds:Number($('playSpeed').value),modulation_model:localStorage.getItem('ss_mod_model')||'random_forest'})});await refresh();}catch(e){alert(e.message);}}
+async function playbackStop(){try{await api('/api/playback/stop',{method:'POST'});await refresh();}catch(e){alert(e.message);}}
+async function logout(){try{await api('/api/v2/auth/logout',{method:'POST'});}catch(e){}localStorage.removeItem('ss_token');localStorage.removeItem('ss_user');location.replace('/login.html');}
+function tickClock(){const n=new Date();setText('clock',n.toLocaleDateString([], {year:'numeric',month:'short',day:'2-digit'})+'\n'+n.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit',second:'2-digit'}));const s=Math.floor((Date.now()-state.start)/1000);setText('uptime',[Math.floor(s/3600),Math.floor(s%3600/60),s%60].map(x=>String(x).padStart(2,'0')).join(':'));}
+$('historyToggleBtn').addEventListener('click',()=>{state.historyExpanded=!state.historyExpanded;renderHistory(state.history);});$('alertsToggleBtn').addEventListener('click',()=>{state.alertsExpanded=!state.alertsExpanded;renderAlerts(state.alerts);});$('playBtn').addEventListener('click',playbackStart);$('stopBtn').addEventListener('click',playbackStop);$('logoutBtnSettings').addEventListener('click',logout);$('logoutBtn').addEventListener('click',logout);$('settingsBtn').addEventListener('click',()=>$('settings').scrollIntoView({behavior:'smooth',block:'start'}));$('avatarBtn').addEventListener('click',()=>{$('accountMenu').hidden=!$('accountMenu').hidden;});document.addEventListener('click',e=>{if(!$('accountMenu').contains(e.target)&&e.target!==$('avatarBtn'))$('accountMenu').hidden=true;});$('traceMode').addEventListener('change',()=>state.frame&&drawSpectrum());$('alertList').addEventListener('click',async e=>{const b=e.target.closest('[data-alert-id]');if(!b)return;try{await api(`/api/alerts/${b.dataset.alertId}/acknowledge`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({acknowledged:b.dataset.next==='true'})});const a=await api('/api/alerts?limit=100');renderAlerts(a);await loadAudit();}catch(err){alert(err.message);}});
+$('menuBtn').addEventListener('click',()=>{$('sidebar').classList.add('open');$('overlay').classList.add('show')});$('overlay').addEventListener('click',()=>{$('sidebar').classList.remove('open');$('overlay').classList.remove('show')});document.querySelectorAll('.nav-item').forEach(a=>a.addEventListener('click',()=>{document.querySelectorAll('.nav-item').forEach(x=>x.classList.remove('active'));a.classList.add('active');$('sidebar').classList.remove('open');$('overlay').classList.remove('show')}));
+(async()=>{try{await loadUser();await refresh();try{if(!state.playback){await api('/api/playback/start',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({interval_seconds:Number($('playSpeed').value)||2,modulation_model:localStorage.getItem('ss_mod_model')||'random_forest'})});await refresh();}}catch(e){}setInterval(()=>{if(document.hidden)return;try{if(state.waterfall&&state.waterfall.length>4){state.waterfall.push(state.waterfall.shift());drawWaterfall();}}catch(e){}},180);let sweepX=0;setInterval(()=>{if(document.hidden||!state.frame)return;try{drawSpectrum();const c=$('spectrumCanvas');if(!c)return;const o=fit(c),ctx=o.ctx;sweepX=(sweepX+Math.max(2,o.w/110))%(o.w+60*o.d);const g=ctx.createLinearGradient(sweepX-30*o.d,0,sweepX+30*o.d,0);g.addColorStop(0,'rgba(32,214,255,0)');g.addColorStop(.5,'rgba(32,214,255,.08)');g.addColorStop(1,'rgba(32,214,255,0)');ctx.fillStyle=g;ctx.fillRect(sweepX-30*o.d,0,60*o.d,o.h);}catch(e){}},90);await loadAudit();setInterval(async()=>{try{await refresh();}catch(e){console.error(e)}},3000);setInterval(tickClock,1000);tickClock();}catch(e){console.error(e);alert('Dashboard could not load: '+e.message);}})();
+})();
+</script>
+
+<script>
+(function(){
+  'use strict';
+  var origFetch = window.fetch.bind(window);
+  function showApiError(msg){
+    var b=document.getElementById('apiErrorBanner');
+    if(!b){
+      b=document.createElement('div'); b.id='apiErrorBanner';
+      b.setAttribute('role','alert');
+      b.style.cssText='position:fixed;top:84px;right:18px;z-index:99;max-width:360px;padding:12px 14px;border:1px solid rgba(255,85,112,.55);background:#2a1420;color:#ffd7dd;border-radius:8px;font-size:12px;line-height:1.55;box-shadow:0 12px 30px rgba(0,0,0,.35)';
+      var s=document.createElement('span'); s.id='apiErrorText';
+      var btn=document.createElement('button'); btn.type='button'; btn.textContent='Retry';
+      btn.style.cssText='margin-left:10px;padding:5px 10px;border-radius:5px;border:1px solid rgba(255,255,255,.35);background:transparent;color:inherit;cursor:pointer';
+      btn.addEventListener('click',function(){ location.reload(); });
+      b.appendChild(s); b.appendChild(btn); document.body.appendChild(b);
+    }
+    document.getElementById('apiErrorText').textContent=msg;
+    b.style.display='block';
+  }
+  window.fetch = function(){
+    return origFetch.apply(null, arguments).then(function(r){
+      if(r.status===401 && !/login\.html/.test(location.pathname)){
+        location.replace('/login.html?expired=1');
+      } else if(r.status>=500){
+        showApiError('Server error ('+r.status+'). Some data could not load — check the backend, then Retry.');
+      }
+      return r;
+    }).catch(function(e){
+      showApiError('Cannot reach the API. Check that the backend is running, then Retry.');
+      throw e;
+    });
+  };
+})();
+</script>
+
+<script>
+(function(){
+  'use strict';
+  var token = window.localStorage.getItem('ss_token');
+  if(!token) return;
+  var headers={'Authorization':'Bearer '+token,'Content-Type':'application/json'};
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function load(){
+    fetch('/api/v2/admin/approval-requests',{headers:headers}).then(function(r){
+      if(!r.ok) throw new Error('not-admin');
+      return r.json();
+    }).then(function(rows){
+      var panel=document.getElementById('approvalsPanel');
+      if(!panel) return;
+      panel.style.display='block'; panel.dataset.adminShown='1';
+      document.getElementById('approvalCount').textContent=rows.length+' PENDING';
+      var list=document.getElementById('approvalList');
+      if(!rows.length){
+        list.innerHTML='<div class="det-row"><span>No pending access requests.</span><span>All caught up</span></div>';
+        return;
+      }
+      list.innerHTML=rows.map(function(u){
+        return '<div class="det-row" style="align-items:center"><span><strong style="color:var(--text)">'+esc(u.name)+'</strong> &middot; '+esc(u.email)+'<br><small style="color:var(--muted)">Requested role: '+esc(u.role)+' &middot; registered '+(esc((u.created_at||'').slice(0,10)))+'</small></span>'
+          +'<span style="white-space:nowrap"><button class="outline-btn" type="button" data-approve="'+u.id+'">Approve - give access</button> '
+          +'<button class="outline-btn" type="button" data-deny="'+u.id+'">Deny</button></span></div>';
+      }).join('');
+    }).catch(function(){ /* not an administrator: the panel stays hidden */ });
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest?e.target.closest('[data-approve]'):null;
+    var d=e.target.closest?e.target.closest('[data-deny]'):null;
+    if(a){ a.disabled=true; fetch('/api/v2/admin/users/'+a.getAttribute('data-approve')+'/approve',{method:'POST',headers:headers}).then(load,load); }
+    if(d){ if(!window.confirm('Deny access for this account? The person will not be able to sign in.')) return; d.disabled=true; fetch('/api/v2/admin/users/'+d.getAttribute('data-deny')+'/deny',{method:'POST',headers:headers}).then(load,load); }
+  });
+  load();
+  setInterval(load,15000);
+})();
+</script>
+<script>
+(function(){
+  'use strict';
+  var token=window.localStorage.getItem('ss_token');
+  if(!token) return;
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function api2(path,opts){
+    opts=opts||{}; opts.headers=opts.headers||{};
+    opts.headers['Authorization']='Bearer '+token;
+    return fetch(path,opts).then(function(r){
+      if(r.status===401){ location.replace('/login.html?expired=1'); throw new Error('Session expired'); }
+      return r.json().catch(function(){return {};}).then(function(j){
+        if(!r.ok) throw new Error(j.detail||('Request failed ('+r.status+')'));
+        return j;
+      });
+    });
+  }
+  var myRole='';
+  function canReview(){ return myRole==='researcher'||myRole==='administrator'; }
+
+  /* ---------------- Page routing: each menu item opens ONLY its page ---------------- */
+  var PAGES={'overview':'Dashboard','spectrum':'Recorded Spectrum','waterfall':'Waterfall','detections':'Detections','alerts':'Alerts','statistics':'Statistics','dataset-ml':'Dataset & ML','history':'History','devices':'Devices','settings':'Settings','logs':'Logs','about':'About'};
+  var PAGE_FOR_HASH={'#overview':'overview','#spectrum':'spectrum','#waterfall':'waterfall','#detections':'detections','#alerts':'alerts','#occupancy':'statistics','#dataset-ml':'dataset-ml','#history':'history','#devices-settings':'devices','#settings':'settings','#logs':'logs','#about':'about'};
+  function el(sel){ return document.querySelector(sel); }
+  function blocks(){
+    var wfSec=el('#waterfall')?el('#waterfall').closest('section'):null;
+    var donut=wfSec?wfSec.querySelectorAll('article')[1]:null;
+    var histSec=el('#history')?el('#history').closest('section'):null;
+    var specSec=el('#spectrum');
+    var specArt=specSec?specSec.querySelector('article'):null;
+    var devSec=el('#devices-settings');
+    var devArt=devSec?devSec.querySelectorAll('article')[0]:null;
+    return [
+      [el('.scan-strip'),['overview']],
+      [el('.stats'),['overview']],
+      [specSec,['overview','spectrum','detections']],
+      [specArt,['overview','spectrum']],
+      [el('#detections'),['overview','detections']],
+      [wfSec,['overview','waterfall','statistics']],
+      [el('#waterfall'),['overview','waterfall']],
+      [donut,['overview','statistics']],
+      [histSec,['overview','history','alerts']],
+      [el('#history'),['overview','history']],
+      [el('#alerts'),['overview','alerts']],
+      [el('#occupancy'),['overview','statistics']],
+      [el('#modelPanel'),['overview','dataset-ml']],
+      [el('#dataset-ml'),['dataset-ml']],
+      [el('#predictionsPanel'),['dataset-ml']],
+      [el('#researcherPanel'),['dataset-ml']],
+      [devSec,['devices','settings']],
+      [devArt,['devices']],
+      [el('#settings'),['settings']],
+      [el('#logs'),['logs']],
+      [el('#about'),['about']]
+    ];
+  }
+  var BLOCKS=blocks();
+  function showPage(page,clicked){
+    if(!PAGES[page]) page='overview';
+    BLOCKS.forEach(function(b){ if(b[0]) b[0].style.display=(b[1].indexOf(page)>=0)?'':'none'; });
+    var ap=el('#approvalsPanel');
+    if(ap) ap.style.display=(page==='overview'&&ap.dataset.adminShown==='1')?'block':'none';
+    var h1=document.querySelector('.title-block h1'); if(h1) h1.textContent=PAGES[page];
+    document.querySelectorAll('.nav-item').forEach(function(a){
+      var p=PAGE_FOR_HASH[a.getAttribute('href')];
+      a.classList.toggle('active', clicked? (a===clicked) : (p===page&&!document.querySelector('.nav-item.active')));
+    });
+    if(clicked){ document.querySelectorAll('.nav-item').forEach(function(a){ a.classList.toggle('active',a===clicked); }); }
+    var sb=el('#sidebar'),ov=el('#overlay');
+    if(sb) sb.classList.remove('open'); if(ov) ov.classList.remove('show');
+    window.scrollTo(0,0);
+    if(page==='dataset-ml'){ loadPredictions(); loadDatasets(); loadTrainingRuns(); loadIqSamples(); }
+    setTimeout(function(){ window.dispatchEvent(new Event('resize')); },60);
+  }
+  document.querySelectorAll('.nav-item').forEach(function(a){
+    a.addEventListener('click',function(e){
+      var page=PAGE_FOR_HASH[a.getAttribute('href')];
+      if(!page) return;
+      e.preventDefault();
+      try{ history.replaceState(null,'',a.getAttribute('href')); }catch(err){}
+      showPage(page,a);
+    });
+  });
+  var settingsBtn=el('#settingsBtn');
+  if(settingsBtn) settingsBtn.addEventListener('click',function(){ showPage('settings',document.querySelector('.nav-item[href="#settings"]')); });
+
+  /* ---------------- AI model selection ---------------- */
+  var modelData={tasks:{}};
+  function modelInfo(r,task){
+    var parts=[r.display_name];
+    if(r.test_accuracy!=null) parts.push('held-out test '+(r.test_accuracy*100).toFixed(1)+'%');
+    if(r.cv_accuracy!=null) parts.push('benchmark CV '+(r.cv_accuracy*100).toFixed(1)+'%');
+    if(r.is_benchmark_best) parts.push('benchmark best');
+    if(r.is_default) parts.push('project default');
+    if(!r.available) parts.push('unavailable — '+(r.unavailable_reason||'optional library missing'));
+    if(task==='modulation') parts.push('EXPERIMENTAL');
+    return parts.join(' · ');
+  }
+  function fillSelect(sel,rows,savedKey,task){
+    sel.innerHTML=rows.map(function(r){
+      return '<option value="'+esc(r.key)+'"'+(r.available?'':' disabled')+'>'+esc(r.display_name)+(r.test_accuracy!=null?' · test '+(r.test_accuracy*100).toFixed(1)+'%':'')+(r.is_benchmark_best?' · benchmark best':'')+(r.is_default?' · project default':'')+(r.available?'':' · unavailable')+'</option>';
+    }).join('');
+    var chosen=rows.filter(function(r){return r.key===savedKey&&r.available;})[0]||rows.filter(function(r){return r.is_default&&r.available;})[0]||rows.filter(function(r){return r.available;})[0];
+    if(chosen) sel.value=chosen.key;
+    return chosen;
+  }
+  function updateModelInfos(){
+    ['modulation','jamming'].forEach(function(task){
+      var sel=el(task==='modulation'?'#modModelSelect':'#jamModelSelect');
+      var info=el(task==='modulation'?'#modModelInfo':'#jamModelInfo');
+      var rows=(modelData.tasks||{})[task]||[];
+      var r=rows.filter(function(x){return x.key===sel.value;})[0];
+      if(r&&info) info.textContent=modelInfo(r,task);
+    });
+  }
+  function loadModels(){
+    api2('/api/v2/ml/selectable-models').then(function(data){
+      modelData=data;
+      var modSel=el('#modModelSelect'),jamSel=el('#jamModelSelect');
+      if(modSel){ var c=fillSelect(modSel,(data.tasks||{}).modulation||[],localStorage.getItem('ss_mod_model'),'modulation'); if(c) localStorage.setItem('ss_mod_model',c.key); }
+      if(jamSel){ var c2=fillSelect(jamSel,(data.tasks||{}).jamming||[],localStorage.getItem('ss_jam_model'),'jamming'); if(c2) localStorage.setItem('ss_jam_model',c2.key); }
+      updateModelInfos(); updateBadge();
+    }).catch(function(e){
+      var i=el('#modModelInfo'); if(i) i.textContent='Models could not be loaded: '+e.message;
+    });
+  }
+  function updateBadge(){
+    var b=el('#activeModelBadge'); if(!b) return;
+    function disp(task){
+      var sel=el(task==='modulation'?'#modModelSelect':'#jamModelSelect');
+      var rows=(modelData.tasks||{})[task]||[];
+      var r=rows.filter(function(x){return sel&&x.key===sel.value;})[0];
+      return r?r.display_name:(sel?sel.value:'—');
+    }
+    b.textContent='AI MODEL ON DUTY: '+disp('modulation')+' (modulation) · '+disp('jamming')+' (jamming)';
+  }
+  function applyModChange(){
+    updateModelInfos(); updateBadge();
+    // If playback is running, restart it at the current position with the
+    // newly selected model, so the change takes effect on the very next
+    // record — the user sees the new model classifying immediately.
+    api2('/api/status').then(function(s){
+      if(!s.playback_running) return;
+      var speedEl=document.getElementById('playSpeed');
+      var iv=speedEl?Number(speedEl.value):1;
+      api2('/api/playback/stop',{method:'POST'}).then(function(){
+        api2('/api/playback/start',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({interval_seconds:iv,modulation_model:localStorage.getItem('ss_mod_model')||'random_forest'})}).catch(function(){});
+      }).catch(function(){});
+    }).catch(function(){});
+  }
+  var modSelEl=el('#modModelSelect'),jamSelEl=el('#jamModelSelect');
+  if(modSelEl) modSelEl.addEventListener('change',function(){ localStorage.setItem('ss_mod_model',modSelEl.value); applyModChange(); });
+  if(jamSelEl) jamSelEl.addEventListener('change',function(){ localStorage.setItem('ss_jam_model',jamSelEl.value); updateModelInfos(); updateBadge(); });
+  function classify(task){
+    var sel=el(task==='modulation'?'#modModelSelect':'#jamModelSelect');
+    var out=el('#classifyResult');
+    if(!sel||!sel.value){ out.textContent='No available model selected.'; return; }
+    out.textContent='Classifying with '+sel.options[sel.selectedIndex].text+' …';
+    var rowIdx=task==='modulation'?Math.floor(Math.random()*1200):Math.floor(Math.random()*960);
+    api2('/api/v2/ml/classify',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({task:task,algorithm:sel.value,source_row_index:rowIdx})}).then(function(r){
+      out.textContent=r.model+' classified '+r.source_ref+' as "'+r.predicted_label+'"'+(r.confidence!=null?' (confidence '+(r.confidence*100).toFixed(1)+'%)':'')+(r.actual_label?' · dataset label: '+r.actual_label:'')+' · saved in the prediction log (#'+r.prediction_id+')';
+    }).catch(function(e){ out.textContent='Could not classify: '+e.message+' — classifying needs a researcher or administrator account.'; });
+  }
+  var cb1=el('#classifyModBtn'),cb2=el('#classifyJamBtn');
+  if(cb1) cb1.addEventListener('click',function(){ classify('modulation'); });
+  if(cb2) cb2.addEventListener('click',function(){ classify('jamming'); });
+
+  /* ---------------- Prediction log + feedback ---------------- */
+  var lastPredictions=[];
+  function renderPredictions(){
+    var body=el('#predictionsBody'); if(!body) return;
+    var cnt=el('#predictionsCount');
+    if(cnt) cnt.textContent=lastPredictions.length+' SHOWN';
+    if(!lastPredictions.length){ body.innerHTML='<tr><td colspan="9">No predictions logged yet. Start playback or classify a record — every prediction lands here with its model.</td></tr>'; return; }
+    body.innerHTML=lastPredictions.map(function(p){
+      var whenDate='', whenTime='';
+      try{ var dt=new Date(p.created_at); whenDate=dt.toLocaleDateString([], {year:'numeric',month:'short',day:'numeric'}); whenTime=dt.toLocaleTimeString([], {hour:'2-digit',minute:'2-digit',second:'2-digit'}); }
+      catch(e){ whenDate=p.created_at; }
+      var sig=esc(p.source_ref||'')+(p.frequency_mhz!=null?' · '+Number(p.frequency_mhz).toFixed(3)+' MHz':'');
+      var fb=esc(p.feedback_status||'unreviewed');
+      if(canReview()&&p.feedback_status==='unreviewed'&&p.task!=='iq_signal'){
+        fb+=' <button class="outline-btn" type="button" data-confirm="'+p.id+'">Confirm</button> <button class="outline-btn" type="button" data-correct="'+p.id+'">Correct</button>';
+      }
+      return '<tr><td>'+esc(whenDate)+'</td><td>'+esc(whenTime)+'</td><td>'+sig+'</td><td>'+esc(p.task)+'</td><td>'+esc(p.model_display_name||p.algorithm)+'</td><td>'+esc(p.predicted_label||'')+'</td><td>'+(p.confidence!=null?(Number(p.confidence)*100).toFixed(1)+'%':'—')+'</td><td>'+esc(p.actual_label||'—')+'</td><td>'+fb+'</td></tr>';
+    }).join('');
+  }
+  function loadPredictions(){
+    api2('/api/v2/ml/predictions?limit=100').then(function(r){ lastPredictions=r.items||[]; renderPredictions(); }).catch(function(){});
+  }
+  var pBody=el('#predictionsBody');
+  if(pBody) pBody.addEventListener('click',function(e){
+    var c=e.target.closest?e.target.closest('[data-confirm]'):null;
+    var k=e.target.closest?e.target.closest('[data-correct]'):null;
+    if(c){ c.disabled=true; api2('/api/v2/ml/predictions/'+c.getAttribute('data-confirm')+'/feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({status:'confirmed'})}).then(loadPredictions,loadPredictions); }
+    if(k){ var lbl=window.prompt('Correct label for this signal:'); if(!lbl) return; k.disabled=true; api2('/api/v2/ml/predictions/'+k.getAttribute('data-correct')+'/feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({status:'corrected',correct_label:lbl})}).then(loadPredictions,loadPredictions); }
+  });
+  var prb=el('#predictionsRefreshBtn');
+  if(prb) prb.addEventListener('click',loadPredictions);
+
+  /* ---------------- Researcher datasets, retrain, I/Q ---------------- */
+  function loadDatasets(){
+    api2('/api/v2/datasets').then(function(r){
+      var body=el('#datasetsBody'); if(!body) return;
+      var rows=[];
+      (r.builtin||[]).forEach(function(d){ rows.push('<tr><td>'+esc(d.name)+'</td><td>'+esc(d.task_type)+'</td><td>'+esc(d.rows)+'</td><td>Supplied with project</td><td>Built-in</td></tr>'); });
+      (r.uploaded||[]).forEach(function(d){ rows.push('<tr><td>'+esc(d.name)+'</td><td>'+esc(d.task_type)+'</td><td>'+esc(d.rows)+'</td><td>Uploaded by user #'+esc(d.uploaded_by)+'</td><td>'+esc(d.status)+(d.used_in_training?' · used in training':' · not trained yet')+'</td></tr>'); });
+      body.innerHTML=rows.join('')||'<tr><td colspan="5">No datasets found.</td></tr>';
+    }).catch(function(){});
+  }
+  var upBtn=el('#dsUploadBtn');
+  if(upBtn) upBtn.addEventListener('click',function(){
+    var f=el('#dsFile').files[0], msg=el('#dsMsg');
+    if(!f){ msg.textContent='Choose a CSV file first.'; return; }
+    var fd=new FormData(); fd.append('file',f); fd.append('task_type',el('#dsType').value);
+    msg.textContent='Uploading…';
+    fetch('/api/v2/datasets/upload',{method:'POST',headers:{'Authorization':'Bearer '+token},body:fd}).then(function(r){
+      return r.json().catch(function(){return {};}).then(function(j){
+        if(!r.ok) throw new Error(j.detail||('Upload failed ('+r.status+')'));
+        msg.textContent='Uploaded: '+j.name+' · '+j.rows+' rows · '+j.task_type+'. Now press Retrain to teach the models from it.';
+        loadDatasets();
+      });
+    }).catch(function(e){ msg.textContent='Upload failed: '+e.message+' — uploading needs a researcher or administrator account, and the CSV must have the required columns.'; });
+  });
+  function renderRuns(runs){
+    var body=el('#trainingRunsBody'); if(!body) return;
+    if(!runs.length){ body.innerHTML='<tr><td colspan="4">No training runs recorded yet.</td></tr>'; return; }
+    body.innerHTML=runs.map(function(r){
+      var extra='—';
+      try{ var j=JSON.parse(r.results_json||'{}'); if(j.extra_rows) extra='datasets: '+j.extra_rows.dataset_rows_modulation+' modulation + '+j.extra_rows.dataset_rows_jamming+' jamming · reviewed predictions: '+j.extra_rows.feedback_rows; if(j.error) extra='Error: '+j.error; }catch(e){}
+      var when=''; try{ when=new Date(r.started_at).toLocaleString(); }catch(e){ when=r.started_at; }
+      return '<tr><td>Run #'+r.id+'</td><td>'+esc(when)+'</td><td>'+esc(r.status)+'</td><td>'+esc(extra)+'</td></tr>';
+    }).join('');
+  }
+  function loadTrainingRuns(){
+    api2('/api/v2/ml/training-runs').then(renderRuns).catch(function(){});
+  }
+  var rtBtn=el('#retrainBtn');
+  if(rtBtn) rtBtn.addEventListener('click',function(){
+    var msg=el('#retrainMsg'); msg.textContent='Retraining started in the background…';
+    api2('/api/v2/ml/retrain',{method:'POST',headers:{'Content-Type':'application/json'},body:'{}'}).then(function(r){
+      var runId=r.training_run_id, tries=0;
+      var timer=setInterval(function(){
+        tries++;
+        api2('/api/v2/ml/training-runs').then(function(runs){
+          renderRuns(runs);
+          var run=runs.filter(function(x){return x.id===runId;})[0];
+          if(run&&run.status!=='running'){
+            clearInterval(timer);
+            if(run.status==='completed'){ msg.textContent='Retraining complete (run #'+runId+'). Models now include the uploaded datasets and reviewed predictions. Details in the training runs table below.'; loadDatasets(); loadModels(); }
+            else msg.textContent='Retraining failed (run #'+runId+'). See the training runs table for the error.';
+          } else if(tries>60){ clearInterval(timer); msg.textContent='Retraining is taking longer than usual — check the training runs table for run #'+runId+'.'; }
+        }).catch(function(){});
+      },5000);
+    }).catch(function(e){ msg.textContent='Could not start retraining: '+e.message+' — retraining needs a researcher or administrator account.'; });
+  });
+  function loadIqSamples(){
+    var sel=el('#iqSampleSelect'); if(!sel||sel.options.length) return;
+    api2('/api/v2/dataset/samples?limit=200').then(function(r){
+      var rows=Array.isArray(r)?r:(r.items||[]);
+      sel.innerHTML=rows.map(function(s){ return '<option value="'+s.id+'">#'+s.id+' · '+esc(s.label||'unlabeled')+'</option>'; }).join('')||'<option value="">No I/Q samples uploaded yet</option>';
+    }).catch(function(){});
+  }
+  var iqBtn=el('#iqAnalyzeBtn');
+  if(iqBtn) iqBtn.addEventListener('click',function(){
+    var sel=el('#iqSampleSelect'), out=el('#iqResult');
+    if(!sel.value){ out.textContent='No I/Q sample selected.'; return; }
+    out.textContent='Analysing…';
+    api2('/api/v2/signal/analyze-sample',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sample_id:Number(sel.value)})}).then(function(r){
+      out.textContent='Signal defined: peak bin '+r.peak_bin+' at '+Number(r.peak_power_db).toFixed(1)+' dB · '+r.active_bin_count+' active bins · noise floor '+Number(r.noise_floor_db).toFixed(1)+' dB · stored label: '+(r.label||'—')+' · recorded in the prediction log.';
+    }).catch(function(e){ out.textContent='Could not analyse: '+e.message+' — I/Q analysis needs a researcher or administrator account.'; });
+  });
+
+  /* ---------------- Init ---------------- */
+  showPage(PAGE_FOR_HASH[location.hash]||'overview');
+  loadModels();
+  api2('/api/v2/auth/me').then(function(u){ myRole=u.role||''; renderPredictions(); }).catch(function(){});
+})();
+</script>
+</body>
+</html>
