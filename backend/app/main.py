@@ -8,7 +8,7 @@ import asyncio, io, json, threading
 import pandas as pd
 import numpy as np
 import joblib
-from .db import init_db, connect
+from .db import init_db, connect, USE_POSTGRES
 from .chunk2 import router as chunk2_router
 from .acquisition import AcquisitionManager
 from .signal_processing import power_spectrum, estimate_noise_floor, detect_active_bins
@@ -125,7 +125,7 @@ def health():
       "data":{"rf_signal_rows":int(len(rf_df)),"jamming_rows":int(len(jam_df))},
       "models":{"jamming_classifier_loaded":jam_model is not None,"anomaly_detector_loaded":anomaly_model is not None,
                 "modulation_classifier":"evidence_only","modulation_accuracy":0.1417},
-      "database_ok":db_ok}
+      "database_ok":db_ok,"database_type":"postgres" if USE_POSTGRES else "sqlite"}
 
 @app.get("/api/status")
 def status():
