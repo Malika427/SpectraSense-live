@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>SpectraSense — Password Reset</title>
+<style>body{font-family:system-ui,sans-serif;background:#06121f;color:#e8f4f2;display:grid;place-items:center;min-height:100vh;margin:0}
+.card{background:#0b1e30;padding:28px;border-radius:16px;width:min(92vw,380px)}
+label{display:block;margin:14px 0 6px;font-size:14px}
+input{width:100%;box-sizing:border-box;padding:11px;border-radius:10px;border:1px solid #1e3a52;background:#081826;color:#fff}
+button{width:100%;margin-top:20px;padding:12px;border:0;border-radius:10px;background:#2dd4bf;font-weight:700;cursor:pointer}
+#msg{margin-top:14px;font-size:14px}</style></head>
+<body><div class="card"><h2>Password Reset</h2>
+<label>Email</label><input id="email" type="email" autocomplete="email">
+<label>New password (min 8 characters)</label><input id="pw" type="password" autocomplete="new-password">
+<label>Reset key</label><input id="key" type="password">
+<button id="btn">Reset password</button><div id="msg"></div></div>
+<script>
+document.getElementById('btn').onclick = async () => {
+  const msg = document.getElementById('msg'); msg.textContent = 'Wait...';
+  try {
+    const r = await fetch('/api/v2/auth/reset-with-key', {method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({email: email.value.trim(), new_password: pw.value, key: key.value})});
+    const d = await r.json();
+    msg.textContent = r.ok ? 'Ho gaya! Ab login page se sign in karo.' : (d.detail || 'Error');
+  } catch(e) { msg.textContent = 'Network error, dobara try karo.'; }
+};
+</script></body></html>

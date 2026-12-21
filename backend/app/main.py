@@ -45,7 +45,7 @@ async def require_api_session(request, call_next):
         # features and must reach their endpoints below.
         from fastapi.responses import JSONResponse
         return JSONResponse({"detail":"Hardware scanning is disabled in this dataset-only edition. Use recorded CSV or I/Q file playback from the dashboard."},status_code=410)
-    if path.startswith("/api/") and path not in ("/api/v2/auth/register","/api/v2/auth/login"):
+    if path.startswith("/api/") and path not in ("/api/v2/auth/register","/api/v2/auth/login","/api/v2/auth/reset-with-key"):
         from .auth import current_user
         from fastapi import HTTPException
         auth=request.headers.get("authorization","")

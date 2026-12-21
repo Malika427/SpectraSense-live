@@ -3,7 +3,7 @@ from fastapi import APIRouter, Depends, HTTPException, UploadFile, File, Form, Q
 from pydantic import BaseModel, EmailStr, Field
 from pathlib import Path
 from datetime import datetime, timezone, timedelta
-import hashlib, json, io, secrets, zipfile
+import hashlib, json, io, os, secrets, zipfile
 import numpy as np
 from .db import connect
 from .auth import (hash_password, verify_password, create_session, current_user,
@@ -122,6 +122,28 @@ def login(body: LoginBody):
     audit(user_data["id"], "login", "user", str(user_data["id"]))
     return {"access_token":token,"token_type":"bearer","expires_at":expires,
             "user":{"id":user_data["id"],"name":user_data["name"],"email":user_data["email"],"role":user_data["role"]}}
+
+class ResetBody(BaseModel):
+    email: EmailStr
+    new_password: str = Field(min_length=8, max_length=128)
+    key: str = Field(min_length=8, max_length=128)
+
+@router.post("/auth/reset-with-key")
+def reset_with_key(body: ResetBody):
+    # Owner-only recovery: active only while SPECTRASENSE_RESET_KEY is set
+    # in the hosting environment. Remove that variable after use.
+    expected = os.environ.get("SPECTRASENSE_RESET_KEY", "")
+    if not expected or not secrets.compare_digest(body.key, expected):
+        raise HTTPException(404, "Not found.")
+    with connect() as con:
+        user = con.execute("SELECT id FROM users WHERE email=?",
+                           (body.email.lower(),)).fetchone()
+        if not user:
+            raise HTTPException(404, "No account with this email.")
+        con.execute("""UPDATE users SET password_hash=?, active=1,
+          approval_status='approved', failed_login_count=0, locked_until=NULL
+          WHERE id=?""", (hash_password(body.new_password), user["id"]))
+    return {"message": "Password reset. You can now sign in."}
 
 @router.post("/auth/logout")
 def logout(user=Depends(current_user), authorization: str = __import__("fastapi").Header(...)):
